@@ -1,0 +1,271 @@
+/**
+ * ==============================================================================
+ * VERITAS WEB (PHISHGUARD AI) - ESTILO: dashboard.css
+ * Consolas forenses y paneles ejecutivos
+ * ==============================================================================
+ */
+
+@import url('variables.css');
+
+.admin-dashboard,
+.analyst-console,
+.admin-sales,
+.admin-users,
+.checkout-page {
+    animation: fadeInUp 0.4s var(--ease) both;
+}
+
+/* -----------------------------------------------------------------------------
+   Métricas ejecutivas
+   ----------------------------------------------------------------------------- */
+.metric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+    margin-bottom: 1.75rem;
+}
+
+.metric-card {
+    --accent: var(--color-primary);
+    --accent-soft: rgba(47, 107, 255, 0.12);
+    position: relative;
+    overflow: hidden;
+    padding: 1.35rem 1.4rem;
+    border: 1px solid var(--color-border);
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: var(--shadow-soft);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.metric-card::after {
+    content: '';
+    position: absolute;
+    top: -46px;
+    right: -34px;
+    width: 132px;
+    height: 132px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--accent-soft), transparent 68%);
+    pointer-events: none;
+}
+
+.metric-card.is-blue { --accent: #2f6bff; --accent-soft: rgba(47, 107, 255, 0.16); }
+.metric-card.is-danger { --accent: #dd2f45; --accent-soft: rgba(221, 47, 69, 0.16); }
+.metric-card.is-success { --accent: #0f9d63; --accent-soft: rgba(15, 157, 99, 0.16); }
+
+.metric-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.metric-label {
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--color-text-soft);
+}
+
+.metric-icon {
+    position: relative;
+    z-index: 1;
+    flex: none;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.metric-icon svg { width: 17px; height: 17px; }
+
+.metric-value {
+    position: relative;
+    z-index: 1;
+    margin: 0.7rem 0 0.35rem;
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 2.6vw, 2.1rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+    color: var(--color-text-main);
+}
+
+.metric-value.is-accent { color: var(--accent); }
+
+.metric-foot {
+    position: relative;
+    z-index: 1;
+    font-size: 0.79rem;
+    color: var(--color-text-muted);
+}
+
+.metric-foot strong { color: #243754; }
+
+.metric-trend {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.metric-trend-up { color: var(--color-safe); }
+.metric-trend-down { color: var(--color-danger); }
+
+/* -----------------------------------------------------------------------------
+   Desglose de personal / estado
+   ----------------------------------------------------------------------------- */
+.stat-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.7rem;
+    margin: 1.1rem 0 1.5rem;
+}
+
+.stat-tile {
+    padding: 0.9rem 0.7rem;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: var(--color-surface-2);
+    text-align: center;
+}
+
+.stat-tile strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: var(--color-text-main);
+}
+
+.stat-tile small {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.7rem;
+    color: var(--color-text-muted);
+}
+
+.subhead {
+    margin-bottom: 0.25rem;
+    font-size: 0.95rem;
+}
+
+.subhead + p {
+    margin-bottom: 1rem;
+    font-size: 0.82rem;
+    color: var(--color-text-muted);
+}
+
+/* -----------------------------------------------------------------------------
+   Tablas de consola
+   ----------------------------------------------------------------------------- */
+.table-responsive {
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: #ffffff;
+    overflow: auto;
+}
+
+/* Dentro de una tarjeta ya enmarcada, la tabla no duplica el borde */
+.card-flush > .table-responsive,
+.card > .table-responsive {
+    border: 0;
+    border-radius: 0;
+}
+
+.data-table tr:hover {
+    background-color: #f8fbff;
+}
+
+.table-responsive .data-table th:first-child,
+.table-responsive .data-table td:first-child { padding-left: 1.15rem; }
+
+.table-responsive .data-table th:last-child,
+.table-responsive .data-table td:last-child { padding-right: 1.15rem; }
+
+/* Celdas técnicas */
+.cell-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 0;
+}
+
+.cell-stack small {
+    font-size: 0.72rem;
+    color: var(--color-text-muted);
+}
+
+.ip-chip {
+    display: inline-block;
+    padding: 0.15rem 0.45rem;
+    border-radius: 7px;
+    border: 1px solid #cfe6fb;
+    background: #eaf6ff;
+    color: #0a6099;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.telemetry-flag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.telemetry-flag::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    animation: pulseDot 2.4s infinite;
+}
+
+.inline-form {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.inline-form .form-control {
+    width: auto;
+    padding: 0.28rem 0.5rem;
+    border-radius: 8px;
+    font-size: 0.78rem;
+}
+
+/* -----------------------------------------------------------------------------
+   Responsive
+   ----------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+    .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 700px) {
+    .metric-grid { grid-template-columns: 1fr; }
+    .stat-tiles { grid-template-columns: 1fr; }
+    .inline-form { flex-wrap: wrap; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

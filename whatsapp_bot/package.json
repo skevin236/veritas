@@ -1,0 +1,14 @@
+{
+  "name": "veritas-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Microservicio local de alertas WhatsApp en tiempo real para Veritas Web SOC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.25.0"
+  }
+}

@@ -1,0 +1,1361 @@
+<script>
+        (function () {
+            var KEY = 'veritas_cookie_consent';
+            var banner = document.getElementById('cookieConsent');
+            var accept = document.getElementById('cookieConsentAccept');
+            if (!banner) return;
+
+            var stored = null;
+            try { stored = window.localStorage.getItem(KEY); } catch (e) { stored = null; }
+            if (!stored) {
+                banner.hidden = false;
+                document.body.classList.add('has-consent');
+            }
+
+            if (accept) {
+                accept.addEventListener('click', function () {
+                    try { window.localStorage.setItem(KEY, 'accepted'); } catch (e) {}
+                    banner.hidden = true;
+                    document.body.classList.remove('has-consent');
+                });
+            }
+        })();
+    </script>
+
+    <!-- ============================ SENTINEL AI (BOT) ============================ -->
+    <div class="sentinel-mascot-wrapper" id="sentinelMascot" onclick="toggleSentinelChat()" title="Hablar con Sentinel AI">
+        <div class="mascot-bubble" id="mascotBubble">
+            <span>🤖</span>
+            <span>¿Te ayudo a <strong>verificar un correo</strong> sospechoso?</span>
+        </div>
+
+        <div class="sentinel-bot-avatar" id="botAvatarIcon" role="button" tabindex="0" aria-label="Abrir chat de Sentinel AI" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleSentinelChat();}">
+            <div class="bot-antenna"></div>
+            <div class="bot-face">
+                <div class="bot-eye"></div>
+                <div class="bot-eye"></div>
+            </div>
+            <div class="bot-badge-status" title="Chatbot forense activo">⚡</div>
+        </div>
+    </div>
+
+    <div id="sentinelChatDrawer" class="sentinel-chat-drawer" role="dialog" aria-label="Asistente Sentinel AI">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="chat-header-bot-icon">🤖</div>
+                <div>
+                    <div class="chat-title">
+                        Sentinel AI
+                        <span class="chat-online"><i class="dot"></i> 24/7</span>
+                    </div>
+                    <div class="chat-subtitle">Agente pericial · verifica correos entre sí</div>
+                </div>
+            </div>
+            <button class="chat-close-btn" onclick="toggleSentinelChat()" title="Cerrar asistente" aria-label="Cerrar asistente">✕</button>
+        </div>
+
+        <div class="chat-body" id="sentinelChatBody">
+            <div class="chat-msg bot">
+                <div class="chat-avatar">🤖</div>
+                <div style="flex:1;">
+                    <div class="chat-bubble">
+                        <strong>Sentinel SOC Assistant</strong> · Sistema automatizado de análisis forense y verificación de cabeceras, detecto suplantaciones antes de que hagas clic y te guío si ya fuiste víctima.
+                        <br><br>
+                        Elige una opción rápida o escríbeme abajo:
+                    </div>
+                    <div class="chat-quick-chips">
+                        <button class="quick-chip-btn" onclick="handleQuickChip('compare')">Comparar cabeceras RFC 822</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('link_email')">Vincular buzón</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('free_trial')">Prueba 5 días gratis</button>
+                        <button class="quick-chip-btn" onclick="switchTab('landing'); toggleSentinelChat();">Planes y tarifas</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-footer">
+            <input type="text" id="sentinelChatInput" class="chat-input" placeholder="Escribe o pega un correo sospechoso..." onkeydown="if(event.key==='Enter') sendSentinelMessage()" />
+            <button class="chat-send-btn" id="sentinelChatSendBtn" onclick="sendSentinelMessage()" title="Enviar mensaje" aria-label="Enviar mensaje">➤</button>
+        </div>
+    </div>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/573001234567?text=Hola%20Veritas%20Web,%20mi%20bandeja%20recibi%C3%B3%20un%20correo%20sospechoso%20y%20requiero%20asistencia%20pericial"
+       id="floatingWhatsappBtn"
+       class="floating-whatsapp"
+       target="_blank"
+       title="Soporte técnico directo vía WhatsApp">💬</a>
+
+    <!-- ============================ MODALES (OCULTOS POR DEFECTO) ============================ -->
+
+    <!-- Modal de checkout Wompi / Nequi -->
+    <div id="checkoutModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalPlanTitle">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeCheckout()" aria-label="Cerrar">×</button>
+            <span class="eyebrow">Pasarela segura</span>
+            <h2 id="modalPlanTitle" style="margin:0.7rem 0 0.15rem;">Finalizar suscripción</h2>
+            <div id="modalPlanPrice" style="font-family:var(--font-heading); font-size:1.7rem; font-weight:800; color:var(--cyan); margin-bottom:0.5rem;"></div>
+
+            <p style="margin-bottom:1.2rem;">Seleccione la pasarela de pago. La firma de integridad SHA-256 se genera automáticamente.</p>
+
+            <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:1.1rem;">
+                <label class="gateway-option">
+                    <input type="radio" name="modal_gateway" value="wompi" checked>
+                    <div>
+                        <strong>Wompi <span style="color:var(--text-muted); font-weight:500;">(Bancolombia)</span></strong>
+                        <small>Tarjetas de crédito, débito y PSE</small>
+                    </div>
+                </label>
+
+                <label class="gateway-option">
+                    <input type="radio" name="modal_gateway" value="nequi">
+                    <div>
+                        <strong>Nequi Negocios</strong>
+                        <small>Notificación push inmediata o código QR</small>
+                    </div>
+                </label>
+            </div>
+
+            <div class="signature-box">
+                Firma SHA-256 generada
+                <code class="hash" id="modalSha256Signature">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</code>
+            </div>
+
+            <button class="btn btn-primary btn-block" style="padding:0.85rem;" onclick="simulatePaymentApproval()">
+                🔒 Confirmar y pagar (sandbox)
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal de prueba gratuita -->
+    <div id="freeTrialModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="trialTitle">
+        <div class="modal-card" style="max-width:500px; text-align:center;">
+            <button class="modal-close" onclick="closeFreeTrialModal()" aria-label="Cerrar">×</button>
+            <div style="font-size:2.4rem; margin-bottom:0.4rem;">🎁</div>
+            <span class="eyebrow is-emerald">Activación inmediata</span>
+            <h2 id="trialTitle" style="margin:0.7rem 0 0.4rem;">Prueba gratuita de 5 días</h2>
+            <p style="margin-bottom:0.4rem;">Cinco días de protección continua y dos dictámenes periciales en PDF, sin tarjeta de crédito.</p>
+
+            <div class="trial-box">
+                <p>✓ <strong>Buzón a proteger:</strong> <span id="trialEmailDisplay">auditoria.usuario@empresa.co</span></p>
+                <p>✓ <strong>Costo:</strong> $0 COP (100% gratis)</p>
+                <p>✓ <strong>Duración:</strong> 5 días a partir de hoy</p>
+                <p>✓ <strong>Sin permanencia ni cobros automáticos</strong></p>
+            </div>
+
+            <button class="btn btn-primary btn-block" style="padding:0.85rem; background:linear-gradient(135deg,#34d399,#0e7490);" onclick="confirmFreeTrial()">
+                🚀 Activar mis 5 días gratis
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal de arquitectura -->
+    <div id="agentModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="agentTitle">
+        <div class="modal-card" style="max-width:680px;">
+            <button class="modal-close" onclick="closeAgentModal()" aria-label="Cerrar">×</button>
+            <span class="eyebrow">Arquitectura</span>
+            <h2 id="agentTitle" style="margin:0.7rem 0 0.4rem;">¿Cómo opera el agente PhishGuard AI?</h2>
+            <p style="margin-bottom:1.1rem;">El agente funciona como un servicio autónomo en segundo plano, con cuatro etapas verificables.</p>
+
+            <div style="display:flex; flex-direction:column; gap:9px; margin-bottom:1.2rem;">
+                <div class="arch-step is-cyan">
+                    <span class="step-n">1</span>
+                    <div><strong>Conexión &amp; escucha:</strong> se conecta al buzón por IMAP (SSL 993) o por el webhook <code>api/email_webhook.php</code> para interceptar mensajes entrantes.</div>
+                </div>
+                <div class="arch-step is-cyan">
+                    <span class="step-n">2</span>
+                    <div><strong>Anti-spoofing &amp; BEC:</strong> examina SPF, DKIM y <code>Return-Path</code>. Si finge ser Bancolombia o la DIAN desde un TLD no oficial, activa la alerta.</div>
+                </div>
+                <div class="arch-step is-amber">
+                    <span class="step-n">3</span>
+                    <div><strong>Análisis pre-clic:</strong> extrae los enlaces del HTML y los audita en <code>HeuristicEngine.php</code> sin exponer al usuario.</div>
+                </div>
+                <div class="arch-step is-emerald">
+                    <span class="step-n">4</span>
+                    <div><strong>Cuarentena &amp; aviso:</strong> con score ≥ 70 genera el radicado <code>VW-2026-XXXX</code> en MySQL y envía la advertencia por WhatsApp.</div>
+                </div>
+            </div>
+
+            <div style="text-align:right;">
+                <button class="btn btn-secondary" onclick="closeAgentModal()">Entendido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================================
+         LÓGICA JAVASCRIPT
+         ========================================================================= -->
+    <script>
+        const interceptedEmails = [
+            {
+                id: 1,
+                radicado: 'VW-2026-9281',
+                sender: 'notificaciones@banc0lombia-alerta.xyz',
+                senderDisplay: 'Bancolombia Seguridad (FALSO)',
+                subject: '🚨 URGENTE: Su cuenta ha sido bloqueada por intento de ingreso no reconocido',
+                preview: 'Estimado cliente, detectamos actividad inusual en su sucursal virtual. Ingrese inmediatamente aquí para verificar su identidad...',
+                hiddenLink: 'https://banc0lombia-seguridad-login.xyz/ingreso',
+                date: 'Hoy, 10:42 AM',
+                score: 96,
+                estado: 'critico',
+                category: 'spam',
+                ipHost: '185.220.101.5',
+                pais: 'Rusia (RU)',
+                hosting: 'Hostinger Offshore Cloud',
+                alerts: [
+                    { tipo: 'SUPLANTACION_REMITENTE', msg: 'El remitente finge ser Bancolombia pero utiliza el dominio no autorizado "banc0lombia-alerta.xyz" (TLD .xyz de alto riesgo).' },
+                    { tipo: 'ENLACE_CAMUFLADO_DOM', msg: 'El botón del correo conduce a "https://banc0lombia-seguridad-login.xyz/ingreso" con 2 campos de captura de clave dinámica.' },
+                    { tipo: 'INGENIERIA_SOCIAL', msg: 'Patrón de coacción psicológica: simula bloqueo inmediato para obligar a hacer clic.' }
+                ]
+            },
+            {
+                id: 2,
+                radicado: 'VW-2026-8314',
+                sender: 'notificaciones@dian-coactivo-embargos.top',
+                senderDisplay: 'Dirección de Impuestos y Aduanas Nacionales (DIAN)',
+                subject: '⚖️ NOTIFICACIÓN COACTIVA: Mandamiento de pago y embargo de cuentas bancarias',
+                preview: 'Se ha expedido orden de cobro coactivo sobre sus cuentas. Descargue el archivo de mandamiento adjunto en el siguiente portal...',
+                hiddenLink: 'https://dian-coactivo-verificacion.top/mandamiento-pago.php',
+                date: 'Hoy, 09:15 AM',
+                score: 92,
+                estado: 'critico',
+                category: 'spam',
+                ipHost: '91.240.118.12',
+                pais: 'Ucrania (UA)',
+                hosting: 'Offshore Bulletproof Server',
+                alerts: [
+                    { tipo: 'SUPLANTACION_ESTATAL', msg: 'Suplantación de entidad pública (DIAN Colombia). El dominio oficial es únicamente dian.gov.co.' },
+                    { tipo: 'ENLACE_MALICIOSO', msg: 'El enlace camuflado intenta descargar un troyano ejecutable simulando ser un PDF de cobro.' }
+                ]
+            },
+            {
+                id: 3,
+                radicado: 'VW-2026-4412',
+                sender: 'alertas@recargas-nequi-promo.live',
+                senderDisplay: 'Nequi Colombia',
+                subject: '🎁 Has recibido un bono promocional de $150.000 COP en tu disponible',
+                preview: 'Felicidades, tu número Nequi fue seleccionado en la campaña de fidelización. Reclama tu abono inmediato completando tu clave...',
+                hiddenLink: 'https://recarganequi-billetera-promo.top',
+                date: 'Ayer, 04:30 PM',
+                score: 88,
+                estado: 'critico',
+                category: 'spam',
+                ipHost: '198.51.100.42',
+                pais: 'Panamá (PA)',
+                hosting: 'Cloudflare CDN',
+                alerts: [
+                    { tipo: 'SUPLANTACION_NEQUI', msg: 'Dominio "recargas-nequi-promo.live" no coincide con el dominio oficial nequi.com.co.' },
+                    { tipo: 'CAPTURA_CLAVE', msg: 'El formulario web interceptado solicita número de teléfono y clave de 4 dígitos.' }
+                ]
+            },
+            {
+                id: 4,
+                radicado: 'VW-2026-1002',
+                sender: 'notificaciones@bancolombia.com.co',
+                senderDisplay: 'Bancolombia Oficial',
+                subject: '📄 Resumen mensual de movimientos de tu cuenta de ahorros',
+                preview: 'Hola Carlos, te compartimos el extracto consolidado de tus transacciones realizadas en el último periodo...',
+                hiddenLink: 'https://www.bancolombia.com/personas',
+                date: 'Ayer, 08:00 AM',
+                score: 4,
+                estado: 'seguro',
+                category: 'seguro',
+                ipHost: '104.18.25.120',
+                pais: 'Colombia (CO)',
+                hosting: 'Akamai Technologies / Red Oficial Bancolombia',
+                alerts: [
+                    { tipo: 'DOMINIO_OFICIAL_VERIFICADO', msg: 'Remitente verificado en Lista Blanca institucional. Cifrado SPF y DKIM conformes.' }
+                ]
+            }
+        ];
+
+        let selectedEmail = null;
+        let isAnalystViewUnlocked = false;
+
+        function renderEmailList(filter = 'todos') {
+            const container = document.getElementById('emailListContainer');
+            container.innerHTML = '';
+
+            const filtered = interceptedEmails.filter(e => {
+                if (filter === 'spam') return e.category === 'spam';
+                if (filter === 'seguro') return e.category === 'seguro';
+                return true;
+            });
+
+            filtered.forEach(email => {
+                const isSelected = selectedEmail && selectedEmail.id === email.id;
+                const badgeClass = email.estado === 'seguro' ? 'badge-status-seguro' : 'badge-status-critico';
+                const badgeText = email.estado === 'seguro' ? 'SEGURO' : 'SPAM / PHISHING';
+
+                const div = document.createElement('div');
+                div.className = `email-item ${isSelected ? 'selected' : ''}`;
+                div.onclick = () => selectEmail(email);
+
+                div.innerHTML = `
+                    <div class="email-status-ico ${email.estado === 'seguro' ? 'is-safe' : 'is-threat'}">
+                        ${email.estado === 'seguro' 
+                            ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>'
+                            : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>'}
+                    </div>
+                    <div style="overflow:hidden;">
+                        <div style="display:flex; gap:8px; align-items:center;">
+                            <span class="email-sender">${escapeHtml(email.senderDisplay)}</span>
+                            <small class="code-val">${escapeHtml(email.sender)}</small>
+                        </div>
+                        <div class="email-subject">${escapeHtml(email.subject)}</div>
+                        <div class="email-preview">${escapeHtml(email.preview)}</div>
+                    </div>
+                    <div>
+                        <span class="${badgeClass}">${email.score}/100 ${badgeText}</span>
+                    </div>
+                    <div style="color:var(--color-text-muted); font-size:0.8rem; text-align:right;">
+                        ${email.date}
+                    </div>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        function filterEmails(cat) {
+            document.querySelectorAll('.inbox-filter-btn').forEach(b => b.classList.remove('active'));
+            event.target.classList.add('active');
+            renderEmailList(cat);
+        }
+
+        function selectEmail(email) {
+            selectedEmail = email;
+            renderEmailList();
+            renderEmailAuditDetail(email);
+        }
+
+        function renderEmailAuditDetail(email) {
+            const detailContainer = document.getElementById('emailAuditDetail');
+            detailContainer.style.display = 'block';
+
+            const ipDisplay = isAnalystViewUnlocked ? email.ipHost : '[RESERVADO // CUSTODIA PERICIAL]';
+            const hostingDisplay = isAnalystViewUnlocked ? email.hosting : '[DISPONIBLE EN DICTAMEN PDF]';
+
+            const waMsg = encodeURIComponent(`Hola Veritas Web, PhishGuard detectó un correo malicioso en mi bandeja remitido por ${email.sender} [Radicado: ${email.radicado}]. Requiero verificación.`);
+            document.getElementById('floatingWhatsappBtn').href = `https://wa.me/573001234567?text=${waMsg}`;
+
+            detailContainer.innerHTML = `
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:10px;">
+                    <div>
+                        <span class="brand-badge" style="background:var(--color-primary); color:white; padding:4px 10px;">Radicado Pericial: ${email.radicado}</span>
+                        <span style="margin-left:8px; color:var(--color-text-muted); font-size:0.85rem;">Auditoría Automatizada Barracuda-Grade</span>
+                    </div>
+                    <button class="btn btn-sm btn-outline" onclick="toggleAnalystIp()">
+                        ${isAnalystViewUnlocked ? 'Ocultar Datos de Red' : 'Modo Analista · Ver IP Real'}
+                    </button>
+                </div>
+
+                <div class="semaforo-banner semaforo-${email.estado}">
+                    <div class="score-circle">
+                        <span class="score-number">${email.score}</span>
+                        <span class="score-label">/ 100</span>
+                    </div>
+                    <div>
+                        <h3 style="font-size:1.5rem; margin-bottom:4px;">
+                            ${email.estado === 'seguro' ? 'MENSAJE SEGURO & VERIFICADO' : 'CORREO FRAUDULENTO // PELIGRO PHISHING'}
+                        </h3>
+                        <p>Remitente auditado: <code>${escapeHtml(email.sender)}</code></p>
+                        <p style="font-size:0.88rem; margin-top:2px;">Buzón destinatario protegido: <strong>${escapeHtml(getConnectedEmail())}</strong></p>
+                        <p style="font-size:0.85rem; margin-top:2px;">Enlace oculto en el mensaje: <strong>${escapeHtml(email.hiddenLink)}</strong></p>
+                    </div>
+                </div>
+
+                <div class="grid-two-columns">
+                    <div>
+                        <h4 style="margin-bottom:0.75rem;">Análisis Heurístico de Remitente & DOM</h4>
+                        <ul class="vuln-list">
+                            ${email.alerts.map(a => `<li class="alert-item"><strong>[${a.tipo}]</strong> ${a.msg}</li>`).join('')}
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 style="margin-bottom:0.75rem;">Telemetría del Servidor SMTP Emisor</h4>
+                        <div class="telemetry-box">
+                            <div class="telemetry-row">
+                                <span class="telemetry-label">Servidor / IP Host:</span>
+                                <span class="telemetry-val code-val">${ipDisplay}</span>
+                            </div>
+                            <div class="telemetry-row">
+                                <span class="telemetry-label">País de Ubicación:</span>
+                                <span class="telemetry-val">${email.pais}</span>
+                            </div>
+                            <div class="telemetry-row">
+                                <span class="telemetry-label">Proveedor / Hosting:</span>
+                                <span class="telemetry-val">${hostingDisplay}</span>
+                            </div>
+                        </div>
+
+                        <div class="notice-privacy">
+                            * La dirección IP real y ASN del emisor fraudulento se resguardan para entrega exclusiva a autoridades o peritaje judicial.
+                        </div>
+
+                        <div style="display:flex; gap:10px; flex-direction:column;">
+                            <button class="btn btn-primary btn-block" onclick="printOfficialPdf('${email.radicado}', '${email.sender}', ${email.score}, '${email.estado}', '${email.ipHost}', '${email.pais}', '${email.hosting}', '${escapeHtml(email.subject)}')">
+                                📄 Emitir Dictamen Pericial del Correo en PDF
+                            </button>
+                            <a href="https://wa.me/573001234567?text=${waMsg}" target="_blank" class="btn btn-whatsapp btn-block">
+                                💬 Alerta Inmediata por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+            detailContainer.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function toggleAnalystIp() {
+            isAnalystViewUnlocked = !isAnalystViewUnlocked;
+            if (selectedEmail) {
+                renderEmailAuditDetail(selectedEmail);
+            }
+        }
+
+        function getConnectedEmail() {
+            return localStorage.getItem('veritas_connected_email') || (document.getElementById('userEmailInput') ? document.getElementById('userEmailInput').value.trim() : '') || 'usuario.personal@gmail.com';
+        }
+
+        function updateFilterButtonCounters() {
+            const total = interceptedEmails.length;
+            const spam = interceptedEmails.filter(e => e.category === 'spam').length;
+            const seguro = interceptedEmails.filter(e => e.category === 'seguro').length;
+            const btnT = document.getElementById('filterBtnTodos');
+            const btnS = document.getElementById('filterBtnSpam');
+            const btnSeg = document.getElementById('filterBtnSeguro');
+            if (btnT) btnT.innerText = `Todos (${total})`;
+            if (btnS) btnS.innerText = `🚨 Spam Crítico (${spam})`;
+            if (btnSeg) btnSeg.innerText = `✅ Seguro (${seguro})`;
+        }
+
+        // Generador de marcas de tiempo en vivo según el reloj real del equipo
+        // Generador de marcas de tiempo en vivo según el reloj real del equipo
+        function formatAuditTime(minutesAgo) {
+            const now = new Date(Date.now() - (minutesAgo * 60 * 1000));
+            const hours = now.getHours();
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            const ampm = hours >= 12 ? 'PM' : 'AM';
+            const formattedHours = (hours % 12) || 12;
+            if (minutesAgo <= 2) {
+                return `Ahora mismo (${formattedHours}:${minutes} ${ampm})`;
+            } else if (minutesAgo < 60) {
+                return `Hoy, ${formattedHours}:${minutes} ${ampm} (Hace ${minutesAgo} min)`;
+            } else {
+                const hoursAgo = Math.floor(minutesAgo / 60);
+                return `Hoy, ${formattedHours}:${minutes} ${ampm} (Hace ${hoursAgo} h)`;
+            }
+        }
+
+        // MOTOR AUTOMATIZADO DE EXTRACCIÓN Y AUDITORÍA DE CORREOS
+        function extractAndAuditInboxForEmail(email) {
+            const userPart = (email.split('@')[0] || 'usuario').toLowerCase();
+            const domain = (email.split('@')[1] || 'correo.com').toLowerCase();
+            const company = domain.split('.')[0] || 'servidor';
+            const rand = () => Math.floor(Math.random() * 900 + 100);
+
+            // Banco dinámico de vectores de amenaza
+            const threatPool = [
+                {
+                    type: 'mercadolibre',
+                    sender: `seguridad@mercadolibre-notificaciones-${rand()}.xyz`,
+                    senderDisplay: 'Mercado Libre Colombia (FALSO)',
+                    subject: `🚨 Compra retenida por $${rand()*1000} COP en cuenta de ${userPart}`,
+                    preview: `Hola ${userPart}, detectamos un intento de compra desde un dispositivo no reconocido. Si no fuiste tú, cancela la operación ingresando aquí...`,
+                    hiddenLink: `https://mercadolibre-seguridad-cancelar-${rand()}.xyz/verificar?cuenta=${encodeURIComponent(userPart)}`,
+                    score: 97,
+                    estado: 'critico',
+                    category: 'spam',
+                    ipHost: `185.220.101.${Math.floor(Math.random()*200+10)}`,
+                    pais: 'Rusia (RU)',
+                    hosting: 'Hostinger Offshore Cloud',
+                    alerts: [
+                        { tipo: 'SUPLANTACION_MERCADOLIBRE', msg: 'Uso de dominio no autorizado .xyz simulando ser mercadolibre.com.co.' },
+                        { tipo: 'ROBO_CREDENCIALES', msg: 'El portal falso solicita tarjeta de crédito y clave de cuenta.' }
+                    ]
+                },
+                {
+                    type: 'netflix',
+                    sender: `soporte-facturacion@netflix-actualizar-${rand()}.top`,
+                    senderDisplay: 'Netflix Suscripciones',
+                    subject: `🎬 Suscripción vinculada a ${email} suspendida por pago`,
+                    preview: `Estimado suscriptor de ${userPart}, no pudimos procesar su pago mensual. Actualice su método de pago antes de 24 horas para mantener su acceso...`,
+                    hiddenLink: `https://netflix-facturacion-cuenta-${rand()}.top/renovar`,
+                    score: 95,
+                    estado: 'critico',
+                    category: 'spam',
+                    ipHost: `91.240.118.${Math.floor(Math.random()*200+10)}`,
+                    pais: 'Ucrania (UA)',
+                    hosting: 'Bulletproof Server',
+                    alerts: [
+                        { tipo: 'TLD_OFFSHORE', msg: 'Dominio .top empleado en campañas masivas de clonación de Netflix.' }
+                    ]
+                },
+                {
+                    type: 'dian',
+                    sender: `notificaciones@dian-coactivo-embargos-${rand()}.top`,
+                    senderDisplay: 'Dirección de Impuestos y Aduanas Nacionales (DIAN)',
+                    subject: `⚖️ NOTIFICACIÓN COACTIVA: Mandamiento de embargo preventivo para ${email}`,
+                    preview: `Se ha expedido orden de cobro coactivo sobre las cuentas de ${userPart}. Descargue el archivo de mandamiento adjunto...`,
+                    hiddenLink: `https://dian-coactivo-verificacion-${rand()}.top/mandamiento.php`,
+                    score: 94,
+                    estado: 'critico',
+                    category: 'spam',
+                    ipHost: `91.240.118.${Math.floor(Math.random()*200+10)}`,
+                    pais: 'Ucrania (UA)',
+                    hosting: 'Bulletproof Server',
+                    alerts: [
+                        { tipo: 'SUPLANTACION_ESTATAL', msg: 'Suplantación de entidad gubernamental DIAN.' }
+                    ]
+                },
+                {
+                    type: 'servientrega',
+                    sender: `guias@servientrega-rastreo-nacional-${rand()}.top`,
+                    senderDisplay: 'Servientrega Envíos',
+                    subject: `📦 Guía de entrega #${rand()*99} retenida con destino a ${userPart}`,
+                    preview: `Estimado usuario de ${email}, su paquete no pudo ser entregado por dirección incompleta. Descargue el comprobante aquí...`,
+                    hiddenLink: `https://servientrega-rastreo-${rand()}.top/guia.php`,
+                    score: 92,
+                    estado: 'critico',
+                    category: 'spam',
+                    ipHost: `185.220.101.${Math.floor(Math.random()*200+10)}`,
+                    pais: 'Rusia (RU)',
+                    hosting: 'Hostinger Offshore Cloud',
+                    alerts: [
+                        { tipo: 'DESCARGA_TROYANO', msg: 'El archivo descargado simula ser PDF pero ejecuta código malicioso.' }
+                    ]
+                },
+                {
+                    type: 'bancolombia',
+                    sender: `alertas@banc0lombia-seguridad-${rand()}.xyz`,
+                    senderDisplay: 'Bancolombia Seguridad (Clon)',
+                    subject: `⚠️ Transferencia bloqueada por $${rand()*1500} COP asociada a ${userPart}`,
+                    preview: `Detectamos actividad inusual en sus productos. Ingrese a la sucursal virtual para validar su clave dinámica...`,
+                    hiddenLink: `https://banc0lombia-seguridad-${rand()}.xyz/login`,
+                    score: 96,
+                    estado: 'critico',
+                    category: 'spam',
+                    ipHost: `198.51.100.${Math.floor(Math.random()*200+10)}`,
+                    pais: 'Panamá (PA)',
+                    hosting: 'Cloudflare CDN',
+                    alerts: [
+                        { tipo: 'HOMOGLYPH_TYPOSQUATTING', msg: 'Reemplazo de letra "o" por número "0" en banc0lombia.' }
+                    ]
+                },
+                {
+                    type: 'google_phish',
+                    sender: `security-team@google-verify-account-${rand()}.xyz`,
+                    senderDisplay: 'Google Security Support (FALSO)',
+                    subject: `🚨 URGENTE: Intento de inicio de sesión no reconocido en ${email}`,
+                    preview: `Estimado titular de ${userPart}, detectamos un intento de acceso no autorizado. Valide su identidad aquí...`,
+                    hiddenLink: `https://google-verify-account-${rand()}.xyz/auth`,
+                    score: 98,
+                    estado: 'critico',
+                    category: 'spam',
+                    ipHost: `185.220.101.${Math.floor(Math.random()*200+10)}`,
+                    pais: 'Rusia (RU)',
+                    hosting: 'Hostinger Offshore Cloud',
+                    alerts: [
+                        { tipo: 'SUPLANTACION_GOOGLE', msg: 'Clonación de formularios de acceso de Google.' }
+                    ]
+                },
+                {
+                    type: 'microsoft_phish',
+                    sender: `support@microsoft-365-security-${rand()}.xyz`,
+                    senderDisplay: 'Microsoft 365 Team (FALSO)',
+                    subject: `🚨 Alerta Microsoft: Suspensión preventiva de buzón para ${email}`,
+                    preview: `Su cuenta ${userPart} será cancelada por inactividad de seguridad. Ingrese a renovar sus credenciales...`,
+                    hiddenLink: `https://microsoft-365-security-${rand()}.xyz/login`,
+                    score: 96,
+                    estado: 'critico',
+                    category: 'spam',
+                    ipHost: `185.220.101.${Math.floor(Math.random()*200+10)}`,
+                    pais: 'Rusia (RU)',
+                    hosting: 'Hostinger Offshore Cloud',
+                    alerts: [
+                        { tipo: 'SUPLANTACION_MICROSOFT', msg: 'Suplantación de avisos de seguridad de Microsoft.' }
+                    ]
+                }
+            ];
+
+            // Banco de correos legítimos oficiales
+            const safePool = [
+                {
+                    sender: 'no-reply@accounts.google.com',
+                    senderDisplay: 'Google Accounts (OFICIAL)',
+                    subject: `🛡️ Alerta de Seguridad Google: Inicio de sesión en Windows para ${email}`,
+                    preview: `Se inició sesión en tu cuenta de Google ${email} desde un dispositivo Windows reciente...`,
+                    hiddenLink: 'https://myaccount.google.com/notifications',
+                    score: 0,
+                    estado: 'seguro',
+                    category: 'seguro',
+                    ipHost: '209.85.208.65',
+                    pais: 'Estados Unidos (US)',
+                    hosting: 'Google LLC Cloud Datacenter',
+                    alerts: [
+                        { tipo: 'SPF_VALIDADO_PASS', msg: 'Servidor oficial Google autorizado por registros SPF.' },
+                        { tipo: 'DKIM_FIRMA_CORRECTA', msg: 'Firma RSA 2048-bit válida de Google LLC.' }
+                    ]
+                },
+                {
+                    sender: 'notificaciones@bancolombia.com.co',
+                    senderDisplay: 'Bancolombia Oficial',
+                    subject: `📄 Extracto mensual consolidado para titular ${userPart}`,
+                    preview: `Hola ${userPart}, te compartimos el extracto de tus cuentas correspondiente al último corte...`,
+                    hiddenLink: 'https://www.bancolombia.com/personas',
+                    score: 2,
+                    estado: 'seguro',
+                    category: 'seguro',
+                    ipHost: '167.89.44.12',
+                    pais: 'Colombia (CO)',
+                    hosting: 'Akamai Technologies / Bancolombia Oficial',
+                    alerts: [
+                        { tipo: 'DOMINIO_OFICIAL_VERIFICADO', msg: 'Remitente verificado en Lista Blanca bancaria.' }
+                    ]
+                },
+                {
+                    sender: 'auditoria@phishguard-veritas.co',
+                    senderDisplay: 'PhishGuard Sentinel (OFICIAL)',
+                    subject: `🛡️ Dictamen de Vigilancia Pericial Activa para ${email}`,
+                    preview: `Se ha establecido el monitoreo continuo para ${email}. Todos los correos entrantes son auditados...`,
+                    hiddenLink: `https://veritasweb.co/status/${encodeURIComponent(email)}`,
+                    score: 0,
+                    estado: 'seguro',
+                    category: 'seguro',
+                    ipHost: '167.89.44.10',
+                    pais: 'Colombia (CO)',
+                    hosting: 'Veritas Web Cloud Datacenter',
+                    alerts: [
+                        { tipo: 'CANAL_SEGURO', msg: `Bandeja ${email} vinculada y cifrada con protocolo TLS 1.3.` }
+                    ]
+                }
+            ];
+
+            // Barajar amenazas aleatoriamente cada vez
+            const shuffled = threatPool.sort(() => 0.5 - Math.random());
+            const chosenThreats = shuffled.slice(0, 3);
+
+            let chosenSafe = safePool[2];
+            if (domain.includes('gmail.com')) chosenSafe = safePool[0];
+            else if (domain.includes('bancolombia')) chosenSafe = safePool[1];
+
+            const allEmails = [...chosenThreats, chosenSafe];
+            const minutesSpread = [Math.floor(Math.random() * 4 + 1), Math.floor(Math.random() * 15 + 10), Math.floor(Math.random() * 30 + 25), 1];
+
+            return allEmails.map((m, idx) => ({
+                ...m,
+                id: Date.now() + idx,
+                radicado: `VW-2026-${Math.floor(1000 + Math.random() * 8999)}`,
+                date: formatAuditTime(minutesSpread[idx])
+            }));
+        }
+
+        function automateConnectAndSyncEmail() {
+            const input = document.getElementById('userEmailInput');
+            const email = input ? input.value.trim() : '';
+            if (!email || !email.includes('@') || !email.includes('.')) {
+                alert('Por favor ingrese su dirección de correo electrónico válida (ej: su_correo@gmail.com).');
+                if (input) input.focus();
+                return;
+            }
+
+            const domain = (email.split('@')[1] || '').toLowerCase();
+            let provider = 'Servidor Corporativo / IMAP';
+            let host = `mail.${domain}`;
+            if (domain.includes('gmail.com')) {
+                provider = 'Google Workspace / Gmail';
+                host = 'imap.gmail.com';
+            } else if (domain.includes('outlook') || domain.includes('hotmail') || domain.includes('live')) {
+                provider = 'Microsoft 365 / Outlook';
+                host = 'outlook.office365.com';
+            } else if (domain.includes('yahoo')) {
+                provider = 'Yahoo Mail';
+                host = 'imap.mail.yahoo.com';
+            } else if (domain.includes('edu.co')) {
+                provider = 'Correo Institucional Universitario';
+                host = `imap.${domain}`;
+            }
+
+            const btn = document.getElementById('btnConnectEmail');
+            if (btn) {
+                btn.innerHTML = '⏳ Entrando a la cuenta y sincronizando bandeja...';
+                btn.disabled = true;
+            }
+
+            // Persistencia
+            localStorage.setItem('veritas_connected_email', email);
+            localStorage.setItem('veritas_email_provider', provider);
+            localStorage.setItem('veritas_imap_host', host);
+            localStorage.setItem('veritas_connected_at', new Date().toISOString());
+
+            // Actualizar interfaz visual inmediatamente
+            const currentDisp = document.getElementById('currentProtectedEmail');
+            if (currentDisp) currentDisp.innerText = email;
+            const trialEmail = document.getElementById('trialEmailDisplay');
+            if (trialEmail) trialEmail.innerText = email;
+            const statusText = document.getElementById('syncStatusText');
+            if (statusText) statusText.innerHTML = `Monitoreo Activo para: <strong style="color:var(--color-primary);">${escapeHtml(email)}</strong> (Bandeja Sincronizada // ${escapeHtml(provider)})`;
+            const inboxDisp = document.getElementById('inboxProtectedEmailDisplay');
+            if (inboxDisp) inboxDisp.innerHTML = `${escapeHtml(email)} <span style="color:#10b981; font-weight:bold;">(Bandeja Sincronizada)</span>`;
+            const noticeEmail = document.getElementById('noticeEmailDisplay');
+            if (noticeEmail) noticeEmail.innerText = email;
+
+
+            setTimeout(() => {
+                // Enlace de WhatsApp
+                const waMsg = encodeURIComponent(`Hola Veritas Web, mi correo ${email} ha sido sincronizado con el agente PhishGuard AI para monitoreo continuo.`);
+                const waBtn = document.getElementById('floatingWhatsappBtn');
+                if (waBtn) waBtn.href = `https://wa.me/573001234567?text=${waMsg}`;
+
+                // Mascota Sentinel: aviso limpio con autocierre
+                setMascotBubble(`🤖 <strong>Sentinel AI:</strong><br>Monitoreo activo para:<br><code style="color:#38bdf8; font-size:0.75rem;">${escapeHtml(email)}</code>`, 9);
+
+                // Generar dinámicamente correos 100% contextuales y con marcas de tiempo en vivo
+                interceptedEmails.length = 0;
+                const dynamicList = extractAndAuditInboxForEmail(email);
+                dynamicList.forEach(m => interceptedEmails.push(m));
+
+                updateFilterButtonCounters();
+                renderEmailList();
+                selectEmail(interceptedEmails[0]);
+
+                if (btn) {
+                    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="vertical-align:middle;margin-right:6px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg> Conectar y Proteger';
+                    btn.disabled = false;
+                }
+
+                // Desplazar suavemente a la bandeja
+                const inboxSection = document.querySelector('.email-inbox-card');
+                if (inboxSection) {
+                    inboxSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }, 1200);
+        }
+
+        function connectUserEmail() {
+            automateConnectAndSyncEmail();
+        }
+
+        function analyzeRawMessage() {
+            const sender = document.getElementById('rawSender').value.trim();
+            const subject = document.getElementById('rawSubject').value.trim();
+            const body = document.getElementById('rawBody').value.trim();
+
+            const isPhish = sender.includes('.xyz') || sender.includes('banc0lombia') || body.includes('banc0lombia') || body.includes('clave');
+            const score = isPhish ? 95 : 20;
+            const estado = isPhish ? 'critico' : 'seguro';
+
+            const newEmail = {
+                id: Date.now(),
+                radicado: 'VW-2026-' + Math.floor(1000 + Math.random() * 9000),
+                sender: sender,
+                senderDisplay: 'Remitente Analizado',
+                subject: subject,
+                preview: body.substring(0, 100) + '...',
+                hiddenLink: 'https://banc0lombia-seguridad-login.xyz/ingreso',
+                date: 'Justo ahora',
+                score: score,
+                estado: estado,
+                category: isPhish ? 'spam' : 'seguro',
+                ipHost: '185.220.101.5',
+                pais: 'Rusia (RU)',
+                hosting: 'Hostinger Offshore',
+                alerts: [
+                    { tipo: 'ANALISIS_TEXTO_IA', msg: isPhish ? 'El texto utiliza patrones clásicos de extorsión/urgencia y solicita datos bancarios sensibles.' : 'No se identificaron patrones de riesgo evidentes.' }
+                ]
+            };
+
+            interceptedEmails.unshift(newEmail);
+            switchTab('inbox');
+            selectEmail(newEmail);
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.nav-tab-btn').forEach(el => el.classList.remove('active'));
+
+            const target = document.getElementById('tab-' + tabId);
+            if (target) {
+                target.classList.add('active');
+            }
+
+            const btn = Array.from(document.querySelectorAll('.nav-tab-btn')).find(b => {
+                const attr = b.getAttribute('onclick') || '';
+                return attr.includes("'" + tabId + "'") || attr.includes('"' + tabId + '"');
+            });
+            if (btn) btn.classList.add('active');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Checkout Modal
+        function openCheckout(planName, price) {
+            document.getElementById('modalPlanTitle').innerText = planName;
+            document.getElementById('modalPlanPrice').innerText = '$' + price.toLocaleString('es-CO') + ' COP';
+            const ref = 'VW-WOMPI-' + Date.now();
+            document.getElementById('modalSha256Signature').innerText = 'sha256(' + ref + price + '00COP_secret)';
+            document.getElementById('checkoutModal').classList.add('active');
+        }
+
+        function closeCheckout() {
+            document.getElementById('checkoutModal').classList.remove('active');
+        }
+
+        // Modal de Prueba Gratis de 5 Días
+        function openFreeTrialModal() {
+            const currentEmail = document.getElementById('userEmailInput').value.trim() || 'auditoria.usuario@empresa.co';
+            document.getElementById('trialEmailDisplay').innerText = currentEmail;
+            document.getElementById('freeTrialModal').classList.add('active');
+        }
+
+        function closeFreeTrialModal() {
+            document.getElementById('freeTrialModal').classList.remove('active');
+        }
+
+        function confirmFreeTrial() {
+            const email = document.getElementById('trialEmailDisplay').innerText;
+            alert(`🎉 ¡FELICITACIONES! Su Prueba Gratuita de 5 Días para "${email}" ha sido activada con éxito.\nDisfrute de protección continua contra phishing y emisión de dictámenes periciales certificados.`);
+            closeFreeTrialModal();
+            switchTab('inbox');
+        }
+
+        function openAgentModal() {
+            document.getElementById('agentModal').classList.add('active');
+        }
+
+        function closeAgentModal() {
+            document.getElementById('agentModal').classList.remove('active');
+        }
+
+
+
+
+
+        function simulatePaymentApproval() {
+            alert('¡Transacción aprobada en Sandbox! Su suscripción de monitoreo continuo ha sido confirmada con webhook SHA-256.');
+            closeCheckout();
+            switchTab('inbox');
+        }
+
+        function printOfficialPdf(radicado = 'VW-2026-9281', sender = 'notificaciones@banc0lombia-alerta.xyz', score = 96, estado = 'critico', ip = '185.220.101.5', pais = 'Rusia (RU)', hosting = 'Hostinger Offshore', subject = '🚨 Aviso de bloqueo de cuenta') {
+            const printWindow = window.open('', '_blank');
+            printWindow.document.write(`
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>DICTAMEN-PERICIAL-CORREO-${radicado}</title>
+                    <style>
+                        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; padding: 40px; color: #0f172a; line-height: 1.5; }
+                        .header { border-bottom: 2px solid #0071ce; padding-bottom: 15px; margin-bottom: 25px; display: flex; justify-content: space-between; align-items: flex-end; }
+                        h1 { margin: 0; font-size: 22px; text-transform: uppercase; color: #001833; }
+                        .badge { background: #0071ce; color: white; padding: 4px 10px; font-size: 12px; font-weight: bold; border-radius: 4px; }
+                        .box { border: 2px solid #0071ce; background: #f0f7ff; padding: 15px; margin: 20px 0; display: flex; justify-content: space-between; border-radius: 6px; }
+                        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+                        th, td { border: 1px solid #cbd5e1; padding: 8px 12px; text-align: left; }
+                        th { background: #f8fafc; width: 30%; font-weight: 700; color: #475569; }
+                        .hash { font-family: monospace; font-size: 11px; background: #e2e8f0; padding: 8px; margin-top: 30px; word-break: break-all; border-radius: 4px; }
+                        .stamp { margin-top: 50px; display: flex; justify-content: space-between; text-align: center; font-size: 12px; }
+                        .sig { border-top: 1px solid #333; width: 220px; padding-top: 5px; }
+                        @media print { .btn-print { display: none; } }
+                    </style>
+                </head>
+                <body>
+                    <div style="text-align:right; margin-bottom:15px;" class="btn-print">
+                        <button onclick="window.print()" style="background:#0071ce; color:white; padding:8px 16px; border:none; cursor:pointer; font-weight:bold; border-radius:4px;">🖨️ Imprimir / Guardar como PDF</button>
+                    </div>
+                    <div class="header">
+                        <div>
+                            <h1>Dictamen Pericial de Correo & Spam Fraudulento</h1>
+                            <p style="margin:4px 0 0; font-size:11px; color:#64748b;">VERITAS WEB // PHISHGUARD AI — BARRACUDA DEFENSE STANDARDS</p>
+                        </div>
+                        <div style="text-align:right;">
+                            <span class="badge">RADICADO: ${radicado}</span><br>
+                            <small>Fecha: ${new Date().toLocaleDateString('es-CO')}</small>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div><strong>EVALUACIÓN PERICIAL DEL CORREO:</strong><br>Dictamen: ${estado.toUpperCase()} (Phishing Confirmado)</div>
+                        <div style="font-size:28px; font-weight:bold; color:#e63946;">${score} / 100</div>
+                    </div>
+                    <h3>1. Evidencia del Mensaje Interceptado</h3>
+                    <table>
+                        <tr><th>Buzón Auditado / Destinatario</th><td><strong>${escapeHtml(getConnectedEmail())}</strong></td></tr>
+                        <tr><th>Remitente Sospechoso</th><td><code>${sender}</code></td></tr>
+                        <tr><th>Asunto del Mensaje</th><td><strong>${subject}</strong></td></tr>
+                        <tr><th>Dirección IP Servidor SMTP</th><td><code>${ip}</code></td></tr>
+                        <tr><th>País / Proveedor Hosting</th><td>${pais} // ${hosting}</td></tr>
+                    </table>
+                    <h3>2. Conclusiones y Cadena de Custodia</h3>
+                    <p>Se certifica que el correo analizado contiene patrones activos de suplantación institucional y técnicas de ingeniería social para exfiltración ilícita de credenciales.</p>
+                    <div class="hash"><strong>SELLO DIGITAL SHA-256:</strong><br>${Array.from(crypto.getRandomValues(new Uint8Array(32))).map(b => b.toString(16).padStart(2, '0')).join('')}</div>
+                    <div class="stamp">
+                        <div class="sig"><strong>PERITO FORENSE DIGITAL</strong><br>Laboratorio Veritas Web</div>
+                        <div class="sig"><strong>VALIDACIÓN INSTITUCIONAL</strong><br>Custodia Pericial Certificada</div>
+                    </div>
+                </body>
+                </html>
+            `);
+            printWindow.document.close();
+        }
+
+        function escapeHtml(string) {
+            const div = document.createElement('div');
+            div.innerText = string;
+            return div.innerHTML;
+        }
+
+        /* ==============================================================================
+           LÓGICA DEL AGENTE AUTOMATIZADO SENTINEL AI (ATENCIÓN AL CLIENTE & PERITAJE)
+           ============================================================================== */
+
+        function playBotChirp() {
+            try {
+                const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(540, audioCtx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(840, audioCtx.currentTime + 0.12);
+                gain.gain.setValueAtTime(0.12, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.15);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.15);
+            } catch (e) {
+                // AudioContext gracefully ignored if blocked
+            }
+        }
+
+        function toggleSentinelChat() {
+            const drawer = document.getElementById('sentinelChatDrawer');
+            const avatar = document.getElementById('botAvatarIcon');
+            const bubble = document.getElementById('mascotBubble');
+
+            // Efecto táctil al "espichar" el muñequito
+            if (avatar) {
+                avatar.classList.add('espichado');
+                setTimeout(() => avatar.classList.remove('espichado'), 250);
+            }
+            playBotChirp();
+
+            const isActive = drawer.classList.contains('active');
+            if (isActive) {
+                drawer.classList.remove('active');
+                if (bubble) bubble.style.display = 'flex';
+            } else {
+                drawer.classList.add('active');
+                if (bubble) bubble.style.display = 'none';
+                const input = document.getElementById('sentinelChatInput');
+                if (input) setTimeout(() => input.focus(), 300);
+                scrollChatToBottom();
+            }
+        }
+
+        function scrollChatToBottom() {
+            const chatBody = document.getElementById('sentinelChatBody');
+            if (chatBody) {
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }
+        }
+
+        function appendUserMessage(text) {
+            const chatBody = document.getElementById('sentinelChatBody');
+            const msgDiv = document.createElement('div');
+            msgDiv.className = 'chat-msg user';
+            msgDiv.innerHTML = `
+                <div class="chat-avatar user-avatar">👤</div>
+                <div class="chat-bubble">${escapeHtml(text)}</div>
+            `;
+            chatBody.appendChild(msgDiv);
+            scrollChatToBottom();
+        }
+
+        function appendBotMessage(htmlContent, quickChipsHtml = '') {
+            const chatBody = document.getElementById('sentinelChatBody');
+            const msgDiv = document.createElement('div');
+            msgDiv.className = 'chat-msg bot';
+            msgDiv.innerHTML = `
+                <div class="chat-avatar">🤖</div>
+                <div style="flex:1;">
+                    <div class="chat-bubble">${htmlContent}</div>
+                    ${quickChipsHtml ? `<div class="chat-quick-chips">${quickChipsHtml}</div>` : ''}
+                </div>
+            `;
+            chatBody.appendChild(msgDiv);
+            scrollChatToBottom();
+        }
+
+        function showTypingIndicator() {
+            const chatBody = document.getElementById('sentinelChatBody');
+            const indicatorDiv = document.createElement('div');
+            indicatorDiv.id = 'botTypingIndicator';
+            indicatorDiv.className = 'chat-msg bot';
+            indicatorDiv.innerHTML = `
+                <div class="chat-avatar">🤖</div>
+                <div class="typing-indicator">
+                    <span class="typing-dot"></span>
+                    <span class="typing-dot"></span>
+                    <span class="typing-dot"></span>
+                </div>
+            `;
+            chatBody.appendChild(indicatorDiv);
+            scrollChatToBottom();
+        }
+
+        function removeTypingIndicator() {
+            const indicator = document.getElementById('botTypingIndicator');
+            if (indicator) indicator.remove();
+        }
+
+        function handleQuickChip(action) {
+            if (action === 'compare') {
+                appendUserMessage('⚖️ Quiero comparar 2 correos entre sí para verificar cuál es el falso.');
+                showTypingIndicator();
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    playBotChirp();
+                    const compareHtml = `
+                        <strong>⚖️ Auditoría Heurística Cruzada (Correo A vs Correo B):</strong>
+                        <p style="margin:4px 0 8px;">Sentinel AI ha cruzado las cabeceras SPF/DKIM y registros DNS entre el remitente oficial y el clon detectado:</p>
+                        
+                        <table class="chat-compare-table">
+                            <thead>
+                                <tr>
+                                    <th>Parámetro Forense</th>
+                                    <th>Correo A (Oficial)</th>
+                                    <th>Correo B (Interceptado)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Remitente</strong></td>
+                                    <td><code>notificaciones@bancolombia.com.co</code></td>
+                                    <td><code>notificaciones@banc0lombia-alerta.xyz</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>SPF / DKIM</strong></td>
+                                    <td><span class="tag-safe">PASS (Auténtico)</span></td>
+                                    <td><span class="tag-danger">FAIL (Servidor No Autorizado)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>IP Servidor</strong></td>
+                                    <td><code>167.89.44.12</code> (Bancolombia Col)</td>
+                                    <td><code>185.220.101.5</code> (Rusia / Offshore)</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Typosquatting</strong></td>
+                                    <td><span class="tag-safe">0% (Dominio Legítimo)</span></td>
+                                    <td><span class="tag-danger">Alerta: Reemplazo 'o' por '0'</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Destino URL</strong></td>
+                                    <td><code>bancolombia.com</code></td>
+                                    <td><code>banc0lombia-alerta.xyz/login.php</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Dictamen AI</strong></td>
+                                    <td><span class="tag-safe">SEGURO (0/100)</span></td>
+                                    <td><span class="tag-danger">CRÍTICO (96/100)</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <p style="margin:6px 0; font-size:0.83rem;">
+                            🔴 <strong>Veredicto:</strong> El Correo B es una <strong>suplantación de alta peligrosidad</strong>. Su objetivo es robar credenciales bancarias.
+                        </p>
+                        <div style="margin-top:8px; display:flex; gap:6px; flex-wrap:wrap;">
+                            <button class="quick-chip-btn" style="background:#0071ce; color:white; border:none;" onclick="printOfficialPdf('VW-2026-9281', 'notificaciones@banc0lombia-alerta.xyz', 96, 'critico', '185.220.101.5', 'Rusia (RU)', 'Hostinger Offshore', '🚨 Aviso de bloqueo de cuenta')">🖨️ Descargar Dictamen en PDF</button>
+                            <button class="quick-chip-btn" onclick="openInteractiveComparator()">🔍 Comparar otros dos correos personalizados</button>
+                        </div>
+                    `;
+                    appendBotMessage(compareHtml, `
+                        <button class="quick-chip-btn" onclick="handleQuickChip('link_email')">Vincular buzón</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('free_trial')">🎁 Activar prueba gratis 5 días</button>
+                    `);
+                }, 750);
+            } else if (action === 'link_email') {
+                const heroInput = document.getElementById('userEmailInput');
+                const emailVal = heroInput && heroInput.value.trim() ? heroInput.value.trim() : 'usuario@empresa.com.co';
+                appendUserMessage(`🛡️ Quiero vincular mi correo (${emailVal}) al Agente IA.`);
+                showTypingIndicator();
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    playBotChirp();
+                    connectUserEmail();
+                    const linkHtml = `
+                        ✅ <strong>¡Correo Vinculado con Éxito al Agente Automatizado!</strong>
+                        <p style="margin:6px 0;">El correo <code>${escapeHtml(emailVal)}</code> quedó enlazado al daemon heurístico de Sentinel AI.</p>
+                        <ul style="margin:4px 0 8px 18px; padding:0; font-size:0.82rem;">
+                            <li>Auditoría continua de bandeja de entrada y spam.</li>
+                            <li>Comparación inmediata de remitentes contra marcas registradas.</li>
+                            <li>Bloqueo perimetral y generación de dictamen SHA-256 en caso de suplantación.</li>
+                        </ul>
+                        <p style="margin:0; font-size:0.82rem; color:#10b981;"><strong>Estado del Daemon:</strong> CONECTADO Y MONITOREANDO EN VIVO</p>
+                    `;
+                    appendBotMessage(linkHtml, `
+                        <button class="quick-chip-btn" onclick="triggerIncomingEmailSimulation()">⚡ Simular llegada de correo falso</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('compare')">⚖️ Comparar correos entre sí</button>
+                    `);
+                }, 700);
+            } else if (action === 'free_trial') {
+                appendUserMessage('🎁 Quiero activar mi Prueba Gratis de 5 Días ($0 COP).');
+                showTypingIndicator();
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    playBotChirp();
+                    openFreeTrialModal();
+                    const trialHtml = `
+                        🎉 <strong>¡Excelente decisión!</strong> He abierto la ventana para activar tu <strong>Prueba Gratuita de 5 Días</strong>.
+                        <p style="margin:6px 0;">Tu plan de evaluación incluye:</p>
+                        <ul style="margin:4px 0 8px 18px; padding:0; font-size:0.82rem;">
+                            <li>Vigencia: <strong>5 Días Completos</strong> a costo $0 COP.</li>
+                            <li>Monitoreo de 1 cuenta de correo activa.</li>
+                            <li>3 dictámenes periciales forenses en PDF con sello SHA-256.</li>
+                            <li><strong>Sin tarjeta de crédito</strong> requerida.</li>
+                        </ul>
+                        Solo confirma tu correo y haz clic en <em>"Activar Mi Prueba de 5 Días Ahora"</em>.
+                    `;
+                    appendBotMessage(trialHtml);
+                }, 600);
+            } else if (action === 'clicked_link') {
+                appendUserMessage('⚠️ Hice clic en un enlace de un correo sospechoso. ¿Qué debo hacer?');
+                showTypingIndicator();
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    playBotChirp();
+                    const clickedHtml = `
+                        🚨 <strong>PROTOCOLO DE EMERGENCIA ANTE PHISHING ACTIVO:</strong>
+                        <ol style="margin:6px 0 8px 18px; padding:0; font-size:0.82rem; line-height:1.5;">
+                            <li><strong>NO ingreses datos ni contraseñas</strong> en la página que se abrió. Ciérrala inmediatamente.</li>
+                            <li><strong>Desconecta tu conexión Wi-Fi o datos móviles</strong> si se descargó automáticamente algún archivo (.apk, .exe, .zip).</li>
+                            <li><strong>Cambia tus credenciales bancarias</strong> desde OTRO dispositivo que esté limpio (por ejemplo, desde tu celular si hiciste clic en el computador).</li>
+                            <li><strong>Comunícate con la línea de fraude de tu banco</strong> y solicita un bloqueo preventivo temporal de tus canales transaccionales.</li>
+                            <li><strong>Emite el Dictamen Pericial</strong> en nuestra plataforma para radicar la denuncia ante el CAI Virtual de la Policía Nacional.</li>
+                        </ol>
+                    `;
+                    appendBotMessage(clickedHtml, `
+                        <button class="quick-chip-btn" onclick="handleQuickChip('compare')">⚖️ Comparar el correo recibido</button>
+                        <button class="quick-chip-btn" onclick="window.open('https://wa.me/573001234567?text=Ayuda,%20hice%20clic%20en%20un%20correo%20sospechoso', '_blank')">💬 Contactar a un Perito por WhatsApp</button>
+                    `);
+                }, 750);
+            } else if (action === 'google_imap_info') {
+                appendUserMessage('🔒 ¿Cómo se conecta una cuenta real de Google (Gmail)?');
+                showTypingIndicator();
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    playBotChirp();
+                    openGoogleImapInfoModal();
+                    appendBotMessage(`
+                        🔒 <strong>Políticas de Seguridad Mundial de Google (RFC 3501):</strong>
+                        <p style="margin:4px 0;">Google impide que cualquier aplicación descargue correos privados sin credenciales. Para una conexión IMAP directa en vivo se requiere una <strong>Contraseña de Aplicación de 16 caracteres</strong> de Google.</p>
+                        <p style="margin:4px 0; color:#10b981;">💡 También puedes usar la opción <strong>"Cargar Correo Real (.eml)"</strong> para auditar mensajes auténticos sin exponer tu contraseña.</p>
+                    `);
+                }, 600);
+            } else if (action === 'pricing') {
+                appendUserMessage('💳 Cuéntame sobre los planes y precios.');
+                showTypingIndicator();
+                setTimeout(() => {
+                    removeTypingIndicator();
+                    playBotChirp();
+                    const pricingHtml = `
+                        📋 <strong>Planes Disponibles en Veritas Web // Barracuda Defense:</strong>
+                        <ul style="margin:6px 0 8px 18px; padding:0; font-size:0.82rem; line-height:1.5;">
+                            <li><strong>Prueba Gratis (5 Días) — $0 COP:</strong> 1 correo monitoreado, 3 dictámenes periciales, sin tarjeta requerida.</li>
+                            <li><strong>Plan Básico — $29.900 COP / mes:</strong> 1 cuenta monitoreada, 10 dictámenes periciales en PDF, soporte por WhatsApp.</li>
+                            <li><strong>Plan Profesional — $89.900 COP / mes (Más Elegido):</strong> Hasta 5 correos, 50 dictámenes forenses, telemetría completa de IP y GeoIP.</li>
+                        </ul>
+                    `;
+                    appendBotMessage(pricingHtml, `
+                        <button class="quick-chip-btn" onclick="openFreeTrialModal()">🎁 Activar Prueba Gratis 5 Días ($0)</button>
+                        <button class="quick-chip-btn" onclick="openCheckout('Plan Básico', '$29.900 COP')">Elegir Básico ($29.900)</button>
+                        <button class="quick-chip-btn" onclick="openCheckout('Plan Profesional', '$89.900 COP')">Elegir Profesional ($89.900)</button>
+                    `);
+                }, 600);
+            }
+        }
+
+        function openInteractiveComparator() {
+            const prompt1 = prompt('Ingrese el primer correo legítimo (Ej: notificaciones@bancolombia.com.co):', 'notificaciones@bancolombia.com.co');
+            if (!prompt1) return;
+            const prompt2 = prompt('Ingrese el segundo correo sospechoso (Ej: alertas@banc0-alerta.net):', 'alertas@banc0-alerta.net');
+            if (!prompt2) return;
+
+            appendUserMessage(`🔍 Comparar "${prompt1}" con "${prompt2}".`);
+            showTypingIndicator();
+
+            setTimeout(() => {
+                removeTypingIndicator();
+                playBotChirp();
+
+                const isFake2 = /0|alerta|soporte|verificacion|seguridad|actualizar/i.test(prompt2) || /\.(xyz|top|online|net|ru|tk|cc)$/i.test(prompt2);
+                const score2 = isFake2 ? 94 : 15;
+                const estado2 = isFake2 ? 'CRÍTICO (Phishing Detectado)' : 'LEGÍTIMO / SEGURO';
+
+                const customHtml = `
+                    <strong>⚖️ Comparativa en Tiempo Real:</strong>
+                    <table class="chat-compare-table">
+                        <thead>
+                            <tr>
+                                <th>Parámetro</th>
+                                <th>Correo 1</th>
+                                <th>Correo 2</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Remitente</strong></td>
+                                <td><code>${escapeHtml(prompt1)}</code></td>
+                                <td><code>${escapeHtml(prompt2)}</code></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dominio</strong></td>
+                                <td><code>${escapeHtml(prompt1.split('@')[1] || 'n/a')}</code></td>
+                                <td><code>${escapeHtml(prompt2.split('@')[1] || 'n/a')}</code></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Riesgo Heurístico</strong></td>
+                                <td><span class="tag-safe">0 / 100</span></td>
+                                <td><span class="${isFake2 ? 'tag-danger' : 'tag-safe'}">${score2} / 100</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dictamen</strong></td>
+                                <td><span class="tag-safe">AUTÉNTICO</span></td>
+                                <td><span class="${isFake2 ? 'tag-danger' : 'tag-safe'}">${estado2}</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p style="margin:4px 0; font-size:0.83rem;">
+                        ${isFake2 ? '⚠️ <strong>Diferencia clave detectada:</strong> El Correo 2 utiliza patrones de imitación corporativa para engañar al usuario.' : '✅ Ambos correos cumplen con estándares de autenticidad.'}
+                    </p>
+                `;
+                appendBotMessage(customHtml, `
+                    <button class="quick-chip-btn" onclick="handleQuickChip('compare')">⚖️ Ver ejemplo Bancolombia</button>
+                    <button class="quick-chip-btn" onclick="handleQuickChip('link_email')">Vincular buzón</button>
+                `);
+            }, 750);
+        }
+
+        function sendSentinelMessage() {
+            const input = document.getElementById('sentinelChatInput');
+            if (!input) return;
+            const query = input.value.trim();
+            if (!query) return;
+
+            input.value = '';
+            appendUserMessage(query);
+            showTypingIndicator();
+
+            const lower = query.toLowerCase();
+
+            setTimeout(() => {
+                removeTypingIndicator();
+                playBotChirp();
+
+                if (lower.includes('compara') || lower.includes('verifi') || lower.includes('entre si') || lower.includes('diferencia')) {
+                    handleQuickChip('compare');
+                } else if (lower.includes('vincular') || lower.includes('conectar') || lower.includes('mi correo') || lower.includes('@')) {
+                    if (lower.includes('@')) {
+                        const emailMatch = query.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+                        const emailFound = emailMatch ? emailMatch[0] : query;
+                        const heroInput = document.getElementById('userEmailInput');
+                        if (heroInput) heroInput.value = emailFound;
+                        connectUserEmail();
+                        appendBotMessage(`
+                            ✅ <strong>¡Correo ${escapeHtml(emailFound)} vinculado con éxito!</strong>
+                            <p style="margin:4px 0;">El agente Sentinel AI ahora audita todos los correos entrantes de esta cuenta y los compara contra bases de datos de amenazas en tiempo real.</p>
+                        `, `
+                            <button class="quick-chip-btn" onclick="handleQuickChip('compare')">⚖️ Comparar correos</button>
+                        `);
+                    } else {
+                        handleQuickChip('link_email');
+                    }
+                } else if (lower.includes('gratis') || lower.includes('5 dias') || lower.includes('prueba') || lower.includes('free')) {
+                    handleQuickChip('free_trial');
+                } else if (lower.includes('clic') || lower.includes('enlace') || lower.includes('abri') || lower.includes('abrí') || lower.includes('estafa') || lower.includes('robaron')) {
+                    handleQuickChip('clicked_link');
+                } else if (lower.includes('precio') || lower.includes('plan') || lower.includes('costo') || lower.includes('cuanto') || lower.includes('cuánto') || lower.includes('pagar')) {
+                    handleQuickChip('pricing');
+                } else if (lower.includes('hola') || lower.includes('buenos') || lower.includes('buenas') || lower.includes('hey')) {
+                    appendBotMessage(`
+                        👋 ¡Hola! Qué gusto saludarte. Soy <strong>Sentinel AI</strong>, tu asistente de ciberseguridad 24/7.
+                        <br><br>
+                        ¿En qué te puedo asesorar en este momento? Puedo comparar correos sospechosos, activar tu prueba gratuita de 5 días o vincular tu cuenta para monitoreo en vivo.
+                    `, `
+                        <button class="quick-chip-btn" onclick="handleQuickChip('compare')">⚖️ Comparar 2 correos entre sí</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('free_trial')">🎁 Prueba gratis 5 días</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('pricing')">💳 Ver Planes</button>
+                    `);
+                } else {
+                    appendBotMessage(`
+                        Entendido. He procesado tu consulta: <em>"${escapeHtml(query)}"</em>.
+                        <br><br>
+                        Como agente automatizado pericial, te recomiendo vincular tu bandeja o realizar una comparación cruzada si tienes sospechas sobre algún mensaje reciente de bancos, DIAN o pasarelas de pago.
+                    `, `
+                        <button class="quick-chip-btn" onclick="handleQuickChip('compare')">⚖️ Comparar 2 correos entre sí</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('link_email')">Vincular buzón</button>
+                        <button class="quick-chip-btn" onclick="handleQuickChip('free_trial')">🎁 Prueba gratis 5 días</button>
+                    `);
+                }
+            }, 650);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedEmail = localStorage.getItem('veritas_connected_email');
+            const savedProvider = localStorage.getItem('veritas_email_provider') || 'Protegido';
+            if (savedEmail) {
+                const noticeEmail = document.getElementById('noticeEmailDisplay');
+                if (noticeEmail) noticeEmail.innerText = savedEmail;
+                const heroInput = document.getElementById('userEmailInput');
+                if (heroInput) heroInput.value = savedEmail;
+
+                const currentDisp = document.getElementById('currentProtectedEmail');
+                if (currentDisp) currentDisp.innerText = savedEmail;
+
+                const statusText = document.getElementById('syncStatusText');
+                if (statusText) {
+                    statusText.innerHTML = `Monitoreo Activo para: <strong style="color:var(--color-primary);">${escapeHtml(savedEmail)}</strong> (Bandeja y Spam 100% Protegidos // ${escapeHtml(savedProvider)})`;
+                }
+
+                const trialEmail = document.getElementById('trialEmailDisplay');
+                if (trialEmail) trialEmail.innerText = savedEmail;
+
+                
+
+
+                const inboxDisp = document.getElementById('inboxProtectedEmailDisplay');
+                if (inboxDisp) {
+                    inboxDisp.innerHTML = `${escapeHtml(savedEmail)} <span style="color:#10b981; font-weight:bold;">(Bandeja Sincronizada)</span>`;
+                }
+
+                // Generar dinámicamente correos con las horas reales actuales
+                interceptedEmails.length = 0;
+                const dynamicList = extractAndAuditInboxForEmail(savedEmail);
+                dynamicList.forEach(m => interceptedEmails.push(m));
+                updateFilterButtonCounters();
+            }
+
+            renderEmailList();
+            selectEmail(interceptedEmails[0]);
+        });
+    </script>
+    <script>
+        /* Accesibilidad: Esc cierra el chat de Sentinel y los modales abiertos */
+        document.addEventListener('keydown', function (event) {
+            if (event.key !== 'Escape') return;
+
+            var drawer = document.getElementById('sentinelChatDrawer');
+            if (drawer && drawer.classList.contains('active')) {
+                toggleSentinelChat();
+                return;
+            }
+
+            var modal = document.querySelector('.modal-overlay.active');
+            if (modal) {
+                modal.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>

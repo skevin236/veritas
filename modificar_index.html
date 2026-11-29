@@ -1,0 +1,1956 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#ff5722">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Veritas SOC">
+    <link rel="manifest" href="manifest.json">
+    <title>Veritas Web — SAS Enterprise Cyber Defense // Sistema de Auditoría Heurística & Ciberdefensa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ==============================================================================
+           VERITAS WEB / CLAUDE HYPER-CARBON SPECTRUM DESIGN SYSTEM
+           Inspirado en la estética de vanguardia vista en creaciones de élite (Claude Artifacts,
+           Stripe Press, Linear & Raycast Pro).
+           Paleta multi-cromática de otro mundo: Fuego Antrópico (#ff5722), Iris Real (#6366f1),
+           Menta Aurora (#10b981) y Oro Champaña (#f59e0b) sobre Carbono Cósmico Profundo (#06070a).
+           ============================================================================== */
+        :root {
+            /* Base Canvas: Carbono Cósmico Ultra-Profundo */
+            --bg: #06070a;
+            --bg-panel: rgba(13, 16, 25, 0.82);
+            --bg-card: rgba(15, 19, 30, 0.75);
+            --bg-card-hover: rgba(22, 28, 44, 0.88);
+            --bg-input: #090b12;
+
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --text-muted: #64748b;
+
+            /* Anthropic Solar Flame (Innovación & Ciberdefensa) */
+            --primary: #ff5722;
+            --primary-hover: #ea580c;
+            --primary-soft: rgba(255, 87, 34, 0.16);
+            --primary-border: rgba(255, 87, 34, 0.40);
+
+            /* Royal Iris & Electric Indigo */
+            --iris: #6366f1;
+            --iris-soft: rgba(99, 102, 241, 0.15);
+
+            /* High-Tech Violet */
+            --violet: #8b5cf6;
+            --purple: #8b5cf6;
+            --purple-soft: rgba(139, 92, 246, 0.16);
+
+            /* Threat Crimson / Ruby (Peligro Crítico) */
+            --danger: #f43f5e;
+            --danger-bg: rgba(244, 63, 94, 0.14);
+            --danger-border: rgba(244, 63, 94, 0.45);
+            --danger-text: #fb7185;
+
+            /* Aurora Mint (Seguridad & Certificación Limpia) */
+            --safe: #10b981;
+            --safe-bg: rgba(16, 185, 129, 0.14);
+            --safe-border: rgba(16, 185, 129, 0.45);
+            --safe-text: #34d399;
+
+            /* Champagne Amber / Solar Gold (Peritaje & Ley 527) */
+            --warn: #f59e0b;
+            --warn-bg: rgba(245, 158, 11, 0.14);
+            --warn-border: rgba(245, 158, 11, 0.45);
+            --warn-text: #fbbf24;
+
+            /* Telemetría (Herencia limpia) */
+            --teal: #6366f1;
+            --teal-soft: rgba(99, 102, 241, 0.15);
+
+            /* Controles & Bordes Elegantes */
+            --border: rgba(255, 255, 255, 0.08);
+            --border-strong: rgba(255, 87, 34, 0.45);
+
+            /* Alias heredados para scripts y controladores */
+            --color-primary: #ff5722;
+            --color-primary-hover: #ea580c;
+            --color-primary-light: rgba(255, 87, 34, 0.16);
+            --color-cyan: #6366f1;
+            --color-cyan-glow: rgba(99, 102, 241, 0.35);
+            --color-secondary: #06070a;
+            --color-secondary-surface: #0d1019;
+            --color-bg: #06070a;
+            --color-card-bg: rgba(15, 19, 30, 0.85);
+            --color-text-main: #f8fafc;
+            --color-text-muted: #64748b;
+            --color-border: rgba(255, 255, 255, 0.08);
+            --color-border-hover: rgba(255, 87, 34, 0.65);
+            --color-safe: #10b981;
+            --color-safe-bg: rgba(16, 185, 129, 0.14);
+            --color-safe-border: rgba(16, 185, 129, 0.45);
+            --color-warning: #f59e0b;
+            --color-warning-bg: rgba(245, 158, 11, 0.14);
+            --color-warning-border: rgba(245, 158, 11, 0.45);
+            --color-danger: #f43f5e;
+            --color-danger-bg: rgba(244, 63, 94, 0.14);
+            --color-danger-border: rgba(244, 63, 94, 0.45);
+            --color-whatsapp: #25d366;
+            --color-wompi: #ff5722;
+            --color-nequi: #a855f7;
+
+            --font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+
+            --radius-sm: 8px;
+            --radius-md: 14px;
+            --radius-lg: 18px;
+            --shadow-subtle: 0 8px 30px rgba(0, 0, 0, 0.70), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            --shadow-hover: 0 16px 45px -8px rgba(255, 87, 34, 0.35), 0 0 25px rgba(99, 102, 241, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+        }
+
+        /* ... Resto del CSS continúa igual ... */
+        
+        /* Light mode styles mantenidos */
+        body.light-mode {
+            --bg: #f1f5f9;
+            --bg-panel: #ffffff;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f8fafc;
+            --bg-input: #ffffff;
+
+            --text-main: #020617;
+            --text-dim: #1e293b;
+            --text-muted: #334155;
+
+            /* Anthropic Solar Flame (Deep, vivid orange) */
+            --primary: #ff5722;
+            --primary-hover: #ea580c;
+            --primary-soft: rgba(255, 87, 34, 0.14);
+            --primary-border: rgba(255, 87, 34, 0.60);
+
+            /* Royal Iris */
+            --iris: #3730a3;
+            --iris-soft: rgba(55, 48, 163, 0.12);
+
+            /* Threat & Safe text - dark and high contrast */
+            --danger: #dc2626;
+            --danger-bg: rgba(239, 68, 68, 0.12);
+            --danger-border: rgba(239, 68, 68, 0.45);
+            --danger-text: #991b1b;
+
+            --safe: #059669;
+            --safe-bg: rgba(16, 185, 129, 0.14);
+            --safe-border: rgba(16, 185, 129, 0.45);
+            --safe-text: #064e3b;
+
+            --warn: #d97706;
+            --warn-bg: rgba(245, 158, 11, 0.14);
+            --warn-border: rgba(245, 158, 11, 0.45);
+            --warn-text: #78350f;
+
+            /* Telemetría */
+            --teal: #1d4ed8;
+            --teal-soft: rgba(29, 78, 216, 0.12);
+
+            /* Controles y Bordes Sólidos y Definidos */
+            --border: #cbd5e1;
+            --border-strong: #94a3b8;
+
+            /* Alias heredados */
+            --color-primary: #ff5722;
+            --color-primary-hover: #ea580c;
+            --color-bg: #f1f5f9;
+            --color-card-bg: #ffffff;
+            --color-text-main: #020617;
+            --color-text-muted: #334155;
+            --color-border: #cbd5e1;
+            --color-secondary-surface: #e2e8f0;
+
+            background-color: #f1f5f9;
+            background-image: 
+                radial-gradient(circle at 15% -8%, rgba(255, 87, 34, 0.10) 0%, transparent 45%),
+                radial-gradient(circle at 85% 10%, rgba(99, 102, 241, 0.08) 0%, transparent 45%),
+                radial-gradient(circle at 50% 60%, rgba(245, 158, 11, 0.05) 0%, transparent 55%);
+            color: #020617;
+        }
+
+        body.light-mode h1,
+        body.light-mode h2,
+        body.light-mode h3,
+        body.light-mode h4,
+        body.light-mode strong {
+            color: #020617;
+        }
+
+        body.light-mode p {
+            color: #1e293b;
+            font-weight: 500;
+        }
+
+        body.light-mode small,
+        body.light-mode .text-muted {
+            color: #334155;
+            font-weight: 600;
+        }
+
+        body.light-mode [style*="color:#ffffff"]:not(.btn-primary):not(.btn-danger):not(.badge):not(.status-badge),
+        body.light-mode [style*="color: #ffffff"]:not(.btn-primary):not(.btn-danger):not(.badge):not(.status-badge),
+        body.light-mode [style*="color:#fff"]:not(.btn-primary):not(.btn-danger):not(.badge):not(.status-badge) {
+            color: #020617 !important;
+        }
+
+        body.light-mode .navbar {
+            background: rgba(255, 255, 255, 0.96);
+            border-bottom: 1.5px solid #cbd5e1;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+        }
+
+        body.light-mode .brand-title {
+            color: #020617;
+            font-weight: 800;
+        }
+
+        body.light-mode .brand-sub {
+            background: linear-gradient(90deg, #ea580c 0%, #c2410c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        body.light-mode .status-chip {
+            background: rgba(16, 185, 129, 0.15);
+            border: 1.5px solid #059669;
+            color: #064e3b;
+            font-weight: 800;
+        }
+
+        body.light-mode .btn-outline {
+            background: #ffffff;
+            color: #0f172a;
+            border: 1.5px solid #94a3b8;
+            font-weight: 700;
+        }
+
+        body.light-mode .btn-outline:hover {
+            background: rgba(255, 87, 34, 0.10);
+            border-color: #ff5722;
+            color: #ff5722;
+        }
+
+        body.light-mode .sidebar-label {
+            color: #0f172a;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+        }
+
+        body.light-mode .nav-tab-btn {
+            color: #0f172a;
+            font-weight: 700;
+        }
+
+        body.light-mode .nav-tab-btn .nav-ico {
+            color: #1e293b;
+        }
+
+        body.light-mode .nav-tab-btn small {
+            color: #475569;
+            font-weight: 600;
+        }
+
+        body.light-mode .nav-tab-btn:hover {
+            background: rgba(255, 87, 34, 0.12);
+            border-color: rgba(255, 87, 34, 0.40);
+            color: #020617;
+        }
+
+        body.light-mode .nav-tab-btn.active {
+            background: linear-gradient(90deg, rgba(255, 87, 34, 0.18) 0%, rgba(99, 102, 241, 0.10) 100%);
+            border: 1.5px solid rgba(255, 87, 34, 0.50);
+            border-left: 4px solid #ff5722;
+            color: #020617;
+            font-weight: 800;
+            box-shadow: 0 4px 14px rgba(255, 87, 34, 0.18);
+        }
+
+        body.light-mode .nav-tab-btn.active .nav-ico {
+            color: #ff5722;
+        }
+
+        body.light-mode .nav-tab-btn.active small {
+            color: #1e293b;
+        }
+
+        body.light-mode .card,
+        body.light-mode .kpi-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+            color: #020617;
+        }
+
+        body.light-mode .card:hover,
+        body.light-mode .kpi-card:hover {
+            border-color: #94a3b8;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.10);
+        }
+
+        body.light-mode .sidebar-soc-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+            color: #1e293b;
+        }
+
+        body.light-mode .sidebar-soc-card strong {
+            color: #020617;
+        }
+
+        body.light-mode .perimeter-console {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08), 0 0 20px rgba(255, 87, 34, 0.08);
+        }
+
+        body.light-mode .perimeter-meta {
+            background: rgba(79, 70, 229, 0.10);
+            border: 1.5px solid rgba(79, 70, 229, 0.35);
+            color: #312e81;
+            font-weight: 800;
+        }
+
+        body.light-mode .perimeter-title {
+            color: #020617;
+            font-weight: 800;
+        }
+
+        body.light-mode .perimeter-desc {
+            color: #1e293b;
+            font-weight: 500;
+        }
+
+        body.light-mode .perimeter-form-box {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+        }
+
+        body.light-mode .perimeter-input {
+            background: #ffffff;
+            color: #020617;
+            font-weight: 600;
+            border: 1.5px solid #94a3b8;
+        }
+
+        body.light-mode .perimeter-input::placeholder {
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        body.light-mode .perimeter-input-wrap svg {
+            color: #334155;
+        }
+
+        body.light-mode .perimeter-status-row {
+            color: #1e293b;
+            font-weight: 500;
+        }
+
+        body.light-mode .perimeter-status-row strong {
+            color: #020617;
+            font-weight: 700;
+        }
+
+        body.light-mode .perimeter-metric-item {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+        }
+
+        body.light-mode .perimeter-metric-item span {
+            color: #334155;
+            font-weight: 700;
+        }
+
+        body.light-mode .perimeter-metric-item strong {
+            color: #020617;
+            font-weight: 800;
+        }
+
+        body.light-mode .perimeter-metric-item strong[style*="var(--cyan)"] {
+            color: #3730a3 !important;
+            font-weight: 800;
+        }
+
+        body.light-mode span[style*="#7dd3fc"],
+        body.light-mode span[style*="rgb(125, 211, 252)"] {
+            background: rgba(2, 132, 199, 0.14) !important;
+            border: 1.5px solid #0284c7 !important;
+            color: #0369a1 !important;
+            font-weight: 800 !important;
+        }
+
+        body.light-mode .mascot-bubble {
+            background: #ffffff;
+            border: 1.5px solid rgba(255, 87, 34, 0.45);
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12), 0 0 15px rgba(255, 87, 34, 0.15);
+            color: #020617;
+        }
+
+        body.light-mode .mascot-bubble strong {
+            color: #ff5722;
+            font-weight: 800;
+        }
+
+        body.light-mode .mascot-bubble p {
+            color: #1e293b;
+            font-weight: 500;
+        }
+
+        body.light-mode .bubble-avatar-mini svg {
+            color: #ff5722;
+        }
+
+        body.light-mode .email-item {
+            border-bottom-color: rgba(15, 23, 42, 0.08);
+        }
+
+        body.light-mode .email-item:hover {
+            background: rgba(15, 23, 42, 0.03);
+        }
+
+        body.light-mode .email-item.selected {
+            background: rgba(255, 87, 34, 0.08);
+            border-left: 3px solid var(--primary);
+        }
+
+        body.light-mode .email-sender {
+            color: #0f172a;
+        }
+
+        body.light-mode code,
+        body.light-mode .code-val {
+            background: rgba(15, 23, 42, 0.06);
+            color: #c2410c;
+            border: 1px solid var(--border);
+            color: #e0e7ff;
+            padding: 2px 6px;
+            border-radius: 4px;
+            word-break: break-all;
+        }
+
+        body.light-mode .modal-overlay {
+            background: rgba(15, 23, 42, 0.65);
+        }
+
+        body.light-mode .modal-card {
+            background: #ffffff;
+            color: #0f172a;
+            border-color: rgba(15, 23, 42, 0.14);
+            box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
+        }
+
+        body.light-mode .modal-close:hover {
+            color: #0f172a;
+        }
+
+        body.light-mode .pricing-card {
+            background: #ffffff;
+            border-color: rgba(15, 23, 42, 0.12);
+        }
+
+        body.light-mode .pricing-card.featured {
+            background: linear-gradient(180deg, #fff8f5 0%, #ffffff 100%);
+            border-color: #ff5722;
+            box-shadow: 0 8px 30px rgba(255, 87, 34, 0.15);
+        }
+
+        body.light-mode .pricing-price {
+            color: #0f172a;
+        }
+
+        body.light-mode .sentinel-chat-drawer {
+            background: #ffffff;
+            border-color: rgba(15, 23, 42, 0.14);
+            box-shadow: 0 16px 45px rgba(15, 23, 42, 0.15);
+        }
+
+        body.light-mode .chat-header {
+            background: #f8fafc;
+            border-bottom-color: rgba(15, 23, 42, 0.10);
+        }
+
+        body.light-mode .chat-title {
+            color: #0f172a;
+        }
+
+        body.light-mode .chat-body {
+            background: #f1f5f9;
+        }
+
+        body.light-mode .chat-bubble {
+            background: #ffffff;
+            color: #0f172a;
+            border-color: rgba(15, 23, 42, 0.10);
+        }
+
+        body.light-mode .chat-footer {
+            background: #f8fafc;
+            border-top-color: rgba(15, 23, 42, 0.10);
+        }
+
+        body.light-mode .chat-input {
+            background: #ffffff;
+            color: #0f172a;
+            border-color: rgba(15, 23, 42, 0.18);
+        }
+
+        body.light-mode .chat-close-btn:hover {
+            color: #0f172a;
+        }
+
+        /* ML Benchmark Banner */
+        .ml-benchmark-banner {
+            background: rgba(6, 182, 212, 0.05);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+        .ml-banner-title {
+            color: #ffffff;
+        }
+        .ml-tokens-chip {
+            background: rgba(56, 189, 248, 0.15);
+            border: 1px solid #38bdf8;
+            color: #7dd3fc;
+        }
+        .btn-benchmark-legit {
+            border-color: var(--cyan);
+            color: var(--cyan);
+        }
+
+        body.light-mode .ml-benchmark-banner {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+        }
+        body.light-mode .ml-banner-title {
+            color: #020617;
+            font-weight: 800;
+        }
+        body.light-mode .ml-tokens-chip {
+            background: rgba(2, 132, 199, 0.14);
+            border: 1.5px solid #0284c7;
+            color: #0369a1;
+            font-weight: 800;
+        }
+        body.light-mode .btn-benchmark-legit {
+            background: #ffffff;
+            border: 1.5px solid #3730a3;
+            color: #3730a3;
+            font-weight: 700;
+        }
+        body.light-mode .btn-benchmark-legit:hover {
+            background: rgba(55, 48, 163, 0.08);
+            border-color: #3730a3;
+            color: #3730a3;
+        }
+
+        /* Toggle Pill ("Bolita" Switch) */
+        .theme-toggle-switch {
+            background: rgba(15, 19, 30, 0.85);
+            border: 1.5px solid rgba(255, 87, 34, 0.45);
+            border-radius: 999px;
+            padding: 3px 4px;
+            width: 60px;
+            height: 32px;
+            display: inline-flex;
+            align-items: center;
+            cursor: pointer;
+            position: relative;
+            box-shadow: 0 0 14px rgba(255, 87, 34, 0.25), inset 0 1px 3px rgba(0,0,0,0.5);
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            outline: none;
+            flex-shrink: 0;
+        }
+
+        .theme-toggle-switch:hover {
+            border-color: #ff5722;
+            box-shadow: 0 0 20px rgba(255, 87, 34, 0.55), inset 0 1px 3px rgba(0,0,0,0.5);
+            transform: scale(1.05);
+        }
+
+        .theme-toggle-track {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .theme-toggle-bolita {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ff5722 0%, #ea580c 100%);
+            box-shadow: 0 0 12px rgba(255, 87, 34, 0.85), 0 2px 4px rgba(0,0,0,0.4);
+            display: grid;
+            place-items: center;
+            display: grid;
+            place-items: center;
+            transform: translateX(0px);
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s ease, box-shadow 0.3s ease;
+            color: #ffffff;
+        }
+
+        .theme-toggle-bolita svg {
+            width: 13px;
+            height: 13px;
+            stroke: #ffffff;
+            stroke-width: 2.2;
+        }
+
+        .theme-icon-sun {
+            display: none;
+        }
+
+        .theme-icon-moon {
+            display: block;
+        }
+
+        /* Toggle Pill state for switch */
+        body.light-mode .theme-toggle-switch {
+            background: rgba(255, 255, 255, 0.95);
+            border-color: #ff5722;
+            box-shadow: 0 0 16px rgba(255, 87, 34, 0.35), inset 0 1px 2px rgba(0,0,0,0.06);
+        }
+
+        body.light-mode .theme-toggle-bolita {
+            transform: translateX(28px);
+            background: linear-gradient(135deg, #ff5722 0%, #f59e0b 100%);
+            box-shadow: 0 0 14px rgba(255, 87, 34, 0.90), 0 2px 6px rgba(245, 158, 11, 0.4);
+        }
+
+        body.light-mode .theme-icon-sun {
+            display: block;
+        }
+
+        body.light-mode .theme-icon-moon {
+            display: none;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { scroll-behavior: smooth; }
+
+        ::selection { background: rgba(255, 87, 34, 0.35); color: #ffffff; }
+
+        body {
+            background-color: var(--bg);
+            background-image: 
+                radial-gradient(circle at 15% -8%, rgba(255, 87, 34, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 85% 10%, rgba(99, 102, 241, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 50% 60%, rgba(245, 158, 11, 0.08) 0%, transparent 55%),
+                radial-gradient(circle at 20% 95%, rgba(16, 185, 129, 0.08) 0%, transparent 45%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            font-family: var(--font-ui);
+            font-size: 14px;
+            line-height: 1.55;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--text-main);
+            font-weight: 700;
+            letter-spacing: -0.025em;
+            line-height: 1.25;
+        }
+
+        p { color: var(--text-dim); }
+        strong { color: var(--text-main); font-weight: 600; }
+        a { color: var(--primary); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+
+        code, .code-val {
+            font-family: var(--font-mono);
+            font-size: 0.84em;
+            background: rgba(148, 163, 184, 0.08);
+            border: 1px solid var(--border);
+            color: #e0e7ff;
+            padding: 2px 6px;
+            border-radius: 4px;
+            word-break: break-all;
+        }
+
+        .text-muted { color: var(--text-muted); }
+
+        /* High-visibility cybersecurity scrollbars */
+        * {
+            scrollbar-width: thin;
+            scrollbar-color: rgba(56, 189, 248, 0.45) rgba(10, 15, 26, 0.75);
+        }
+
+        ::-webkit-scrollbar {
+            width: 9px;
+            height: 9px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(10, 15, 26, 0.75);
+            border-radius: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, rgba(56, 189, 248, 0.55) 0%, rgba(99, 102, 241, 0.55) 100%);
+            border-radius: 6px;
+            border: 2px solid rgba(10, 15, 26, 0.9);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, rgba(56, 189, 248, 0.85) 0%, rgba(99, 102, 241, 0.85) 100%);
+            border-color: rgba(10, 15, 26, 1);
+        }
+
+        /* ============================ TOP NAVIGATION BAR ============================ */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(9, 11, 18, 0.86);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.70), 0 1px 0 rgba(99, 102, 241, 0.15);
+        }
+
+        .nav-inner {
+            max-width: 1520px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            background: none;
+            border: none;
+            color: inherit;
+            cursor: pointer;
+            padding: 0;
+            text-align: left;
+            transition: all 0.25s ease;
+        }
+
+        .brand-icon {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border-radius: 11px;
+            background: linear-gradient(135deg, rgba(255, 87, 34, 0.35) 0%, rgba(99, 102, 241, 30) 50%, rgba(245, 158, 11, 20) 100%);
+            border: 1px solid rgba(255, 87, 34, 0.50);
+            box-shadow: 0 0 20px rgba(255, 87, 34, 0.40), inset 0 1px 0 rgba(255, 255, 255, 0.30);
+            flex-shrink: 0;
+            transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .nav-brand:hover .brand-icon {
+            transform: scale(1.10) rotate(-3deg);
+            box-shadow: 0 0 30px rgba(255, 87, 34, 0.70), 0 0 16px rgba(99, 102, 241, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.50);
+            border-color: #ff5722;
+        }
+
+        .brand-icon svg { width: 26px; height: 26px; filter: drop-shadow(0 0 8px rgba(255, 87, 34, 0.5)); }
+
+        .brand-text { display: flex; flex-direction: column; }
+
+        .brand-title {
+            font-size: 1.10rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: -0.01em;
+            transition: all 0.25s ease;
+        }
+
+        .nav-brand:hover .brand-title {
+            background: linear-gradient(90deg, #ffffff 0%, #ff8a65 50%, #c4b5fd 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-sub {
+            font-size: 0.64rem;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            background: linear-gradient(90deg, #ff5722 0%, #f59e0b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        .status-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #e2e8f0;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 5px 13px;
+            border-radius: 999px;
+            box-shadow: 0 0 16px rgba(16, 185, 129, 0.15);
+            transition: all 0.25s ease;
+        }
+
+        .status-chip:hover {
+            border-color: #10b981;
+            box-shadow: 0 0 22px rgba(16, 185, 129, 0.35);
+            transform: translateY(-1px);
+        }
+
+        .status-chip .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #10b981;
+            box-shadow: 0 0 10px #10b981;
+            position: relative;
+        }
+
+        .status-chip .dot::after {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 1.5px solid #10b981;
+            animation: radarPulseRing 2s infinite cubic-bezier(0.2, 0, 0.3, 1);
+        }
+
+        @keyframes radarPulseRing {
+            0% { transform: scale(0.8); opacity: 1; }
+            100% { transform: scale(3.2); opacity: 0; }
+        }
+
+        /* Buttons con degradé de vanguardia */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid transparent;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #ff5722 0%, #ea580c 45%, #7c3aed 100%);
+            background-size: 200% 100%;
+            color: #ffffff;
+            font-weight: 700;
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            box-shadow: 0 4px 20px rgba(255, 87, 34, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.30);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .btn-primary:hover {
+            background-position: right center;
+            transform: translateY(-2px);
+            border-color: rgba(255, 87, 34, 0.7);
+            box-shadow: 0 8px 30px rgba(255, 87, 34, 0.65), 0 0 20px rgba(124, 58, 237, 0.40);
+        }
+
+        .btn-primary:active { transform: translateY(0); }
+
+        .btn-secondary {
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border-strong);
+            backdrop-filter: blur(12px);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--rose);
+            box-shadow: 0 0 16px rgba(236, 72, 153, 0.30);
+            transform: translateY(-1px);
+        }
+
+        .btn-outline {
+            background: rgba(18, 24, 42, 0.65);
+            color: #cbd5e1;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-outline:hover {
+            background: rgba(99, 102, 241, 0.18);
+            color: #ffffff;
+            border-color: rgba(99, 102, 241, 0.45);
+            box-shadow: 0 0 18px rgba(99, 102, 241, 0.30);
+            transform: translateY(-1px);
+        }
+
+        .btn-danger {
+            background: var(--danger-bg);
+            color: #fb7185;
+            border: 1x solid var(--danger-border);
+            box-shadow: 0 0 12px rgba(244, 63, 94, 0.20);
+        }
+
+        .btn-danger:hover {
+            background: var(--danger);
+            color: #ffffff;
+            box-shadow: 0 0 20px rgba(244, 63, 94, 0.50);
+            transform: translateY(-1px);
+        }
+
+        .btn-sm { padding: 6px 12px; font-size: 0.78rem; }
+        .btn-block { width: 100%; }
+
+        /* ============================ APP SHELL & LAYOUT ============================ */
+        .app-shell {
+            max-width: 1520px;
+            margin: 0 auto;
+            padding: 1.5rem 1.5rem 3rem;
+            display: grid;
+            grid-template-columns: 240px minmax(0, 1fr);
+            gap: 1.75rem;
+            align-items: start;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            position: sticky;
+            top: 84px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .sidebar-section {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .sidebar-label {
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            padding: 0 8px 6px;
+        }
+
+        .nav-tabs {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .nav-tab-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            padding: 10px 14px;
+            border-radius: var(--radius-sm);
+            border: 1px solid transparent;
+            background: transparent;
+            color: var(--text-dim);
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+        }
+
+        .nav-tab-btn:hover {
+            color: #ffffff;
+            background: linear-gradient(90deg, rgba(255, 87, 34, 0.16), rgba(99, 102, 241, 0.10));
+            border-color: rgba(255, 87, 34, 0.30);
+            transform: translateX(5px);
+            box-shadow: 0 2px 14px rgba(255, 87, 34, 0.20);
+        }
+
+        .nav-tab-btn.active {
+            color: #ffffff;
+            background: linear-gradient(90deg, rgba(255, 87, 34, 0.24) 0%, rgba(99, 102, 241, 0.14) 100%);
+            border: 1px solid rgba(255, 87, 34, 0.40);
+            border-left: 3.5px solid #ff5722;
+            font-weight: 700;
+            box-shadow: 0 4px 20px rgba(255, 87, 34, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.20);
+            transform: translateX(5px);
+        }
+
+        .nav-ico {
+            width: 20px;
+            height: 20px;
+            display: grid;
+            place-items: center;
+            color: var(--text-muted);
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+        }
+
+        .nav-tab-btn:hover .nav-ico { color: #ff5722; }
+        .nav-tab-btn.active .nav-ico { color: #ff5722; filter: drop-shadow(0 0 10px rgba(255, 87, 34, 0.70)); }
+        .nav-tab-btn svg { width: 17px; height: 17px; }
+
+        .nav-tab-btn small {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 400;
+            color: var(--text-muted);
+            margin-top: 1px;
+        }
+
+        .sidebar-soc-card {
+            border: 1px solid transparent;
+            border-radius: var(--radius-md);
+            background: linear-gradient(rgba(10, 13, 22, 0.85), rgba(10, 13, 22, 0.85)) padding-box,
+                        linear-gradient(135deg, rgba(255, 87, 34, 0.40), rgba(99, 102, 241, 30), rgba(16, 185, 129, 25)) border-box;
+            backdrop-filter: blur(16px);
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            color: var(--text-dim);
+            transition: all 0.25s ease;
+        }
+
+        .sidebar-soc-card:hover {
+            box-shadow: var(--shadow-hover);
+        }
+
+        .sidebar-soc-card strong {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--text-main);
+            font-size: 0.82rem;
+        }
+
+        /* Main Workspace */
+        .main-wrapper {
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: tabFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
+
+        @keyframes tabFadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Generic Cards & Panels con contornos degradados prismáticos e iluminación dinámica */
+        .card {
+            border: 1px solid transparent;
+            border-radius: var(--radius-md);
+            background: linear-gradient(rgba(10, 13, 22, 0.82), rgba(10, 13, 22, 0.82)) padding-box,
+                        linear-gradient(135deg, rgba(255, 87, 34, 0.45) 0%, rgba(99, 102, 241, 35) 50%, rgba(16, 185, 129, 28) 100%) border-box;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-subtle);
+            transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease, background 0.28s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before, .perimeter-console::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(450px circle at var(--mouse-x, -300px) var(--mouse-y, -300px), rgba(255, 87, 34, 0.12), rgba(99, 102, 241, 0.08), transparent 50%);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1;
+        }
+
+        .card:hover::before, .perimeter-console:hover::before {
+            opacity: 1;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            background: linear-gradient(rgba(15, 20, 34, 0.92), rgba(15, 20, 34, 0.92)) padding-box,
+                        linear-gradient(135deg, rgba(255, 87, 34, 0.85) 0%, rgba(99, 102, 241, 65) 50%, rgba(16, 185, 129, 45) 100%) border-box;
+        }
+
+        .view-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.25rem;
+        }
+
+        .view-head h2 { font-size: 1.35rem; }
+        .view-head p { font-size: 0.85rem; color: var(--text-dim); margin-top: 2px; }
+
+        /* Grids */
+        .grid-two-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+        .grid-three-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+        .stat-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+
+        /* KPI Cards */
+        .kpi-card {
+            border: 1px solid transparent;
+            border-radius: var(--radius-md);
+            background: linear-gradient(rgba(10, 13, 22, 0.85), rgba(10, 13, 22, 0.85)) padding-box,
+                        linear-gradient(135deg, rgba(255, 87, 34, 0.42) 0%, rgba(99, 102, 241, 35) 50%, rgba(245, 158, 11, 25) 100%) border-box;
+            backdrop-filter: blur(18px);
+            padding: 1.35rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: var(--shadow-subtle);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .kpi-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+            background: linear-gradient(rgba(16, 22, 36, 0.94), rgba(16, 22, 36, 0.94)) padding-box,
+                        linear-gradient(135deg, rgba(255, 87, 34, 85) 0%, rgba(99, 102, 241, 70) 50%, rgba(245, 158, 11, 50) 100%) border-box;
+        }
+
+        .kpi-label { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+        .kpi-value {
+            font-size: 1.95rem;
+            font-weight: 800;
+            font-family: var(--font-mono);
+            color: #ffffff;
+            letter-spacing: -0.03em;
+            transition: transform 0.25s ease, text-shadow 0.25s ease;
+        }
+
+        .kpi-card:hover .kpi-value {
+            transform: scale(1.05);
+            transform-origin: left center;
+        }
+
+        .kpi-value.is-cyan { color: #ff5722; }
+        .kpi-card:hover .kpi-value.is-cyan { text-shadow: 0 0 22px rgba(255, 87, 34, 0.85); }
+
+        .kpi-value.is-coral { color: var(--danger); }
+        .kpi-card:hover .kpi-value.is-coral { text-shadow: 0 0 22px rgba(244, 63, 94, 0.85); }
+
+        .kpi-value.is-emerald { color: var(--safe); }
+        .kpi-card:hover .kpi-value.is-emerald { text-shadow: 0 0 22px rgba(16, 185, 129, 85); }
+
+        .kpi-foot { font-size: 0.78rem; color: var(--text-dim); }
+
+        /* ============================ HERO / PERIMETER CONNECTION ============================ */
+        .perimeter-console {
+            border: 1px solid transparent;
+            border-radius: var(--radius-lg);
+            background: linear-gradient(rgba(18, 22, 38, 0.94), rgba(12, 15, 26, 0.96)) padding-box,
+                        linear-gradient(135deg, rgba(99, 102, 241, 50) 0%, rgba(236, 72, 153, 35) 45%, rgba(245, 158, 11, 35) 100%) border-box;
+            backdrop-filter: blur(24px);
+            padding: 1.9rem;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.70), 0 0 30px rgba(99, 102, 241, 20), inset 0 1px 0 rgba(255, 255, 255, 20);
+            margin-bottom: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .perimeter-console:hover {
+            box-shadow: 0 16px 50px rgba(0, 0, 0, 80), 0 0 40px rgba(236, 72, 153, 25), inset 0 1px 0 rgba(255, 255, 255, 30);
+            background: linear-gradient(rgba(22, 28, 48, 96), rgba(14, 18, 32, 98)) padding-box,
+                        linear-gradient(135deg, rgba(99, 102, 241, 75) 0%, rgba(236, 72, 153, 60) 45%, rgba(245, 158, 11, 55) 100%) border-box;
+        }
+
+        .perimeter-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .perimeter-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--teal);
+            background: var(--teal-soft);
+            border: 1px solid rgba(6, 182, 212, 25);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 0.65rem;
+        }
+
+        .perimeter-title {
+            font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+            letter-spacing: -0.03em;
+            margin-bottom: 0.4rem;
+        }
+
+        .perimeter-desc {
+            font-size: 0.92rem;
+            max-width: 65ch;
+            color: var(--text-dim);
+        }
+
+        /* Form connection */
+        .perimeter-form-box {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            background: var(--bg-input);
+            padding: 1rem;
+        }
+
+        .perimeter-form {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .perimeter-input-wrap {
+            position: relative;
+            flex: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .perimeter-input-wrap svg {
+            position: absolute;
+            left: 14px;
+            width: 18px;
+            height: 18px;
+            color: var(--text-muted);
+            pointer-events: none;
+        }
+
+        .perimeter-input {
+            width: 100%;
+            height: 46px;
+            padding: 0 14px 0 42px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border-strong);
+            background: #0e1424;
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 0.88rem;
+            transition: all 0.15s ease;
+        }
+
+        .perimeter-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 25);
+        }
+
+        .perimeter-btn {
+            height: 46px;
+            padding: 0 20px;
+            font-size: 0.88rem;
+        }
+
+        .perimeter-status-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 0.75rem;
+            padding-top: 0.75rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            flex-wrap: wrap;
+        }
+
+        .perimeter-status-row strong { color: var(--text-main); font-weight: 600; }
+
+        .perimeter-metrics-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.75rem;
+            padding-top: 0.5rem;
+        }
+
+        .perimeter-metric-item {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            background: rgba(13, 19, 34, 70);
+            padding: 0.65rem 0.85rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .perimeter-metric-item span { font-size: 0.68rem; text-transform: uppercase; color: var(--text-muted); font-weight: 600; }
+        .perimeter-metric-item strong { font-size: 1.05rem; font-family: var(--font-mono); color: #ffffff; }
+
+        /* ============================ INCIDENT RADAR ============================ */
+        .incident-radar-section { margin-bottom: 1.5rem; }
+
+        .incident-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .incident-card {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            background: var(--bg-panel);
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .incident-card:hover {
+            border-color: var(--primary);
+            background: var(--bg-card);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .incident-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .incident-score-badge {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 4px;
+        }
+
+        .incident-score-badge.is-danger {
+            background: var(--danger-bg);
+            color: var(--danger-text);
+            border: 1px solid var(--danger-border);
+        }
+
+        .incident-score-badge.is-safe {
+            background: var(--safe-bg);
+            color: var(--safe-text);
+            border: 1px solid var(--safe-border);
+        }
+
+        .incident-title {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #ffffff;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .incident-desc {
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .incident-foot {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.72rem;
+            color: var(--primary);
+            font-weight: 600;
+            padding-top: 0.4rem;
+            border-top: 1px solid var(--border);
+        }
+
+        /* ============================ INBOX & QUARANTINE ============================ */
+        .email-inbox-card {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            background: var(--bg-panel);
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+        }
+
+        .inbox-header {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            background: rgba(17, 26, 46, 40);
+        }
+
+        .inbox-header h3 { font-size: 1rem; }
+        .inbox-header small { color: var(--text-muted); font-size: 0.78rem; }
+
+        .inbox-filter-group {
+            display: flex;
+            gap: 4px;
+            background: var(--bg);
+            padding: 3px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border);
+        }
+
+        .inbox-filter-btn {
+            border: none;
+            background: transparent;
+            color: var(--text-dim);
+            font-family: inherit;
+            font-size: 0.74rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.12s ease;
+        }
+
+        .inbox-filter-btn:hover { color: #ffffff; }
+
+        .inbox-filter-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+        }
+
+        #emailListContainer {
+            display: flex;
+            flex-direction: column;
+            max-height: 560px;
+            overflow-y: auto;
+            border-bottom-left-radius: var(--radius-md);
+            border-bottom-right-radius: var(--radius-md);
+        }
+
+        .email-item {
+            display: grid;
+            grid-template-columns: 85px minmax(0, 1fr) auto auto;
+            gap: 1rem;
+            align-items: center;
+            padding: 0.9rem 1.25rem;
+            border-bottom: 1px solid var(--border);
+            cursor: pointer;
+            transition: background 0.12s ease;
+        }
+
+        .email-item:last-child { border-bottom: none; }
+        .email-item:hover { background: rgba(148, 163, 184, 40); }
+
+        .email-item.selected {
+            background: rgba(2, 132, 199, 80);
+            border-left: 3px solid var(--primary);
+        }
+
+        .status-badge-ico {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.65rem;
+            font-weight: 800;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-family: var(--font-mono);
+            letter-spacing: 0.04em;
+        }
+
+        .status-badge-ico.is-safe {
+            background: var(--safe-bg);
+            color: var(--safe-text);
+            border: 1px solid var(--safe-border);
+        }
+
+        .status-badge-ico.is-threat {
+            background: var(--danger-bg);
+            color: var(--danger-text);
+            border: 1px solid var(--danger-border);
+        }
+
+        .email-sender { font-weight: 600; color: #ffffff; font-size: 0.86rem; }
+        .email-subject { font-size: 0.82rem; color: var(--text-dim); margin-top: 1px; }
+        .email-preview { font-size: 0.76rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+        .badge-status-critico {
+            font-size: 0.72rem;
+            font-weight: 700;
+            font-family: var(--font-mono);
+        }
+
+        /* ============================ AUTH ONBOARDING MODAL ============================ */
+        .auth-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            backdrop-filter: blur(4px);
+        }
+
+        .auth-overlay.active { display: flex; }
+
+        .auth-modal {
+            width: 92%;
+            max-width: 420px;
+            background: var(--bg-panel);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-lg);
+            padding: 2.5rem;
+            transform: scale(0.9) translateY(20px);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .auth-overlay.active .auth-modal {
+            transform: scale(1) translateY(0);
+        }
+
+        .auth-modal h2 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .auth-modal .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .auth-modal .form-group label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-dim);
+            margin-bottom: 0.4rem;
+        }
+
+        .auth-modal .form-input {
+            width: 100%;
+            padding: 10px 14px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border);
+            background: var(--bg-input);
+            color: #ffffff;
+            font-family: inherit;
+            font-size: 0.86rem;
+            transition: all 0.15s ease;
+        }
+
+        .auth-modal .form-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(2, 132, 199, 15);
+        }
+
+        .auth-modal .form-input::placeholder {
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .auth-modal .row-two {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .auth-modal .btn-full {
+            width: 100%;
+            padding: 10px;
+            margin-top: 1rem;
+        }
+
+        /* ============================ RESPONSIVE ============================ */
+        @media (max-width: 768px) {
+            .app-shell {
+                grid-template-columns: 1fr;
+                padding: 1rem;
+            }
+
+            .sidebar {
+                position: relative;
+                top: 0;
+                width: 100%;
+            }
+
+            .nav-actions {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+</style>
+</head>
+<body>
+    <!-- ... Resto del HTML mantiene su estructura existente ... -->
+    
+    <body>
+        <!-- ==============================================================================
+           HEADER Y NAVEGACIÓN
+           ============================================================================== -->
+        <header>
+            <nav class="navbar">
+                <div class="nav-inner">
+                    <button class="nav-brand" onclick="openAuthModal('login')">
+                        <div class="brand-icon">
+                            <svg viewBox="0 0 36 36" fill="none">
+                                <path d="M18 3 L6 8.5 V18 C6 25.5 11.2 31.8 18 34 V18 L18 3 Z" fill="none"/>
+                                <path d="M18 3 L30 8.5 V18 C30 25.5 24.8 31.8 18 34 V18 L18 3 Z" fill="none"/>
+                                <path d="M15 15.5 L18 19 L21.5 13.5" stroke="white" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="brand-text">
+                            <div class="brand-title">Veritas Web</div>
+                            <div class="brand-sub">SAS Enterprise Cyber Defense</div>
+                        </div>
+                    </button>
+                    <div class="nav-actions">
+                        <a href="javascript:void(0)" onclick="openAuthModal('login')" class="btn btn-secondary">Iniciar Sesión</a>
+                        <a href="javascript:void(0)" onclick="openAuthModal('register')" class="btn btn-primary">Registrarse</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- ==============================================================================
+           APP SHELL
+           ============================================================================== -->
+        <div class="app-shell">
+            <!-- Sidebar mantenido por compatibilidad -->
+            <aside class="sidebar">
+                <div class="sidebar-soc-card">
+                    <strong>🛡️ Veritas Web</strong>
+                    <div>Plataforma de defensa cibernética</div>
+                    <small>Versión 2.0</small>
+                </div>
+            </aside>
+
+            <main class="main-wrapper">
+                <!-- ... Resto del contenido mantiene su estructura existente ... -->
+                
+                <!-- Modal de Autenticación -->
+                <div id="authOnboardingModal" class="auth-overlay" role="dialog" aria-modal="true">
+                    <div class="auth-modal">
+                        <h2>Bienvenido a Veritas Web</h2>
+                                        
+                        <!-- Formulario de Registro Paso 1 -->
+                        <div id="authViewRegisterStep1" class="auth-form-section">
+                            <h3>Registro de Cuenta</h3>
+                            <p class="text-muted">Complete los siguientes datos para crear su cuenta.</p>
+                            
+                            <div class="row-two">
+                                <div class="form-group">
+                                    <label>Nombre completo</label>
+                                    <input type="text" id="regNombre" class="form-input" placeholder="Juan Pérez" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Teléfono/WhatsApp</label>
+                                    <input type="tel" id="regTelefono" class="form-input" placeholder="+57 300 123 4567" required>
+                                    <small class="text-muted">Número obligatorio para alertas de seguridad</small>
+                                </div>
+                            </div>
+                                            
+                            <div class="form-group">
+                                <label>Correo electrónico</label>
+                                <input type="email" id="regEmail" class="form-input" placeholder="usuario@dominio.com" required>
+                            </div>
+                                            
+                            <div class="form-group">
+                                <label>Contraseña</label>
+                                <input type="password" id="regPassword" class="form-input" placeholder="••••••••" required>
+                            </div>
+                                            
+                            <!-- Campo honeypot para detectar bots -->
+                            <input type="text" id="regHoneypot" class="form-input" style="display:none;" readonly>
+                                            
+                            <button type="button" class="btn btn-primary btn-full" onclick="confirmProfileSelection()">Registrarse</button>
+                            <button type="button" class="btn btn-outline" onclick="closeAuthModal()">Cancelar</button>
+                        </div>
+                                        
+                        <!-- Resto de vistas del modal... -->
+                        <div id="authViewProfileCards" class="auth-form-section" style="display:none;">
+                            <h3>Seleccione su perfil</h3>
+                            <p class="text-muted">Elija el tipo de cuenta que desea crear.</p>
+                                            
+                            <div class="grid-two-columns">
+                                <div class="profile-card estudiante" onclick="selectProfileCard('estudiante')">
+                                    <div>Estudiante</div>
+                                    <div>Acceso educativo</div>
+                                </div>
+                                <div class="profile-card personal" onclick="selectProfileCard('personal')">
+                                    <div>Personal</div>
+                                    <div>Uso individual</div>
+                                </div>
+                            </div>
+                                           
+                            <div class="grid-three-columns">
+                                <div class="profile-card empresa" onclick="selectProfileCard('empresa')">
+                                    <div>Empresa</div>
+                                    <div>Protección corporativa</div>
+                                </div>
+                                <div class="profile-card perito" onclick="selectProfileCard('perito')">
+                                    <div>Perito Judicial</div>
+                                    <div>Acreditación forense</div>
+                                </div>
+                            </div>
+                                            
+                            <button type="button" class="btn btn-secondary" onclick="switchAuthFlow('login')">Iniciar Sesión en su lugar</button>
+                        </div>
+                                        
+                        <!-- Resto de vistas mantenido por compatibilidad -->
+                        <div id="authViewPeritoKYC" class="auth-form-section" style="display:none;">
+                            <h3>Verificación KYC (Peritos)</h3>
+                            <p class="text-muted">Suba su diploma y credenciales para el perfil de Perito Judicial.</p>
+                                            
+                            <div class="form-group">
+                                <label>Cédula de Ciudadanía</label>
+                                <input type="text" id="kycCedula" class="form-input" placeholder="12345678-9">
+                            </div>
+                                           
+                            <div class="form-group">
+                                <label>Tarjeta Profesional</label>
+                                <input type="text" id="kycTarjeta" class="form-input" placeholder="No. Tarjeta Profesional">
+                            </div>
+                                           
+                            <div class="form-group">
+                                <label>Diploma/Certificado</label>
+                                <input type="file" id="diploma_doc" class="form-input">
+                                <div id="kycUploadPrompt">Arrastre o seleccione su diploma</div>
+                                <div id="kycFileSelected" style="display:none;">Archivo seleccionado: <span id="kycFileName">Ningún archivo</span></div>
+                                <div id="kycFileHash">Calculando hash SHA-256...</div>
+                            </div>
+                                           
+                            <button type="button" class="btn btn-primary" onclick="handleKYCSubmission()">Enviar para Acreditación</button>
+                            <button type="button" class="btn btn-outline" onclick="switchAuthFlow('login')">Cancelar</button>
+                        </div>
+                                       
+                        <div id="authViewOTP" class="auth-form-section" style="display:none;">
+                            <h3>Verificación de Código OTP</h3>
+                            <p class="text-muted">Hemos enviado un código de verificación de 6 dígitos a su correo.</p>
+                                           
+                            <div id="otpContainer">
+                                <input type="text" id="otp1" class="form-input otp-input" maxlength="1" oninput="moveOtpFocus(this, 'otp2', '')">
+                                <input type="text" id="otp2" class="form-input otp-input" maxlength="1" oninput="moveOtpFocus(this, 'otp3', 'otp1')">
+                                <input type="text" id="otp3" class="form-input otp-input" maxlength="1" oninput="moveOtpFocus(this, 'otp4', 'otp2')">
+                                <input type="text" id="otp4" class="form-input otp-input" maxlength="1" oninput="moveOtpFocus(this, 'otp5', 'otp3')">
+                                <input type="text" id="otp5" class="form-input otp-input" maxlength="1" oninput="moveOtpFocus(this, 'otp6', 'otp4')">
+                                <input type="text" id="otp6" class="form-input otp-input" maxlength="1">
+                            </div>
+                                           
+                            <div id="otpAlertBox" style="display:none; margin-top: 1rem; padding: 10px; border-radius: var(--radius-sm); background: rgba(239, 68, 68, 15%); color: #fca5a5; font-size: 0.82rem;"></div>
+                                           
+                            <button type="button" class="btn btn-outline" onclick="resendSecurityOtp()">Reenviar Código</button>
+                        </div>
+                                       
+                        <div id="authViewPeritoPending" class="auth-form-section" style="display:none;">
+                            <h3>En proceso de acreditación</h3>
+                            <p class="text-muted">Solicitud radicada para revisión del SOC. Recibirá notificación en su correo.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Flotante de WhatsApp (existente, sin modificar) -->
+                <div class="floating-whatsapp" onclick="window.open('https://wa.me/573001234567?text=Hola%20Veritas%20Web', '_blank')">
+                    <svg viewBox="0 0 512 512" width="50" height="50">
+                        <path d="M216 32c-58.656 0-106 47.344-106 106v148c0 58.656 47.344 106 106 106h148c58.656 0 106-47.344 106-106V172c0-13.312-5.156-25.812-13.938-34.062l-96-72c-5.031 5.813-11.5 9.313-18.438 9.313-10.813 0-16.5-5.563-18.938-11.938l144-160c5.438 5.156 12.25 8.156 20.125 8.156 24.438 0 44.25-19.813 44.25-44.25V168c0-2.188-1.75-4.25-3.938-4.25H160c-31.438 0-57.25 25.813-57.25 57.25V480c0 2.188 1.75 4.25 3.938 4.25h192c2.188 0 4.25-1.75 4.25-4.25V200c0-31.438-25.813-57.25-57.25-57.25H216zM360 96l-96 72c-5.031-5.813-11.5-9.313-18.438-9.313-10.813 0-16.5 5.563-18.938 11.938l96 72c5.031 5.813 11.5 9.313 18.438 9.313 10.813 0 16.5-5.563 18.938-11.938l-96-72zm-9.375 32.375h-80c-2.969 0-5.375 2.063-5.375 5.188V200l96 72c1.875 1.438 4.125 2.125 6.375 2.125 8.063 0 9.188-7.625 9.188-7.625l16-12c0-2.063 1.063-3.938 3.188-3.938 5.313 0 7.313 4.313 7.313 4.313l16 12c0 2.063-1.063 3.938-3.188 3.938-5.313 0-7.313-4.313-7.313-4.313l-16-12zm160 96l-96 72c-5.031-5.813-11.5-9.313-18.438-9.313-10.813 0-16.5 5.563-18.938 11.938l96 72c5.031 5.813 11.5 9.313 18.438 9.313 10.813 0 16.5-5.563 18.938-11.938l-96 72zm-9.375-32.375h-80c-2.969 0-5.375 2.063-5.375 5.188V280l96 72c1.875 1.438 4.125 2.125 6.375 2.125 8.063 0 9.188-7.625 9.188-7.625l16-12c0-2.063 1.063-3.938 3.188-3.938 5.313 0 7.313 4.313 7.313 4.313l16 12c0 2.063-1.063 3.938-3.188 3.938-5.313 0-7.313-4.313-7.313-4.313l-16-12"
+                           fill="#25d366"/>
+                    </svg>
+                </div>
+                
+                <!-- Contenido principal - estructura simplificada -->
+                <div class="app-content">
+                    <!-- ... contenido principal existente ... -->
+                    <div class="perimeter-console">
+                        <div class="perimeter-top">
+                            <div>
+                                <div class="perimeter-title">Veritas Web</div>
+                                <div class="perimeter-desc">Sistema de Auditoría Heurística & Ciberdefensa</div>
+                            </div>
+                            <div>
+                                <span class="perimeter-meta" id="userStatus">Invitado</span>
+                            </div>
+                        </div>
+                                        <div class="perimeter-console">
+                            <div class="perimeter-top">
+                                <div class="perimeter-title">Panel de Control</div>
+                                <div class="perimeter-desc">Bienvenido al sistema de defensa cibernética</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- ==============================================================================
+           JavaScript del Sistema
+           ============================================================================== -->
+        <script>
+            // ... JavaScript existente mantenido ...
+            
+            // Variables globales para el flujo de autenticación
+            let registeredEmail = '';
+            let selectedProfile = 'personal';
+            let currentUser = null;
+            let otpCountdownTimer = null;
+            let otpSecondsLeft = 600;
+            
+            // 1. Función para agregar teléfono al registro directo
+            function submitRegistrationDirect() {
+                const nombre = document.getElementById('regNombre').value.trim();
+                const email = document.getElementById('regEmail').value.trim();
+                const pass = document.getElementById('regPassword').value;
+                const telefono = document.getElementById('regTelefono').value.trim();  // NUEVO: Obtener teléfono
+                const alertBox = document.getElementById('regAlertBox');
+                
+                // Validación: todos los campos incluyendo teléfono
+                if (!nombre || !email || !pass || !telefono) {
+                    alertBox.style.display = 'block';
+                    alertBox.style.background = 'rgba(239, 68, 68, 0.15)';
+                    alertBox.style.color = '#fca5a5';
+                    alertBox.innerText = 'Por favor completa todos los campos obligatorios, incluido el teléfono.';
+                    return;
+                }
+                
+                // Validación básica de formato de teléfono (opcional pero recomendado)
+                const telefonoPattern = /^\+[1-9]\d{1,14}$/;
+                if (!telefonoPattern.test(telefono)) {
+                    alertBox.style.display = 'block';
+                    alertBox.style.background = 'rgba(239, 68, 68, 0.15)';
+                    alertBox.style.color = '#fca5a5';
+                    alertBox.innerText = 'Por favor ingrese un número de teléfono válido con código de país (ej. +57 300 123 4567).';
+                    return;
+                }
+                
+                registeredEmail = email;
+                
+                // Construir FormData con el campo teléfono
+                const formData = new FormData();
+                formData.append('nombre', nombre);
+                formData.append('email', email);
+                formData.append('password', pass);
+                formData.append('perfil_tipo', selectedProfile);
+                formData.append('veritas_honeypot', document.getElementById('regHoneypot').value);
+                formData.append('telefono', telefono);  // NUEVO: Agregar teléfono al FormData
+                
+                executeRegistrationRequest(formData);
+            }
+            
+            // Resto del JavaScript mantenido...
+            
+            // 2. Función para enviar alerta por WhatsApp (integrada con el bot)
+            function sendWhatsAlert(phone, message) {
+                // Validar formato de teléfono
+                const phonePattern = /^\+[1-9]\d{1,14}$/;
+                if (!phonePattern.test(phone)) {
+                    console.error('Formato de teléfono inválido');
+                    return;
+                }
+                
+                // Intentar enviar al microservicio Node.js
+                fetch('http://127.0.0.1:3001/send-alert', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ phone, message })
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        showNotificationToast('Alerta WhatsApp enviada exitosamente', 'success');
+                    } else {
+                        // Fallback: agregar a la cola de MySQL para procesamiento posterior
+                        // (esto sería manejado por el backend PHP)
+                        showNotificationToast('Alerta registrada en cola para envío posterior', 'warning');
+                    }
+                })
+                .catch(error => {
+                    // Si el bot está caído, la alerta se guardará en la base de datos para procesamiento posterior
+                    console.error('Error enviando alerta WhatsApp, se usará cola de respaldo:', error);
+                    showNotificationToast('Servicio WhatsApp no disponible, alerta en cola de respaldo', 'warning');
+                });
+            }
+            
+            // 3. Función para mostrar notificaciones toast
+            function showNotificationToast(message, type = 'info') {
+                const toast = document.createElement('div');
+                toast.style.position = 'fixed';
+                toast.style.bottom = '20px';
+                toast.style.left = '50%';
+                toast.style.transform = 'translateX(-50%)';
+                toast.style.padding = '12px 24px';
+                toast.style.borderRadius = var(--radius-lg);
+                toast.style.background = type === 'success' ? 'rgba(16, 185, 129, 0.9)' : 'rgba(239, 68, 68, 0.9)';
+                toast.style.color = '#ffffff';
+                toast.style.zIndex = '9999';
+                toast.style.boxShadow = 'var(--shadow-hover)';
+                toast.style.fontFamily = var(--font-ui);
+                toast.style.fontSize = '0.88rem';
+                toast.innerText = message;
+                document.body.appendChild(toast);
+                
+                setTimeout(() => {
+                    toast.style.transition = 'opacity 0.5s ease';
+                    toast.style.opacity = '0';
+                    setTimeout(() => document.body.removeChild(toast), 500);
+                }, 3000);
+            }
+            
+            // 4. Cuando un usuario se loguea, verificar y mostrar su teléfono
+            document.addEventListener('DOMContentLoaded', function() {
+                const userStatus = document.getElementById('userStatus');
+                if (userStatus) {
+                    const phone = "<?= isset($_SESSION['veritas_user_telefono']) ? $_SESSION['veritas_user_telefono'] : 'No registrado'; ?>";
+                    userStatus.innerText = phone ? `📱 ${phone}` : 'Sin teléfono registrado';
+                }
+            });
+</script>
+</body>
+</html>

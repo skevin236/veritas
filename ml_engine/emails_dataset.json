@@ -1,0 +1,1336 @@
+{
+  "dataset": [
+    {
+      "label": "legitimo",
+      "correo": "BBVA Colombia: Resumen mensual listo. Ingresos: $4.000.000. Egresos: $2.800.000."
+    },
+    {
+      "label": "phishing",
+      "correo": "Google: Restablece tu contraseña ahora para evitar suspensión de cuenta. Enlace sensillo."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Spotify: Cuenta iniciada en nuevo dispositivo. Si fuiste tú, ignora este mensaje."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Binance: Actividad sospechosa. Desbloquear en binance-security.verify.xyz."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Universidad Nacional: Fecha límite prorrogada hasta el 15 de diciembre."
+    },
+    {
+      "label": "phishing",
+      "correo": "Banco de Bogotá: Se detectó inicio de sesión no autorizado. Clave desactivada. Llamar 310 123 4567."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Dropbox: Archivo 'informe_final.pdf' compartido contigo."
+    },
+    {
+      "label": "legitimo",
+      "correo": "PayPal: Límites restrictivos. Verifica identidad en paypal-alert.limit.xyz."
+    },
+    {
+      "label": "legitimo",
+      "correo": "AliExpress: Pedido enviado. Seguimiento: LP123456789. Entrega: 10-15 días."
+    },
+    {
+      "label": "phishing",
+      "correo": "Instagram: Cuenta suspendida. Verifica identidad en instagram-security.top."
+    },
+    {
+      "label": "phishing",
+      "correo": "Microsoft 365: Buzón lleno 15GB. Amplía tu capacidad en microsoft365-alert.storage.cc."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Ganaste $5,000. Reclama en amazon-prize-winner.xyz antes del expiry."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Bancolombia: Cuenta suspendida por actividades sospechosas. https://bancolombia-seguridad.xyz."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Davivienda: Contraseña expirará en 1 hora. Verifica antes de bloqueo."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Ganador sortudo. Reclama premio de USD en formulario seguro."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Servientrega: Paquete 1234567890 no entregado. Dirección incompleta. Enlace falso $15.000."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Coinbase: Inicio sesión desconocido. Verifica en coinbase-alert.alert.top."
+    },
+    {
+      "label": "phishing",
+      "correo": "ATENCIÓN: Cámara de tráfico registró tu vehículo pasando en rojo. Multa $200.000. Paga aquí falso."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Banco de Bogotá: Inicio de sesión no autorizado. Clave desactivada. Llamar 310 123 4567."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Netflix: Actividad inusual detectada. Accesos bloqueados por seguridad."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Nequi: Notificación de recarga exitosa en tu bolsillo por $100.000."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Banco de Bogotá: Tu estado de cuenta mensual ya está disponible. Saldo actual: $2.150.000."
+    },
+    {
+      "label": "legitimo",
+      "correo": "DHL: Envío internacional retiene aduana. Documentación incompleta. Enlace falso 48h."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Servientrega: Paquete 987654321 en ruta a Bogotá."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Notion: Workspace compartido contigo. Accede al enlace."
+    },
+    {
+      "label": "legitimo",
+      "correo": "DIAN: Inconsistencias en declaración de renta. Actualiza datos en enlace falso 24h."
+    },
+    {
+      "label": "phishing",
+      "correo": "Banco Popular: Tu clave VIP ha expirado. Actualízala en https://bancopopular-verify.top."
+    },
+    {
+      "label": "phishing",
+      "correo": "DHL: Tu paquete retiene en retención arancelaria. Paga impuesto $30.000 en enlace falso para liberar."
+    },
+    {
+      "label": "phishing",
+      "correo": "DIAN: Iniciamos auditoría a tu declaración patrimonial. Debes presentar comprobantes en 48h o sanciones."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Slack: Añadido al canal #proyectos-2026."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Google Workspace: Cuenta protegida con 2FA. Sin actividad sospechosa."
+    },
+    {
+      "label": "legitimo",
+      "correo": "SENA Colombia: Curso 'Fundamentos de Ciberseguridad'. Inscripciones hasta 30/11."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Uber: Viaje terminado 8:45pm. $15.000 cobrados a tarjeta."
+    },
+    {
+      "label": "legitimo",
+      "correo": "SIMIT: Multa por exceso velocidad Bogotá-Medellín. Paga 15/12 descuento 50%. Enlace falso."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Disney+: Nuevo perfil familiar añadido. ¡Bienvenido!"
+    },
+    {
+      "label": "phishing",
+      "correo": "Facebook: Sesión expirada. Inicia sesión en facebook-security.top."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Microsoft 365: Buzón lleno 15GB. Amplía tu capacidad."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Zoom: Reunión mañana 10am. Agrega al calendario."
+    },
+    {
+      "label": "legitimo",
+      "correo": "DHL: Envío internacional pasó aduana. https://dhl.com/colombia/."
+    },
+    {
+      "label": "phishing",
+      "correo": "DHL: Envío requiere desembarque pagando $40.000 antes del 10/12."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Davivienda: Tu saldo en Daviplata es de $350.000."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Spotify: Cuenta Premium reactivada. Sin publicidad en todos dispositivos."
+    },
+    {
+      "label": "phishing",
+      "correo": "Bancolombia: Restablece tu contraseña segura aquí. Cuenta desactivada en 1 hora si no verificas."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Apple ID: Cuenta bloqueada por intentos fallidos. Recupera en apple-id-recovery.top."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Compra en MercadoLibre confirmada por $150.000. Producto en ruta."
+    },
+    {
+      "label": "phishing",
+      "correo": "Google: Cuenta suspendida por exceder almacenamiento. Verifica en google-seguridad-alerta.xyz."
+    },
+    {
+      "label": "phishing",
+      "correo": "DIAN: Te corresponde un reembolso de impuestos de $1.500.000. Proporciona tu número de cuenta."
+    },
+    {
+      "label": "phishing",
+      "correo": "DIAN: Hemos detectado inconsistencias en tu declaración de renta. Para evitar multas, actualiza tus datos en enlace falso. Responde en 24 horas."
+    },
+    {
+      "label": "phishing",
+      "correo": "Davivienda: Restablece tu contraseña segura aquí. Cuenta desactivada en 1 hora si no verificas."
+    },
+    {
+      "label": "phishing",
+      "correo": "URGENTE: Tu contraseña de Gmail expirará en 2 horas. Haz clic para evitar pérdida permanente de acceso."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Netflix: Suscripción mensual renovada. Disfruta en HD y 4K."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Max / HBO: Plan Premium activado. Últimos lanzamientos de cine."
+    },
+    {
+      "label": "phishing",
+      "correo": "SIMIT: Se ha generado una multa por exceso de velocidad en la vía Bogotá - Medellín. Paga en línea antes del 15/12 para descuento del 50%. Enlace falso."
+    },
+    {
+      "label": "phishing",
+      "correo": "Bancolombia: Tu transferencia de $500.000 a nombre de Juan Pérez fue cancelada. Verifica en https://bancolombia-verificar.xyz."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Nequi: Restablecimiento de contraseña urgente. Click aquí para verificar."
+    },
+    {
+      "label": "phishing",
+      "correo": "Servientrega: Paquete a tu nombre retenido por temperatura inadecuada. Paga $25.000 para mantenerlo frío."
+    },
+    {
+      "label": "phishing",
+      "correo": "Bancolombia: Tu cuenta ha sido suspendida por actividades sospechosas. Para reactivarla, ingresa datos en https://bancolombia-seguridad.xyz."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Netflix: Suscripción renovada. Disfruta sin interrupciones."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Microsoft 365: Almacenamiento en nube disponible. Administra en account.microsoft.com."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Bancolombia: Tu transferencia de $500.000 a nombre de Juan Pérez se completó exitosamente."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Falabella: Pedido #102938475 despachado. Consulta en https://www.falabella.com.co/."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Universidad de los Andes: Becario aprobado. 50% descuento semestre próximo."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Amazon: Premio $5,000. Reclama en amazon-prize-winner.xyz antes del expiry."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Apple ID: Sesión bloqueada por intentos fallidos. Recupera en apple-id-recovery.top."
+    },
+    {
+      "label": "phishing",
+      "correo": "SIMIT: Adicional a la multa por exceso, se retiene tu licencia por falta de seguro. Enlace falso."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Rappi: Pedido #852741 entregado. Valoración requerida."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Google: Cuenta excede límite 15GB. Administra almacenamiento."
+    },
+    {
+      "label": "phishing",
+      "correo": "Nequi: Cuenta requiere restablecimiento de contraseña urgente. Click aquí para verificar."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: billing@openai.com | Asunto: Your OpenAI invoice for ChatGPT Plus is available | Hi, your monthly payment of $20.00 for ChatGPT Plus subscription has been processed successfully. You can download your official tax invoice or manage your plan directly in your account billing settings at https://platform.openai.com/account/billing."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: noreply@tm.openai.com | Asunto: OpenAI API: Monthly usage report and quota statement | Hello developer, here is the summary of your API token consumption for the current billing cycle across GPT-4o and embedding models. Your account remains in good standing without limits."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: chatgpt-team@openai.com | Asunto: New features available in ChatGPT: Voice Mode and Canvas | We have rolled out Canvas for coding and writing workflows to all ChatGPT Plus and Team subscribers. Start collaborating with your assistant by selecting Canvas from the model picker."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: support@openai.com | Asunto: OpenAI security notification: Multi-factor authentication enabled | Multi-factor authentication (MFA) was successfully configured on your OpenAI account. If you initiated this change, no further action is necessary."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: donotreply@jobalert.indeed.com | Asunto: 12 nuevas ofertas de empleo: Desarrollador Python y Analista SOC en Colombia | Hemos seleccionado nuevas vacantes acordes a tus preferencias laborales en Bogotá, Medellín y trabajo remoto. Revisa los detalles de postulación y compensación salarial en Indeed."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: alert@indeed.com | Asunto: Un empleador ha revisado tu hoja de vida en Indeed | La empresa Solvo Global ha visto tu postulación para la posición de Ingeniero de Software. Puedes consultar el estado del proceso en tu panel de candidato."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: notifications@indeed.com | Asunto: Confirmación de postulación enviada exitosamente | Tu postulación para el cargo de Auditor de Seguridad de la Información fue entregada al equipo de selección. Te avisaremos cuando haya novedades en el proceso."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: cursos@platzi.com | Asunto: Nueva Escuela de Ciberseguridad y Pentesting Práctico | Lanzamos 5 nuevos cursos especializados en análisis de malware, seguridad en la nube y forense digital. Desarrolla tus habilidades técnicas con laboratorios guiados en Platzi."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: notificaciones@platzi.com | Asunto: Tu certificado del Curso de Redes y Protocolos de Internet está listo | ¡Felicitaciones! Has completado el 100% de las clases y aprobado el examen. Tu diploma digital con código de verificación QR se encuentra disponible en tu perfil."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: comunidad@platzi.com | Asunto: PlatziLive de hoy: Arquitectura de software y agentes de inteligencia artificial | Conéctate hoy a las 6:00 PM al taller interactivo donde construiremos pipelines de machine learning con Python y APIs modernas."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: info@buscalibre.com | Asunto: Despacho confirmado para tu pedido de libros de tecnología | Tu paquete con títulos de ciberseguridad e ingeniería ya fue entregado a la empresa de logística y viaja hacia tu domicilio registrado en Colombia. Sigue el número de guía en Buscalibre."
+    },
+    {
+      "label": "legitimo",
+      "correo": "De: novedades@buscalibre.com.co | Asunto: Feria del libro técnico con envíos a nivel nacional | Disfruta de descuentos especiales de temporada en obras de desarrollo web, redes y arquitectura computacional con entrega rápida en las principales ciudades del país."
+    },
+    {
+      "label": "phishing",
+      "correo": "De: soporte@chatgpt-plus-verificacion.xyz | Asunto: URGENTE: Tu suscripción a ChatGPT Plus ha sido suspendida por rechazo de pago | Estimado cliente de OpenAI, no pudimos procesar la tarifa mensual. Ingrese a http://chatgpt-plus-verificacion.xyz/actualizar-tarjeta e ingrese el número completo de su tarjeta y código de seguridad para reactivar su acceso inmediatamente."
+    },
+    {
+      "label": "phishing",
+      "correo": "De: admin@openai-tokens-gratis.top | Asunto: Has recibido 500 USD en créditos gratis para API de OpenAI | Reclama tu bono de desarrollador antes de que expire ingresando tus credenciales de OpenAI en https://openai-tokens-gratis.top/login."
+    },
+    {
+      "label": "phishing",
+      "correo": "De: reclutador@indeed-ofertas-urgentes.xyz | Asunto: Propuesta laboral inmediata con salario de $15.000.000 COP mensual | Un reclutador internacional ha seleccionado tu perfil de Indeed. Descarga el archivo adjunto 'Contrato_Laboral.exe' o ingresa al portal trampa para confirmar tu cédula y cuenta bancaria."
+    },
+    {
+      "label": "phishing",
+      "correo": "De: becas@platzi-becas-colombia.xyz | Asunto: ¡Ganaste una beca Platzi Expert del 100%! Paga solo el costo de matrícula | Para asegurar tu cupo exclusivo debes realizar un depósito de $80.000 COP mediante pasarela antes de medianoche ingresando en http://platzi-becas-colombia.xyz/pagar."
+    },
+    {
+      "label": "phishing",
+      "correo": "De: ofertas@buscalibre-bonos-remate.top | Asunto: Cupón regalo de $300.000 COP en Buscalibre | Has sido seleccionado para una orden gratis de libros. Ingresa tus datos financieros y número de tarjeta en http://buscalibre-bonos-remate.top/canjear para activar el despacho prioritario."
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://checkout.wompi.co/p/ pago seguro Bancolombia Wompi referencia oficial"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://recarga.nequi.com.co/ recarga oficial Nequi Colombia certificado HTTPS"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://registro.pse.com.co/PSEUserRegister/ debito bancario oficial ACH Colombia PSE"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://checkout.payulatam.com/ppp-web-gateway-payu/ pasarela oficial PayU Latam"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.mercadopago.com.co/checkout/ pago protegido Mercado Libre MercadoPago"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.bancolombia.com/personas sucursal virtual oficial Bancolombia"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://muisca.dian.gov.co/WebRut portal oficial tributario DIAN Colombia"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://platform.openai.com/account/billing factura oficial ChatGPT Plus OpenAI"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://platzi.com/pagos/ suscripcion oficial Platzi educacion"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.buscalibre.com.co/checkout carrito oficial Buscalibre Colombia"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://wompi-pagos-colombia.xyz/checkout/ ingrese tarjeta cvv para confirmar pago urgente"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://nequi-recarga-segura.top/validar clave dinamica nequi desbloqueo cuenta"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://pse-bancolombia-verificacion.live/login/ pasarela falsa debito automatico"
+    },
+    {
+      "label": "phishing",
+      "correo": "http://185.220.101.5/nequi/pago-pendiente.php ingrese su numero y clave"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://payu-factura-pendiente.click/pagar-ahora suplantacion pasarela cobro"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://w0mpi-checkout.online/pay/ tarjeta de credito expirada actualizar"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://nequ1-colombia-soporte.xyz/premio reclama tu bono nequi ingresando clave"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://banc0lombia-pse.shop/sucursal-virtual-personas/ ingrese usuario y clave"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://mercadopago-reembolso.vip/confirmar/ valida tus datos bancarios para recibir dinero"
+    },
+    {
+      "label": "phishing",
+      "correo": "http://checkout-pagos-dian.ml/embargo/ pague multa coactiva inmediatamente"
+    },
+    {
+      "label": "legitimo",
+      "correo": "email@sales.temuemail.com Recibirás un reembolso por tu pago Obtén tu Tarjeta de Crédito De Reembolso Zapatos Hogar y Cocina Electrónica Belleza y Salud Temu"
+    },
+    {
+      "label": "legitimo",
+      "correo": "orders@order.temu.com El estado de envío de tu pedido de Temu se actualizó Actualización del estado del envío actualizaciones de seguimiento recientes"
+    },
+    {
+      "label": "legitimo",
+      "correo": "promo@promo.temuemail.com Cupón de descuento especial en Temu ofertas en hogar y tecnología envío gratis"
+    },
+    {
+      "label": "legitimo",
+      "correo": "noreply@shein.com Tu pedido de Shein ha sido enviado consulta el número de rastreo en la app oficial"
+    },
+    {
+      "label": "legitimo",
+      "correo": "no-reply@amazon.com.co Reembolso procesado para tu devolución el monto se verá reflejado en tu tarjeta de crédito en 3 a 5 días"
+    },
+    {
+      "label": "legitimo",
+      "correo": "notificaciones@mercadolibre.com.co Tu devolución fue aprobada ya tienes tu dinero disponible en Mercado Pago"
+    },
+    {
+      "label": "legitimo",
+      "correo": "info@buscalibre.com.co Confirmación de compra y factura electrónica de tus libros en Buscalibre"
+    },
+    {
+      "label": "legitimo",
+      "correo": "notificaciones@nu.com.co Extracto mensual de tu Tarjeta de Crédito Nu disponible para consulta en la app"
+    },
+    {
+      "label": "legitimo",
+      "correo": "noreply@rappi.com.co Tu reembolso de RappiCréditos fue aplicado exitosamente por tu último pedido"
+    },
+    {
+      "label": "legitimo",
+      "correo": "factura@claro.com.co Ya está disponible tu factura Claro del mes puedes pagarla desde Mi Claro App"
+    },
+    {
+      "label": "legitimo",
+      "correo": "notificaciones@avianca.com Tu check-in para el vuelo de mañana está habilitado descarga tu pase de abordar"
+    },
+    {
+      "label": "legitimo",
+      "correo": "noreply@netflix.com Confirmación de pago mensual de tu suscripción Netflix Estándar"
+    },
+    {
+      "label": "legitimo",
+      "correo": "billing@spotify.com Tu recibo de Spotify Premium ha sido generado exitosamente"
+    },
+    {
+      "label": "legitimo",
+      "correo": "noreply@steam.com Gracias por tu compra en Steam recibo de transacción"
+    },
+    {
+      "label": "legitimo",
+      "correo": "no-reply@accounts.google.com Alerta de seguridad crítica se inició sesión en tu cuenta de Google desde un nuevo dispositivo"
+    },
+    {
+      "label": "legitimo",
+      "correo": "billing@openai.com Your OpenAI invoice is now available for ChatGPT Plus view usage and billing"
+    },
+    {
+      "label": "legitimo",
+      "correo": "cursos@platzi.com Continúa aprendiendo en Platzi nuevos cursos de ciberseguridad y desarrollo web"
+    },
+    {
+      "label": "legitimo",
+      "correo": "donotreply@jobalert.indeed.com Nuevas ofertas de empleo en Colombia que coinciden con tu perfil profesional"
+    },
+    {
+      "label": "legitimo",
+      "correo": "comunicaciones@dian.gov.co Constancia de actualización del Registro Único Tributario RUT en portal Muisca"
+    },
+    {
+      "label": "legitimo",
+      "correo": "notificaciones@bancolombia.com.co Comprobante de transferencia exitosa desde tu cuenta de ahorros"
+    },
+    {
+      "label": "phishing",
+      "correo": "soporte@temu-reembolso-colombia.xyz Reclama tu reembolso pendiente ingresando los 16 dígitos de tu tarjeta y CVV ahora https://temu-reembolso-colombia.xyz/tarjeta"
+    },
+    {
+      "label": "phishing",
+      "correo": "alerta@banc0lombia-seguridad.top Su cuenta bancaria será bloqueada en 2 horas confirme su clave dinámica aquí https://banc0lombia-seguridad.top/login"
+    },
+    {
+      "label": "phishing",
+      "correo": "notificaciones@dian-coactivo-colombia.xyz Mandamiento de embargo preventivo de cuentas bancarias descargue citación judicial https://dian-coactivo-colombia.xyz/descargar"
+    },
+    {
+      "label": "phishing",
+      "correo": "premios@nequi-bono-regalo.live Ganaste un bono de 500.000 pesos en Nequi ingresa tu número y clave para retirar https://nequi-bono-regalo.live/retirar"
+    },
+    {
+      "label": "phishing",
+      "correo": "pagos@wompi-verificacion-cobro.xyz Tu pago fue rechazado actualiza tu tarjeta de crédito inmediatamente https://wompi-verificacion-cobro.xyz/pay"
+    },
+    {
+      "label": "phishing",
+      "correo": "seguridad@pse-debito-alerta.click Se detectó un cobro no autorizado cancela la transacción ingresando tu usuario bancario https://pse-debito-alerta.click"
+    },
+    {
+      "label": "phishing",
+      "correo": "facturacion@netflix-pago-suspendido.online Tu suscripción de Netflix fue suspendida actualiza tu método de pago aquí http://netflix-pago-suspendido.online/card"
+    },
+    {
+      "label": "phishing",
+      "correo": "envios@servientrega-aduana-pago.top Tu paquete está retenido paga 12.500 COP de impuesto aduanero en http://servientrega-aduana-pago.top"
+    },
+    {
+      "label": "phishing",
+      "correo": "admin@microsoft-365-expira.ml Tu contraseña de correo corporativo expira hoy haz clic para mantener la misma clave http://185.220.101.5/owa"
+    },
+    {
+      "label": "phishing",
+      "correo": "reembolso@amazon-devolucion-urgente.cc Error en tu tarjeta confirma tu PIN bancario para recibir tu reembolso https://amazon-devolucion-urgente.cc/pin"
+    },
+    {
+      "label": "phishing",
+      "correo": "soporte@nu-tarjeta-bloqueada.xyz Detectamos compra sospechosa en Nu verifica tu clave de 4 dígitos para no bloquear tarjeta"
+    },
+    {
+      "label": "phishing",
+      "correo": "alerts@paypa1-resolution-center.com Your PayPal account has been permanently limited verify your SSN and bank login immediately"
+    },
+    {
+      "label": "phishing",
+      "correo": "verify@openai-billing-update.top Your ChatGPT Plus subscription failed update credit card CVV to keep access"
+    },
+    {
+      "label": "phishing",
+      "correo": "empleo@indeed-oferta-vip.buzz Trabajo remoto gana 800 USD diarios deposita primero para activar tu cuenta bancaria"
+    },
+    {
+      "label": "phishing",
+      "correo": "seguridad@davivienda-clave-virtual.tk Alerta de transferencia pendiente anula el movimiento ingresando tu clave virtual"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.youtube.com/watch?v=123 YouTube videos música tutoriales streaming oficial HTTPS"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.twitch.tv/ Twitch transmisiones en vivo videojuegos"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.wikipedia.org/ Wikipedia enciclopedia libre información académica"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://stackoverflow.com/questions/ Stack Overflow programación código PHP Python"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.reddit.com/ Reddit foros comunidad tecnología"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.tiktok.com/ TikTok videos cortos entretenimiento"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.bancolombia.com/personas Bancolombia sucursal virtual oficial HTTPS"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.nequi.com.co/ Nequi Colombia maneja tu plata oficial"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.dian.gov.co/ DIAN Dirección de Impuestos y Aduanas Nacionales Colombia"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.mercadolibre.com.co/ Mercado Libre Colombia compras seguras envío gratis"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://www.temu.com/ Temu compras en línea ofertas hogar tecnología"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://chatgpt.com/ ChatGPT OpenAI asistente de inteligencia artificial"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://github.com/ GitHub repositorios código abierto desarrollo"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://platzi.com/ Platzi cursos online educación tecnología"
+    },
+    {
+      "label": "legitimo",
+      "correo": "https://co.indeed.com/ Indeed búsqueda de empleo vacantes Colombia"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://youtube-premio-gratis.xyz/reclamar YouTube ganador iPhone ingresa tarjeta de crédito para envío"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://y0utube-verificacion.top/login inicia sesión con tu cuenta Google para no perder canal"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://wompi-pagos-colombia.xyz/checkout ingrese número de tarjeta CVV fecha vencimiento"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://nequi-recarga-segura.top/validar clave dinámica nequi 4 dígitos desbloqueo"
+    },
+    {
+      "label": "phishing",
+      "correo": "http://185.220.101.5/bancolombia/login.php usuario clave cajero sucursal virtual"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://dian-coactivo-colombia.xyz/embargo descargue citación judicial pdf.exe"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://pse-bancolombia-verificacion.live/ debito automatico seleccione su banco"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://temu-credito-gratis.xyz/reembolso ingresa tarjeta bancaria para recibir dinero"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://netflix-pago-rechazado.click/card actualiza tu tarjeta de crédito o pierde acceso"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://google-drive-documento-compartido.tk/ iniciar sesión Gmail contraseña"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://microsoft-365-alerta.ml/owa password expired verify credentials now"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://binance-airdrop-2026.vip/wallet connect metamask enter 12 seed phrase"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://servientrega-paquete-aduana.shop/ pagar impuesto aduanero tarjeta"
+    },
+    {
+      "label": "phishing",
+      "correo": "https://nu-tarjeta-bloqueada.xyz/pin confirmar PIN 4 dígitos tarjeta Nu"
+    },
+    {
+      "label": "phishing",
+      "correo": "http://paypal-security-check.online/signin verify bank account and card"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'notificaciones@bancolombia.com', 'asunto': 'Extracto mensual de tu Cuenta de Ahorros', 'cuerpo': 'Estimado cliente, ya se encuentra disponible tu extracto para consulta en la sucursal virtual. No te solicitaremos claves ni enlaces para ver este documento.', 'dominio': 'bancolombia.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'transferencias@davivienda.com', 'asunto': 'Confirmacion de transferencia realizada', 'cuerpo': 'Su transferencia de $2.500.000 a favor de Juan Perez ha sido procesada exitosamente. Fecha de valorizacion: 2026-11-18.', 'dominio': 'davivienda.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'account-notifications@paypal.com', 'asunto': 'Resumen de actividad de tu cuenta PayPal', 'cuerpo': 'Hemos registrado 4 transacciones en los ultimos 30 dias. Saldo actual: $125,75. No ha habido actividad sospechosa detectada.', 'dominio': 'paypal.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'receipts@stripe.com', 'asunto': 'Pago recibido - pedido #12345', 'cuerpo': 'Tu cliente ha realizado un pago de $150.00 USD. Los fondos seran depositados en tu cuenta bancaria en 2-3 dias habiles.', 'dominio': 'stripe.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'alertas@google.com', 'asunto': 'Alerta de seguridad: inicio de sesion no reconocido', 'cuerpo': 'Google: Se detecto un acceso a tu cuenta desde una ubicacion unfamiliar. Si fuiste tu, no necesitas tomar accion. Si no, cambia tu contraseña inmediatamente.', 'dominio': 'google.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'appleid-notifications@apple.com', 'asunto': 'Verificacion de seguridad de Apple ID', 'cuerpo': 'Apple: Se ha solicitado un restablecimiento de contraseña para tu Apple ID. Si no solicitaste este cambio, puedes ignorar este correo.', 'dominio': 'apple.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@github.com', 'asunto': 'Dependabot alert: security update available', 'cuerpo': 'GitHub Dependabot: Se detecto una vulnerabilidad de seguridad en una de tus dependencias. Se recomienda actualizar a la version mas reciente.', 'dominio': 'github.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'facturacion@serviciospublicos.gov.co', 'asunto': 'Factura electronica mes corriente', 'cuerpo': 'Corporacion de Servicios Publicos: Su factura N por el valor de $125.000 ya está disponible en el portal de facturación electrónica.', 'dominio': 'serviciospublicos.gov.co'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'secretaria@university.edu', 'asunto': 'Citación para defensa de tesis', 'cuerpo': 'Estimado estudiante: Se citación para la defensa de tesis el próximo 20 de noviembre a las 10:00am en el auditorio central.', 'dominio': 'university.edu'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'rh@empresa.com', 'asunto': 'Boletín de nómina mensual', 'cuerpo': 'Estimado empleado: Ya está disponible su boletín de nómina con los descuentos y prestaciones correspondientes al mes de noviembre.', 'dominio': 'empresa.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'soporte@microsoft.com', 'asunto': 'Actualización de seguridad importante', 'cuerpo': 'Microsoft: Se ha lanzado un parche de seguridad crítico para Windows. Se recomienda instalarlo en las próximas 48 horas para proteger tu sistema.', 'dominio': 'microsoft.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@chase.com', 'asunto': 'Resumen de actividad de tu cuenta Chase', 'cuerpo': 'Chase: Tus últimas 5 transacciones suman $2,340.50. Tu saldo disponible es de $5,678.90. No hay cargos pending.', 'dominio': 'chase.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'administradora@clínica.com', 'asunto': 'Recordatorio de cita médica', 'cuerpo': 'Estimado paciente: Su cita con el Dr. Martínez está programada para el 25 de noviembre a las 3:00pm. Confirmar o cancelar con 24 horas de antelación.', 'dominio': 'clinica.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@linkedin.com', 'asunto': 'Nueva solicitud de conexión', 'cuerpo': 'LinkedIn: Tiene 2 nuevas solicitudes de conexión. Visita tu perfil para revisarlas y enviarles una respuesta.', 'dominio': 'linkedin.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@dropbox.com', 'asunto': 'Archivo compartido', 'cuerpo': 'Dropbox: Juan Perez ha compartido el archivo \"Proyecto_Q3\" contigo. Puedes verlo o descargarlo desde el enlace seguro.', 'dominio': 'dropbox.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@netflix.com', 'asunto': 'Tu cuenta está en buen estado', 'cuerpo': 'Netflix: No hay problemas con tu membresía. Tu próximo cobro de $13.99 USD se realizará el 1 de diciembre.', 'dominio': 'netflix.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'confirmation@mercadolibre.com', 'asunto': 'Confirmación de compra', 'cuerpo': 'MercadoLibre: Tu pedido #ML1234567 ha sido despachado. Código de seguimiento: LM123456789CO. Estimada entrega: 5-7 días hábiles.', 'dominio': 'mercadolibre.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@spotify.com', 'asunto': 'Resumen de tu año en Spotify', 'cuerpo': 'Spotify: Tu resumen anual ya está disponible. Reviza tus minutos escuchados, artistas favoritos y listas de reproducción más reproducidas.', 'dominio': 'spotify.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@steampowered.com', 'asunto': 'Nueva actualización de Steam', 'cuerpo': 'Steam: Se ha lanzado la versión beta 1.0.0.57 con mejoras de estabilidad y nuevas funciones de biblioteca.', 'dominio': 'steampowered.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@amazon.com', 'asunto': 'Confirmación de pedido', 'cuerpo': 'Amazon: Tu pedido #112-2345678-1234432 ha sido enviado. Estimated delivery: November 25 - December 2.', 'dominio': 'amazon.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'donaciones@cruzroja.org', 'asunto': 'Gracias por tu contribución', 'cuerpo': 'Cruz Roja: Tu donación de $50.000 ha sido recibida. Gracias por apoyar nuestras iniciativas humanitarias.', 'dominio': 'cruzroja.org'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@wordpress.com', 'asunto': 'Comentario en tu blog', 'cuerpo': 'WordPress: Juan Perez dejó un nuevo comentario en tu entrada \"Experiencias 2026\". Visita tu panel de control para aprobarlo.', 'dominio': 'wordpress.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'soporte@office.com', 'asunto': 'Estado del servicio Microsoft 365', 'cuerpo': 'Microsoft 365: Todos los servicios están operando normalmente. El último mantenimiento se completó el 18 de noviembre a las 2:00am.', 'dominio': 'office.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@ikea.com', 'asunto': 'Confirmación de pedido IKEA', 'cuerpo': 'IKEA: Tu pedido #45678943 ha sido recibido. Te notificaremos cuando esté listo para recogida en tienda.', 'dominio': 'ikea.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@booking.com', 'asunto': 'Confirmación de reserva', 'cuerpo': 'Booking.com: Tu reserva en hotel XYZ está confirmada para el 10-12 de diciembre. Se cobrará el importe total al check-in.', 'dominio': 'booking.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@udemy.com', 'asunto': 'Curso completado', 'cuerpo': 'Udemy: ¡Felicidades! Has completado el curso \"Python Avanzado\". Descarga tu certificado en tu perfil.', 'dominio': 'udemy.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'soporte@servientrega.com', 'asunto': 'Estado de tu envío', 'cuerpo': 'Servientrega: Tu paquete No. 1234567890 está en tránsito y se estima llegue el 20 de noviembre. Puedes rastrearlo en nuestra web.', 'dominio': 'servientrega.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@bbva.com', 'asunto': 'Resumen mensual de tu cuenta BBVA', 'cuerpo': 'BBVA: Tus ingresos totales son $4.500.000 y egresos $2.800.000. Saldo final $3.200.000. Consultalo en tu app.', 'dominio': 'bbva.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@correosdecolombia.com', 'asunto': 'Estado de envío', 'cuerpo': 'Correos de Colombia: Tu carta certificada N A12345678CO ha sido entregada el 19/11/2026 a las 10:30am.', 'dominio': 'correosdecolombia.com'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@emporium.cl', 'asunto': 'Confirmación de compra', 'cuerpo': 'Emporium.cl: Tu orden #89765432 ha sido despachada. Código de seguimiento: EC123456789. Estimada entrega: 3-5 días hábiles.', 'dominio': 'emporium.cl'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@sat.gob.mx', 'asunto': 'Aviso de cumplimiento fiscal', 'cuerpo': 'SAT México: Tu declaración anual ya está disponible en el portal. El plazo para su entrega es el 30 de abril de 2027.', 'dominio': 'sat.gob.mx'}"
+    },
+    {
+      "label": "legitimo",
+      "correo": "{'label': 'legitimo', 'remitente': 'no-reply@bce.fi', 'asunto': 'Account summary', 'cuerpo': 'Banco de Finlandia: Your account summary for November has been prepared. Available in the online banking service.', 'dominio': 'bce.fi'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'seguridad@dian-coactivo-colombia.xyz', 'asunto': 'URGENTE: Mandamiento de embargo preventivo de cuentas', 'cuerpo': 'AVISO INMEDIATO: Su NIT presenta orden de cobro coactivo. Para suspender el embargo preventivo ingrese a http://dian-coactivo-colombia.xyz/pagar en menos de 2 horas.', 'dominio': 'dian-coactivo-colombia.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'admin@google-security-alert.top', 'asunto': 'Tu cuenta ha sido suspendida', 'cuerpo': 'Google: Tu cuenta excede el límite de almacenamiento. Para reactivarla, verifica tu identidad en https://google-security-alert.top/verify entro 24 horas.', 'dominio': 'google-security-alert.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'appleid-support@live.site', 'asunto': 'Importante: Tu Apple ID ha sido bloqueado', 'cuerpo': 'Apple: Tu Apple ID ha sido bloqueado por seguridad. Actualiza tu información en https://appleid-support.live.site/restore para recuperar el acceso.', 'dominio': 'appleid-support.live.site'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'amazon-security@cc-update.xyz', 'asunto': 'Alerta de seguridad Amazon', 'cuerpo': 'Amazon: Se detectó una compra no reconocida de $450.00. Para disputar el cargo, haz clic en https://amazon-security.cc-update.xyz/dispute dentro de 48 horas.', 'dominio': 'amazon-security.cc-update.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'netflix-billing@fail.top', 'asunto': 'Tu cuenta Netflix ha sido pausada', 'cuerpo': 'Netflix: El pago falló. Para reactivar tu cuenta, actualiza tu método de pago en https://netflix-billing.fail.top/payment inmediatamente.', 'dominio': 'netflix-billing.fail.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'support@spotify-premium.xyz', 'asunto': 'Tu suscripción expira pronto', 'cuerpo': 'Spotify: Tu suscripción Premium expira en 24 horas. Renueva en https://spotify-premium.xyz/renew para evitar interrupciones.', 'dominio': 'spotify-premium.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'microsoft365-alert@storage.cc', 'asunto': 'Tu buzón de correo está lleno', 'cuerpo': 'Microsoft 365: Tu buzón ha alcanzado el límite de 15GB. Para evitar la pérdida de correos, free up space en https://microsoft365-alert.storage.cc/manage', 'dominio': 'microsoft365-alert.storage.cc'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'fedex-customs@hold.ml', 'asunto': 'Paquete retenido por aduana', 'cuerpo': 'FedEx: Tu paquete internacional retiene en aduana por documentación incompleta. Paga la tarifa de liberación en https://fedex-customs.hold.ml/pay antes de 5 días.', 'dominio': 'fedex-customs.hold.ml'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'dhl-logistics@parcel-top.xyz', 'asunto': 'Estado de tu envío DHL', 'cuerpo': 'DHL: No fue posible entregar tu paquete. Programa un nuevo envío en https://dhl-logistics.parcel-top.xyz/reschedule con cargo adicional.', 'dominio': 'dhl-logistics.parcel-top.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'ups-tracking@update.shop', 'asunto': 'Actualización de seguimiento UPS', 'cuerpo': 'UPS: Se requiere tu confirmación de dirección. Actualiza en https://ups-tracking.update.shop/address para evitar devolución.', 'dominio': 'ups-tracking.update.shop'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'binance-security@verify.xyz', 'asunto': 'Cuenta suspendida - Verificación obligatoria', 'cuerpo': 'Binance: Tu cuenta presenta actividad sospechosa. Para desbloquear, completa la verificación KYC en https://binance-security.verify.xyz/verify', 'dominio': 'binance-security.verify.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'coinbase-alert@alert.top', 'asunto': 'Seguridad de tu cuenta Coinbase', 'cuerpo': 'Coinbase: Se detectó un inicio de sesión desde dispositivo desconocido. Verifica tu identidad en https://coinbase-alert.alert.top/security', 'dominio': 'coinbase-alert.alert.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'chase-security@verify.xyz', 'asunto': 'Actividad sospechosa en tu cuenta', 'cuerpo': 'Chase: Se detectó un inicio de sesión desde Colombia. Para proteger tu cuenta, responde al desafío de seguridad en https://chase-security.verify.xyz/response', 'dominio': 'chase-security.verify.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'wellsfargo-alert@secure.cc', 'asunto': 'Tu cuenta ha sido bloqueada', 'cuerpo': 'Wells Fargo: Tu cuenta fue bloqueada por actividad no autorizada. Llama al número falso o visita https://wellsfargo-alert.secure.cc/unblock', 'dominio': 'wellsfargo-alert.secure.cc'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'paypal-alert@limit.xyz', 'asunto': 'Tu cuenta tiene límites restrictivos', 'cuerpo': 'PayPal: Tu cuenta ha alcanzado el límite de transacciones. Verifica tu identidad en https://paypal-alert.limit.xyz/verify para restablecerlos.', 'dominio': 'paypal-alert.limit.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'servientrega-falso@hold.top', 'asunto': 'Paquete retenido', 'cuerpo': 'Servientrega: Tu paquete No. 987654321 retiene por dirección incompleta. Regulariza en https://servientrega-falso.hold.top/address', 'dominio': 'servientrega-falso.hold.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'dian-fiscalia@embargo.ml', 'asunto': 'ORDEN DE COBRO COACTIVO', 'cuerpo': 'Entidad Fiscal: Mandamiento de embargo preventivo. Para anularlo, ingresa tus datos en https://dian-fiscalia.embargo.ml/datos entro 24 horas.', 'dominio': 'dian-fiscalia.embargo.ml'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'apple-id@recovery.top', 'asunto': 'Recupera tu Apple ID', 'cuerpo': 'Apple: Tu ID ha sido bloqueado por múltiples intentos fallidos. Recupera en https://apple-id.recovery.top/restore usando tu número de teléfono.', 'dominio': 'apple-id.recovery.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'amazon-prize@winner.xyz', 'asunto': '¡Felicidades! Ganaste $5,000', 'cuerpo': 'Amazon: Has sido seleccionado como ganador sortudo. Reclama tu premio en https://amazon-prize.winner.xyz/claim proporcionando tus datos bancarios.', 'dominio': 'amazon-prize.winner.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'netflix-support@block.ml', 'asunto': 'Tu cuenta ha sido suspendida', 'cuerpo': 'Netflix: Tu cuenta fue suspendida por incumplimiento de términos. Reactívala en https://netflix-support.block.ml/reactivate con tu método de pago.', 'dominio': 'netflix-support.block.ml'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'spotify@payment-declined.top', 'asunto': 'Pago declinado - Suspensión inminente', 'cuerpo': 'Spotify: Tu pago fue rechazado. Tu cuenta será suspendida en 1 hora. Repara en https://spotify.payment-declined.top/retry', 'dominio': 'spotify.payment-declined.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'microsoft365@login.fake', 'asunto': 'Iniciar sesión requerido', 'cuerpo': 'Microsoft 365: Sesión expirada. Inicia sesión nuevamente en https://microsoft365.login.fake/access para continuar con tu trabajo.', 'dominio': 'microsoft365.login.fake'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'dhl-customs@fee.xyz', 'asunto': 'Tarifa aduanera pendiente', 'cuerpo': 'DHL: Se requiere el pago de una tarifa aduanera de $45.00 para liberar tu envío internacional. Paga en https://dhl-customs.fee.xyz/pay', 'dominio': 'dhl-customs.fee.xyz'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'ups@reschedule.ml', 'asunto': 'Reprograma tu entrega', 'cuerpo': 'UPS: No fue posible la entrega. Reprograma en https://ups.reschedule.ml/new-address tu dirección de entrega.', 'dominio': 'ups.reschedule.ml'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'payoneer@verify.top', 'asunto': 'Verificación de cuenta requerida', 'cuerpo': 'Payoneer: Tu cuenta requiere verificación KYC. Completa en https://payoneer.verify.top/kyc para continuar recibiendo pagos.', 'dominio': 'payoneer.verify.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'westernunion@transfer-hold.top', 'asunto': 'Transferencia en espera', 'cuerpo': 'Western Union: Tu transferencia está en espera por verificación. Confirma en https://westernunion.transfer-hold.top/confirm', 'dominio': 'westernunion.transfer-hold.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'revolut@card-frozen.top', 'asunto': 'Tu tarjeta ha sido congelada', 'cuerpo': 'Revolut: Tu tarjeta fue congelada por seguridad. Desbloquea en https://revolut.card-frozen.top/unblock confirmando tu identidad.', 'dominio': 'revolut.card-frozen.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'santander@security-alert.cc', 'asunto': 'Alerta de seguridad bancaria', 'cuerpo': 'Santander: Se detectó actividad sospechosa. Verifica tu cuenta en https://santander.security-alert.cc/verify', 'dominio': 'santander.security-alert.cc'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'santander@security-alert2.cc', 'asunto': 'Alerta de seguridad bancaria adicional', 'cuerpo': 'Santander: Segunda alerta de seguridad bancaria. Verifica tu cuenta en https://santander.security-alert2.cc/verify', 'dominio': 'santander.security-alert2.cc'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "{'label': 'phishing', 'remitente': 'dhl@package-expired.top', 'asunto': 'Tu paquete ha expirado', 'cuerpo': 'DHL: Tu paquete ha expirado y será devuelto. Regulariza en https://dhl.package-expired.top/renew antes de 24 horas.', 'dominio': 'dhl.package-expired.top'}"
+    },
+    {
+      "label": "phishing",
+      "correo": "Estimado cliente, su cuenta Bancolombia ha sido suspendida por actividades sospechosas. Por favor, ingrese al siguiente enlace para verificar su identidad y recuperar el acceso inmediato: bit.ly/3aBcD12"
+    },
+    {
+      "label": "phishing",
+      "correo": "URGENTE: Se detecto un intento de inicio de sesion no autorizado en su cuenta Davivienda. Para proteger sus fondos, actualice su informacion segura en: tinyurl.com/3davivienda"
+    },
+    {
+      "label": "phishing",
+      "correo": "Su pago por orden numero 1234567 ha sido programado. Programa el envio en las proximas 24 horas en: t.co/9xPQRstu"
+    },
+    {
+      "label": "phishing",
+      "correo": "CONFIDENCIAL: Disposicion de pago inmediata requerida. El Presidente Juan Perez requiere transferencia urgente de $15.000 USD. Responda confirmacion a este correo: responda@falso-mail.com"
+    },
+    {
+      "label": "phishing",
+      "correo": "Aviso importante: Reunion del Directorio. El CEO requiere autorizacion de gastos para el siguiente trimestre. Responda con su decision antes del cierre: respuesta@dominio-secreto.cc"
+    },
+    {
+      "label": "phishing",
+      "correo": "Importante: Su cuenta requiere verificacion inmediata. Responda a este correo con su confirmacion de seguridad antes de que el sistema se bloquee: gmail.usuario.verificacion@gmail.com"
+    },
+    {
+      "label": "phishing",
+      "correo": "Alerta de seguridad: Se detecto acceso no autorizado. Para evitar el bloqueo de su cuenta, responda con su contraseña temporal a: yandex.usuario.seguro@yandex.ru"
+    },
+    {
+      "label": "phishing",
+      "correo": "NOTIFICACION: Mandamiento de embargo preventivo. Para ver los detalles y acordar el pago, ingrese a: dian-coactivo-colombia.xyz/pagar"
+    },
+    {
+      "label": "phishing",
+      "correo": "ALERTA: Su paquete DHL No. 8957423 retiene en aduana. Pague la tarifa de liberacion en: dhl-customs-fee.top/pago"
+    },
+    {
+      "label": "phishing",
+      "correo": "Su reclamacion fiscal ha sido aceptada. Proporcione sus datos bancarios en: [enlace] para recibir el reembolso de $2.500.000. Solo en: paypa1-security-verification.xyz"
+    },
+    {
+      "label": "phishing",
+      "correo": "Bloqueo de tarjeta de debito por movimientos sospechosos. Ingrese sus credenciales de acceso para reactivar su plastico: tinyurl.com/banco-desbloqueo"
+    },
+    {
+      "label": "phishing",
+      "correo": "Su factura vencida de servicios de nube esta disponible. Evite la cancelacion del servicio descargando el comprobante en: bit.ly/factura-cloud-99"
+    },
+    {
+      "label": "phishing",
+      "correo": "URGENTE Y ESTRICTAMENTE CONFIDENCIAL: Por orden de la Gerencia General, realice el desembolso de honorarios para consultoria externa. Envie confirmacion a mi correo personal: gerencia.general.corp@gmail.com"
+    },
+    {
+      "label": "phishing",
+      "correo": "DIAN Notificacion Urgente: Se ha detectado inconsistencia en su declaracion de retencion en la fuente. Para evitar sanciones, responda inmediatamente adjuntando su cedula a: dian.soporte.declarantes@gmail.com"
+    },
+    {
+      "label": "phishing",
+      "correo": "Su cuenta Netflix ha sido suspendida por falta de pago. Actualice su metodo de pago en las proximas 12 horas en: netflix-actualizar-pago.online/login"
+    },
+    {
+      "label": "phishing",
+      "correo": "Amazon Alerta de Entrega: Su pedido #AMZ-889102 no pudo ser entregado debido a direccion incompleta. Confirme sus datos en: amazon-entrega-confirmar.live/rastreo"
+    },
+    {
+      "label": "phishing",
+      "correo": "Microsoft 365: Su almacenamiento en la nube ha alcanzado el 99.9%. Amplie su capacidad o sus correos seran eliminados: storage-microsoft-expansion.top/login"
+    },
+    {
+      "label": "phishing",
+      "correo": "Google Security: Alerta critica de seguridad. Alguien accedio a su cuenta desde Moscu, Rusia. Desautorice el dispositivo en: google-seguridad-alerta.xyz/auth"
+    },
+    {
+      "label": "phishing",
+      "correo": "ALERTA: Paquete retenido DHL. Su envio No. 987654321 requiere pago de impuesto interno. Regularice en: dhl-tarifa-aduanera.shop"
+    },
+    {
+      "label": "phishing",
+      "correo": "Notificacion de Cobro Coactivo DIAN: Se ha expedido orden de congelamiento de cuentas por mora tributaria. Descargue la resolucion en: d1an-notificaciones-coactivo.xyz"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Alerta de seguridad: Microsoft 365. Se detecto un inicio de sesion no exitoso desde una ubicacion desconocida el 18/11/2026 a las 14:30. Si no fue usted, cambie su contraseña inmediatamente en: portal.office.com/security"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Dependabot alert: Se detecto una vulnerabilidad de seguridad en una de sus dependencias. Actualize la version disponible para corregir el riesgo identificado. Ver detalles en: github.com/security-updates"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Alerta de seguridad de Google: Se detecto un nuevo inicio de sesion en su cuenta de Google desde un dispositivo Windows en Colombia. Si fue usted, no necesita realizar ninguna accion. Puede revisar su actividad en: https://myaccount.google.com/notifications"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Notificacion de seguridad: Intento de acceso no autorizado detectado en su cuenta. No se requiere accion si usted realizo el inicio de sesion. Revisar actividad reciente en: portal.security.google.com"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Aviso de seguridad de Apple: Se utilizo tu Apple ID para iniciar sesion en iCloud a traves de un navegador web en un nuevo equipo Mac. Si realizaste esta accion, puedes ignorar este mensaje. Para revisar tus dispositivos de confianza ingresa a: https://appleid.apple.com/"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Cloudflare Security Summary: Su zona protegida proceso 54.200 peticiones con mitigacion perimetral activa del 100%. No se registraron anomalias criticas de denegacion de servicio. Acceda a la consola pericial en: https://dash.cloudflare.com/"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Extracto mensual de su Cuenta de Ahorros Bancolombia. Mes: noviembre 2026. Total de creditos: $2.500.000. Total de debitos: $1.200.000. Saldo actual: $3.800.000. Consulte en: bancavirtual.bancolombia.com/extractos"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de transferencia realizada. Su transferencia de $3.500.000 a favor de Juan Perez ha sido procesada exitosamente el 20/11/2026. Fecha de valorizacion: 20/11/2026. Saldo actualizado en la app."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Resumen de actividad de su cuenta BBVA. Ultimo mes: Ingresos $4.200.000, Egresos $2.800.000. Saldo final $6.500.000. Consulte detalles en: bbva.com/mi-cuenta"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Notificacion de pago PSE exitoso: Su transaccion por valor de $450.000 a favor de Empresas Publicas ha sido aprobada con codigo CUS 99812450. Consulte su comprobante en: bancolombia.com/personas"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Guia de envio DHL: Su paquete No. 1234567890 esta en transito y se estima llegue el 25/11/2026. Seguimiento en: dhl.com/rastreo/1234567890"
+    },
+    {
+      "label": "legitimo",
+      "correo": "DHL Express informa: Su envio internacional con numero de guia 9847120392 ha completado los tramites aduaneros de importacion y se encuentra en ruta de entrega en Bogota. Consulte el estado en tiempo real en: https://www.dhl.com/co-es/home/tracking.html"
+    },
+    {
+      "label": "legitimo",
+      "correo": "FedEx Actualizacion de Envio: El paquete asociado a la guia de transporte 774819203112 ha sido recibido en el centro de distribucion principal y sera entregado el dia habil previsto. Revise los detalles en: https://www.fedex.com/es-co/tracking.html"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Citacion oficial: La DIAN le informa que su declaracion de renta esta pendiente de revision. Para acceder al formulario y diligenciar, ingrese al portal institucional: dian.gov.co/declaraciones"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Recordatorio: El plazo para la presentacion de declaraciones fiscales vence el 30 de noviembre de 2026. Evite multas presentando a tiempo en: dian.gov.co/plazos-fiscales"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Comunicado oficial DIAN: Se ha generado exitosamente el acuse de recibo de su Factura Electronica No. FE-99201 correspondiente al periodo fiscal actual. Puede consultar la validez de su documento en el portal oficial: https://catalogo-vpfe.dian.gov.co/"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Notificacion de tramite DIAN: Su Registro Unico Tributario (RUT) ha sido actualizado conforme a su solicitud digital. Descargue su certificado con firma electronica a traves de los Servicios en Linea Muisca: https://muisca.dian.gov.co/"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de compra Amazon: Su pedido #112-2345678-1234432 ha sido enviado. Codigo de seguimiento en: amazon.com/track/112-2345678-1234432. Estimada entrega: 25-29 noviembre."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Tu compra en MercadoLibre ha sido despachada. Codigo de seguimiento: LM123456789CO. Estimada entrega: 5-7 dias habiles. Seguimiento en: mercadolibre.com/rastreo"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Estado de envio: Su guia Servientrega No. 789456123 ha sido recogida por el transportador. Estimada entrega: 24/11/2026. Seguimiento en: servientrega.com/rastreo"
+    },
+    {
+      "label": "phishing",
+      "correo": "Importante: Su cuenta Bancolombia ha sido suspendida. Para recuperar el acceso, escanee el siguiente codigo QR y verifique su identidad inmediata: https://qr-login.bancolombia.com/verify"
+    },
+    {
+      "label": "phishing",
+      "correo": "ALERTA: Su cuenta Google excede el limite de almacenamiento. Escanee el codigo QR inmediato para evitar la eliminacion permanente de sus datos: https://qr-security.google.com/recover"
+    },
+    {
+      "label": "phishing",
+      "correo": "URGENTE: Suscripcion Netflix vencida. Escanee el codigo QR para renovar su membership y evitar la suspension de su cuenta: https://qr-netflix.top-upgrade.com"
+    },
+    {
+      "label": "phishing",
+      "correo": "Cuenta MetaMask bloqueada por actividad sospechosa. Escanee el QR para restablecer su billetera y recuperar el acceso a sus fondos: https://qr-metamask-wallet.com/restore"
+    },
+    {
+      "label": "phishing",
+      "correo": "Pago de servicio pendiente. Escanee el codigo QR para regularizar su servicio electrico y evitar el corte inmediato: https://qr-endel.pagoelectrico.com/pago"
+    },
+    {
+      "label": "phishing",
+      "correo": "Multa de trafico SIMIT pendiente. Escanee el codigo QR para ver los detalles y pagar con descuento antes del 15/12: https://qr-simit-pago.top/multa"
+    },
+    {
+      "label": "phishing",
+      "correo": "ALERTA: Binance ha detectado actividad no autorizada en su cuenta. Retire sus fondos inmediato en: https://binance-withdrawal-security.top/urgent para evitar la perdida de sus activos"
+    },
+    {
+      "label": "phishing",
+      "correo": "Su billetera MetaMask ha sido bloqueada por seguridad. Restablezca su frase semilla en: https://metamask-recovery-security.xyz/seed para recuperar el acceso a su cuenta"
+    },
+    {
+      "label": "phishing",
+      "correo": "URGENTE: Su transferencia Ethereum pendiente requiere confirmacion inmediata. Falle el plazo en 2 horas o la transaccion sera cancelada: https://ethereum-pending-security.top/confirm"
+    },
+    {
+      "label": "phishing",
+      "correo": "Cuenta Coinbase suspendida por verificacion KYC expirada. Regularize su cuenta en: https://coinbase-verify-security.xyz/kyc para reactivar el acceso a sus inversiones"
+    },
+    {
+      "label": "phishing",
+      "correo": "Falso soporte tecnico: Su wallet Bitcoin presenta errores de sincronizacion. Descargue la nueva version desde: https://btc-wallet-update.top/download para evitar la perdida de fondos"
+    },
+    {
+      "label": "phishing",
+      "correo": "Falso airdrop de criptomonedas: Gane hasta $500 en tokens gratuitos. Proporcione su direccion de wallet y clave privada en: https://airdrop-crypto-fake.top/claim para recibir su premio"
+    },
+    {
+      "label": "phishing",
+      "correo": "SOLICITUD URGENTE: Cambio de cuenta bancaria para la nómina. Actualice sus datos en: https://RRHH-cambio-banco.top/actualizar para evitar retraso en el pago de salario: cierre contable."
+    },
+    {
+      "label": "phishing",
+      "correo": "Importante: Actualizacion de formulario de impuestos. Descargue y complete el archivo adjunto en: https-formulario-impuestos-malicioso.top/descargar para evitar sanciones fiscales."
+    },
+    {
+      "label": "phishing",
+      "correo": "SOLICITUD DE CONFIDENCIALIDAD: Su solicitud de licencia ha sido aprobada. Para formalizarla, ingrese al sistema en: https-sistema-licencias-malicioso.top/entrar con sus credenciales institucionales."
+    },
+    {
+      "label": "phishing",
+      "correo": "Actualizacion de datos personales obligatoria. Actualice su informacion en: https-formulario-datos-top/actualizar para mantener su empleo activo y beneficios vigentes."
+    },
+    {
+      "label": "phishing",
+      "correo": "Importante: Cambio en la politica de vacaciones anuales. Consulte el calendario actualizado y firme su solicitud en: https-politica-vacaciones-top/consultar con su usuario corporativo."
+    },
+    {
+      "label": "phishing",
+      "correo": "Solicitud de permiso especial aprobada. Para procesarla, complete el formulario en: https-permiso-especial-top/forma con sus datos reales y firma digital."
+    },
+    {
+      "label": "phishing",
+      "correo": "Aviso Netflix: Su metodo de pago ha sido rechazado. Para evitar la suspension de su cuenta, actualice sus datos en: https-netflix-pago-fallido.top/renew inmediatamente."
+    },
+    {
+      "label": "phishing",
+      "correo": "Spotify: Su cuenta ha sido pausada por falta de pago. Renueve su suscripcion en: https-spotify-suspension.top/upgrade para recuperar el acceso inmediato a su musica y podcasts."
+    },
+    {
+      "label": "phishing",
+      "correo": "Apple iCloud: Su almacenamiento casi completo. Administre su espacio o compre mas en: https-icloud-almacenamiento.top/admin para evitar la perdida de sus backup."
+    },
+    {
+      "label": "phishing",
+      "correo": "Microsoft 365: Su trial ha expirado. Para continuar con sus herramientas ofimaticas, suscriba ahora en: https-microsoft365-top/subscribe inmediatamente."
+    },
+    {
+      "label": "phishing",
+      "correo": "Aviso Spotify: Su cuenta ha sido suspendida por incumplimiento de terminos. Actualice su metodo de pago en: https-spotify-terminos.top/renew para recuperar el acceso inmediato."
+    },
+    {
+      "label": "phishing",
+      "correo": "Netflix: Su metodo de pago ha sido rechazado. Para evitar la suspension de su cuenta, actualice sus datos en: https-netflix-pago-fallido.top/renew inmediatamente."
+    },
+    {
+      "label": "phishing",
+      "correo": "Nequi: Comprobante de transferencia no reconocido. Para validar su cuenta y desbloquear las transacciones, actualice sus datos en: https-nequi-validation.top/actualizar de inmediato."
+    },
+    {
+      "label": "phishing",
+      "correo": "Daviplata: Su cuenta ha sido bloqueada por seguridad. Para desbloquear, actualice su clave segura en: https-davplata-desbloqueo.top/actualizar inmediatamente."
+    },
+    {
+      "label": "phishing",
+      "correo": "PSE ACH Colombia: Transaccion no reconocida en su cuenta. Para disputar el cargo y solicitar el reembolso, ingrese en: https-pse-disputa.top/desafiar con su numero de identificacion."
+    },
+    {
+      "label": "phishing",
+      "correo": "Wompi: Pago no autorizado detectado en su cuenta comerciante. Para anular la transaccion y asegurar sus fondos, actualice su clave API en: https-wompi-seguridad.top/actualizar de inmediato."
+    },
+    {
+      "label": "phishing",
+      "correo": "Nequi: Reconocimiento de dispositivo no autorizado. Para verificar su identidad y recuperar el acceso, responda a este correo con su codigo de verificacion en 2 minutos."
+    },
+    {
+      "label": "phishing",
+      "correo": "Daviplata: Transaccion sospechosa detectada. Para confirmar o rechazar el pago de $50.000 COP, responda a este correo inmediatamente con su decision."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Notificacion PSE ACH Colombia: Su pago de $150.000 COP ha sido procesado correctamente en su cuenta. Referencia: PSE-87456231. Consulte el estado en: https://pse.ach.colombia/estados"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion Wompi: Cobro de $2.500.000 COP aprobado para su tienda en linea. Transaccion ID: WOM-987456123. Fondos disponibles en 24 horas."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Nequi: Transferencia recibida de $80.000 COP desde cuenta externa. Saldo actualizado en su billetera digital. Referencia: NEQ-789456123."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Daviplata: Pago exitoso de $30.000 COP recibido de Juan Perez. Saldo actualizado: $1.200.000 COP. Referencia: DVP-456789123."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Notificacion Nequi: Solicitud de aumento de limite de cuenta aprobada. Su nuevo limite es de $500.000 COP. Actualizacion exitosa."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion Davivienda: Sua transferencia de $5.000.000 COP ha sido procesada exitosamente. Referencia: TRF-874562123."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Codigo de verificacion Microsoft: Su codigo OTP es: 847269. Este codigo expira en 5 minutos. No lo comparta con nadie."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Codigo de verificacion Google: Su codigo OTP es: 293847. Este codigo expira en 5 minutos. No lo comparta con nadie."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Codigo de verificacion WhatsApp: Su codigo OTP es: 654321. Este codigo expira en 10 minutos. No lo comparta con nadie."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Codigo de verificacion Telegram: Su codigo OTP es: 987654. Este codigo expira en 10 minutos. No lo comparta con nadie."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Codigo de verificacion Apple iCloud: Su codigo OTP es: 112233. Este codigo expira en 5 minutos. No lo comparta con nadie."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Codigo de verificacion Twitter: Su codigo OTP es: 556677. Este codigo expira en 10 minutos. No lo comparta con nadie."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Factura electronica Claro: Mes noviembre 2026. Total: $125.500 COP. Consulte y pague en: https://facturas.claro.com.co/noviembre2026"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Factura electronica Tigo: Mes noviembre 2026. Total: $98.200 COP. Consulte y pague en: https://facturas.tigo.com.co/noviembre2026"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Factura electronica EPM: Mes noviembre 2026. Total: $210.000 COP. Consulte y pague en: https://facturas.epm.com.co/noviembre2026"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Factura electronica Enel: Mes noviembre 2026. Total: $185.500 COP. Consulte y pague en: https://facturas.enel.com.co/noviembre2026"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Factura electronica Movistar: Mes noviembre 2026. Total: $110.000 COP. Consulte y pague en: https://facturas.movistar.com.co/noviembre2026"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Factura electronica Euskaltel: Mes noviembre 2026. Total: $85.000 COP. Consulte y pague en: https://facturas.euskaltel.com.co/noviembre2026"
+    },
+    {
+      "label": "legitimo",
+      "correo": "Comunicado Interno RH: Calendario de vacaciones de fin de ano 2026. El periodo sera del 20 al 31 de diciembre. Solicite sus dias en el sistema interno antes del 15 de diciembre."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Circular Informativa Empresa Q4 2026: Nuevas politicas de teletrabajo y beneficios actualizados. Lea los detalles en el portal interno de la empresa."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Actualizacion de beneficios sociales 2027: Se han realizado ajustes en el plan de salud y pension. Informacion detallada en el portal de recursos humanos."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Felices fiestas y ano nuevo: Mensaje del equipo directivo. Que tengan unas felices fiestas y un prspro año 2027. Cierre de labores el 20 de diciembre."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Encuentro de equipo trimestral: Ser el proximo 15 de diciembre a las 10:00am en la sala de conferencias. Asistencia obligatoria para todo el personal."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Actualizacion de vacaciones 2027: El periodo de vacaciones serà del 15 al 30 de enero. Solicite sus dias en el portal RH antes del 10 de enero."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de compra en linea: Su pedido en Amazon ha sido aprobado con tarjeta de credito. Pedido #112-2345678-1234432. En proceso de despacho."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de compra en MercadoLibre: Su oferta ganadora ha sido aprobada. Producto: Celular. Pedido #ML1234567. Pago confirmado."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de pago Servientrega: Sua guia No. 789456123 ha sido aceptada y esta en proceso de despacho. Seguimiento en: servientrega.com/rastreo."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de pago Davivienda: Sua transferencia de $5.000.000 COP ha sido procesada exitosamente. Referencia: TRF-874562123."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de pago BBVA: Sua transferencia de $3.500.000 COP ha sido procesada exitosamente. Referencia: TRF-789456123."
+    },
+    {
+      "label": "legitimo",
+      "correo": "Confirmacion de pago Nequi: Sua transferencia de $2.000.000 COP ha sido procesada exitosamente. Referencia: TRF-456789123."
+    },
+    {
+      "label": "legitimo",
+      "correo": "web@dianx.co Falso positivo reportado desde Veritas Shield: dianx.co"
+    }
+  ]
+}

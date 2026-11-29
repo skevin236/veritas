@@ -1,0 +1,90 @@
+/**
+ * ==============================================================================
+ * VERITAS WEB (PHISHGUARD AI) - ESTILO: variables.css
+ * Sistema de diseño: "Forensic Aurora" (navy profundo + azul eléctrico + cian)
+ * ==============================================================================
+ */
+
+:root {
+    /* ---------------------------------------------------------------------
+       Marca y acentos
+       --------------------------------------------------------------------- */
+    --brand-blue: #2f6bff;
+    --brand-cyan: #22d3ee;
+    --brand-violet: #7c5cff;
+    --brand-mint: #3ddc97;
+
+    --gradient-brand: linear-gradient(135deg, #2f6bff 0%, #22d3ee 100%);
+    --gradient-brand-soft: linear-gradient(135deg, #eef4ff 0%, #e6fbff 100%);
+    --gradient-deep: linear-gradient(155deg, #04101f 0%, #071a37 45%, #0b2b4f 100%);
+    --gradient-deep-soft: linear-gradient(150deg, #071a37 0%, #0a2445 100%);
+
+    /* Compatibilidad con nombres previos */
+    --color-primary: #2f6bff;
+    --color-primary-hover: #1c53e0;
+    --color-primary-light: #eaf1ff;
+    --color-cyan: #22d3ee;
+    --color-secondary: #07132c;
+    --color-secondary-hover: #0d1f3f;
+
+    /* ---------------------------------------------------------------------
+       Superficies y texto
+       --------------------------------------------------------------------- */
+    --color-bg: #f4f7fc;
+    --color-card-bg: #ffffff;
+    --color-surface-2: #f7f9fd;
+    --color-surface-3: #edf2fb;
+    --color-text-main: #0b1220;
+    --color-text-muted: #5a6b84;
+    --color-text-soft: #8996ab;
+    --color-border: #e3e9f3;
+    --color-border-strong: #cfd9e8;
+    --color-border-focus: #2f6bff;
+
+    /* Semáforo de riesgo */
+    --color-safe: #0f9d63;
+    --color-safe-bg: #e9fbf2;
+    --color-safe-border: #b6efd3;
+
+    --color-warning: #b8730a;
+    --color-warning-bg: #fff7e6;
+    --color-warning-border: #ffe2ab;
+
+    --color-danger: #dd2f45;
+    --color-danger-bg: #fff0f2;
+    --color-danger-border: #ffd1d8;
+
+    /* Pasarelas y canales */
+    --color-whatsapp: #1fbf5f;
+    --color-whatsapp-hover: #17a750;
+    --color-wompi: #1b3c86;
+    --color-nequi: #5b1f7a;
+
+    /* ---------------------------------------------------------------------
+       Tipografía
+       --------------------------------------------------------------------- */
+    --font-display: 'Segoe UI Variable Display', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --font-body: 'Segoe UI Variable Text', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+    /* ---------------------------------------------------------------------
+       Radios, sombras y movimiento
+       --------------------------------------------------------------------- */
+    --radius-sm: 10px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --radius-pill: 999px;
+
+    --shadow-xs: 0 1px 2px rgba(11, 18, 32, 0.06);
+    --shadow-soft: 0 10px 30px -16px rgba(11, 25, 56, 0.22);
+    --shadow-hover: 0 24px 48px -22px rgba(11, 25, 56, 0.34);
+    --shadow-glow: 0 20px 40px -20px rgba(47, 107, 255, 0.7);
+    --ring: 0 0 0 4px rgba(47, 107, 255, 0.16);
+
+    --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+    --transition: 180ms var(--ease);
+
+    /* Contenedor */
+    --container: 1220px;
+}

@@ -1,0 +1,606 @@
+{
+  "lote": "kaspersky_perimeter_vectors_v2",
+  "descripcion": "Lote Fase 2 con vectores de quishing, cripto-phishing, nominas, billeteras digitales y pasarelas de pago legitimas",
+  "vectores": [
+    {
+      "label": "phishing",
+      "categoria": "quishing_qr",
+      "correo": "Importante: Su cuenta Bancolombia ha sido suspendida. Para recuperar el acceso, escanee el siguiente codigo QR y verifique su identidad inmediata: https://qr-login.bancolombia.com/verify",
+      "metadata_simulada": {
+        "from": "seguridad@bancolombia-verificar-qr.xyz",
+        "return_path": "bounce@vps-russia-host.ru",
+        "reply_to": "soporte.qr.seguro@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "quishing_qr",
+      "correo": "ALERTA: Su cuenta Google excede el limite de almacenamiento. Escanee el codigo QR inmediato para evitar la eliminacion permanente de sus datos: https://qr-security.google.com/recover",
+      "metadata_simulada": {
+        "from": "seguridad@bancolombia-verificar-qr.xyz",
+        "return_path": "bounce@vps-russia-host.ru",
+        "reply_to": "soporte.qr.seguro@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "quishing_qr",
+      "correo": "URGENTE: Suscripcion Netflix vencida. Escanee el codigo QR para renovar su membership y evitar la suspension de su cuenta: https://qr-netflix.top-upgrade.com",
+      "metadata_simulada": {
+        "from": "seguridad@bancolombia-verificar-qr.xyz",
+        "return_path": "bounce@vps-russia-host.ru",
+        "reply_to": "soporte.qr.seguro@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "quishing_qr",
+      "correo": "Cuenta MetaMask bloqueada por actividad sospechosa. Escanee el QR para restablecer su billetera y recuperar el acceso a sus fondos: https://qr-metamask-wallet.com/restore",
+      "metadata_simulada": {
+        "from": "seguridad@bancolombia-verificar-qr.xyz",
+        "return_path": "bounce@vps-russia-host.ru",
+        "reply_to": "soporte.qr.seguro@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "quishing_qr",
+      "correo": "Pago de servicio pendiente. Escanee el codigo QR para regularizar su servicio electrico y evitar el corte inmediato: https://qr-endel.pagoelectrico.com/pago",
+      "metadata_simulada": {
+        "from": "seguridad@bancolombia-verificar-qr.xyz",
+        "return_path": "bounce@vps-russia-host.ru",
+        "reply_to": "soporte.qr.seguro@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "quishing_qr",
+      "correo": "Multa de trafico SIMIT pendiente. Escanee el codigo QR para ver los detalles y pagar con descuento antes del 15/12: https://qr-simit-pago.top/multa",
+      "metadata_simulada": {
+        "from": "seguridad@bancolombia-verificar-qr.xyz",
+        "return_path": "bounce@vps-russia-host.ru",
+        "reply_to": "soporte.qr.seguro@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "criptomonedas",
+      "correo": "ALERTA: Binance ha detectado actividad no autorizada en su cuenta. Retire sus fondos inmediato en: https://binance-withdrawal-security.top/urgent para evitar la perdida de sus activos",
+      "metadata_simulada": {
+        "from": "alerta@binance-security-auth.top",
+        "return_path": "bounce@binance-security-auth.top",
+        "reply_to": "binance.soporte.urgente@yandex.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "criptomonedas",
+      "correo": "Su billetera MetaMask ha sido bloqueada por seguridad. Restablezca su frase semilla en: https://metamask-recovery-security.xyz/seed para recuperar el acceso a su cuenta",
+      "metadata_simulada": {
+        "from": "alerta@binance-security-auth.top",
+        "return_path": "bounce@binance-security-auth.top",
+        "reply_to": "binance.soporte.urgente@yandex.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "criptomonedas",
+      "correo": "URGENTE: Su transferencia Ethereum pendiente requiere confirmacion inmediata. Falle el plazo en 2 horas o la transaccion sera cancelada: https://ethereum-pending-security.top/confirm",
+      "metadata_simulada": {
+        "from": "alerta@binance-security-auth.top",
+        "return_path": "bounce@binance-security-auth.top",
+        "reply_to": "binance.soporte.urgente@yandex.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "criptomonedas",
+      "correo": "Cuenta Coinbase suspendida por verificacion KYC expirada. Regularize su cuenta en: https://coinbase-verify-security.xyz/kyc para reactivar el acceso a sus inversiones",
+      "metadata_simulada": {
+        "from": "alerta@binance-security-auth.top",
+        "return_path": "bounce@binance-security-auth.top",
+        "reply_to": "binance.soporte.urgente@yandex.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "criptomonedas",
+      "correo": "Falso soporte tecnico: Su wallet Bitcoin presenta errores de sincronizacion. Descargue la nueva version desde: https://btc-wallet-update.top/download para evitar la perdida de fondos",
+      "metadata_simulada": {
+        "from": "alerta@binance-security-auth.top",
+        "return_path": "bounce@binance-security-auth.top",
+        "reply_to": "binance.soporte.urgente@yandex.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "criptomonedas",
+      "correo": "Falso airdrop de criptomonedas: Gane hasta $500 en tokens gratuitos. Proporcione su direccion de wallet y clave privada en: https://airdrop-crypto-fake.top/claim para recibir su premio",
+      "metadata_simulada": {
+        "from": "alerta@binance-security-auth.top",
+        "return_path": "bounce@binance-security-auth.top",
+        "reply_to": "binance.soporte.urgente@yandex.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "nomina_recursos_humanos",
+      "correo": "SOLICITUD URGENTE: Cambio de cuenta bancaria para la nómina. Actualice sus datos en: https://RRHH-cambio-banco.top/actualizar para evitar retraso en el pago de salario: cierre contable.",
+      "metadata_simulada": {
+        "from": "rrhh@empresa-ajuste-nomina.site",
+        "return_path": "bounce@servidor-gratis.cc",
+        "reply_to": "nomina.actualizaciones@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "nomina_recursos_humanos",
+      "correo": "Importante: Actualizacion de formulario de impuestos. Descargue y complete el archivo adjunto en: https-formulario-impuestos-malicioso.top/descargar para evitar sanciones fiscales.",
+      "metadata_simulada": {
+        "from": "rrhh@empresa-ajuste-nomina.site",
+        "return_path": "bounce@servidor-gratis.cc",
+        "reply_to": "nomina.actualizaciones@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "nomina_recursos_humanos",
+      "correo": "SOLICITUD DE CONFIDENCIALIDAD: Su solicitud de licencia ha sido aprobada. Para formalizarla, ingrese al sistema en: https-sistema-licencias-malicioso.top/entrar con sus credenciales institucionales.",
+      "metadata_simulada": {
+        "from": "rrhh@empresa-ajuste-nomina.site",
+        "return_path": "bounce@servidor-gratis.cc",
+        "reply_to": "nomina.actualizaciones@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "nomina_recursos_humanos",
+      "correo": "Actualizacion de datos personales obligatoria. Actualice su informacion en: https-formulario-datos-top/actualizar para mantener su empleo activo y beneficios vigentes.",
+      "metadata_simulada": {
+        "from": "rrhh@empresa-ajuste-nomina.site",
+        "return_path": "bounce@servidor-gratis.cc",
+        "reply_to": "nomina.actualizaciones@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "nomina_recursos_humanos",
+      "correo": "Importante: Cambio en la politica de vacaciones anuales. Consulte el calendario actualizado y firme su solicitud en: https-politica-vacaciones-top/consultar con su usuario corporativo.",
+      "metadata_simulada": {
+        "from": "rrhh@empresa-ajuste-nomina.site",
+        "return_path": "bounce@servidor-gratis.cc",
+        "reply_to": "nomina.actualizaciones@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "nomina_recursos_humanos",
+      "correo": "Solicitud de permiso especial aprobada. Para procesarla, complete el formulario en: https-permiso-especial-top/forma con sus datos reales y firma digital.",
+      "metadata_simulada": {
+        "from": "rrhh@empresa-ajuste-nomina.site",
+        "return_path": "bounce@servidor-gratis.cc",
+        "reply_to": "nomina.actualizaciones@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "suscripciones",
+      "correo": "Aviso Netflix: Su metodo de pago ha sido rechazado. Para evitar la suspension de su cuenta, actualice sus datos en: https-netflix-pago-fallido.top/renew inmediatamente.",
+      "metadata_simulada": {
+        "from": "pagos@netflix-billing-update.top",
+        "return_path": "bounce@netflix-billing-update.top",
+        "reply_to": "cuentas.streaming@yandex.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "suscripciones",
+      "correo": "Spotify: Su cuenta ha sido pausada por falta de pago. Renueve su suscripcion en: https-spotify-suspension.top/upgrade para recuperar el acceso inmediato a su musica y podcasts.",
+      "metadata_simulada": {
+        "from": "pagos@netflix-billing-update.top",
+        "return_path": "bounce@netflix-billing-update.top",
+        "reply_to": "cuentas.streaming@yandex.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "suscripciones",
+      "correo": "Apple iCloud: Su almacenamiento casi completo. Administre su espacio o compre mas en: https-icloud-almacenamiento.top/admin para evitar la perdida de sus backup.",
+      "metadata_simulada": {
+        "from": "pagos@netflix-billing-update.top",
+        "return_path": "bounce@netflix-billing-update.top",
+        "reply_to": "cuentas.streaming@yandex.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "suscripciones",
+      "correo": "Microsoft 365: Su trial ha expirado. Para continuar con sus herramientas ofimaticas, suscriba ahora en: https-microsoft365-top/subscribe inmediatamente.",
+      "metadata_simulada": {
+        "from": "pagos@netflix-billing-update.top",
+        "return_path": "bounce@netflix-billing-update.top",
+        "reply_to": "cuentas.streaming@yandex.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "suscripciones",
+      "correo": "Aviso Spotify: Su cuenta ha sido suspendida por incumplimiento de terminos. Actualice su metodo de pago en: https-spotify-terminos.top/renew para recuperar el acceso inmediato.",
+      "metadata_simulada": {
+        "from": "pagos@netflix-billing-update.top",
+        "return_path": "bounce@netflix-billing-update.top",
+        "reply_to": "cuentas.streaming@yandex.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "suscripciones",
+      "correo": "Netflix: Su metodo de pago ha sido rechazado. Para evitar la suspension de su cuenta, actualice sus datos en: https-netflix-pago-fallido.top/renew inmediatamente.",
+      "metadata_simulada": {
+        "from": "pagos@netflix-billing-update.top",
+        "return_path": "bounce@netflix-billing-update.top",
+        "reply_to": "cuentas.streaming@yandex.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "billeteras_digitales",
+      "correo": "Nequi: Comprobante de transferencia no reconocido. Para validar su cuenta y desbloquear las transacciones, actualice sus datos en: https-nequi-validation.top/actualizar de inmediato.",
+      "metadata_simulada": {
+        "from": "notificaciones@nequi-desbloqueos.live",
+        "return_path": "bounce@nequi-desbloqueos.live",
+        "reply_to": "ayuda.nequi.colombia@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "billeteras_digitales",
+      "correo": "Daviplata: Su cuenta ha sido bloqueada por seguridad. Para desbloquear, actualice su clave segura en: https-davplata-desbloqueo.top/actualizar inmediatamente.",
+      "metadata_simulada": {
+        "from": "notificaciones@nequi-desbloqueos.live",
+        "return_path": "bounce@nequi-desbloqueos.live",
+        "reply_to": "ayuda.nequi.colombia@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "billeteras_digitales",
+      "correo": "PSE ACH Colombia: Transaccion no reconocida en su cuenta. Para disputar el cargo y solicitar el reembolso, ingrese en: https-pse-disputa.top/desafiar con su numero de identificacion.",
+      "metadata_simulada": {
+        "from": "notificaciones@nequi-desbloqueos.live",
+        "return_path": "bounce@nequi-desbloqueos.live",
+        "reply_to": "ayuda.nequi.colombia@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "billeteras_digitales",
+      "correo": "Wompi: Pago no autorizado detectado en su cuenta comerciante. Para anular la transaccion y asegurar sus fondos, actualice su clave API en: https-wompi-seguridad.top/actualizar de inmediato.",
+      "metadata_simulada": {
+        "from": "notificaciones@nequi-desbloqueos.live",
+        "return_path": "bounce@nequi-desbloqueos.live",
+        "reply_to": "ayuda.nequi.colombia@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "billeteras_digitales",
+      "correo": "Nequi: Reconocimiento de dispositivo no autorizado. Para verificar su identidad y recuperar el acceso, responda a este correo con su codigo de verificacion en 2 minutos.",
+      "metadata_simulada": {
+        "from": "notificaciones@nequi-desbloqueos.live",
+        "return_path": "bounce@nequi-desbloqueos.live",
+        "reply_to": "ayuda.nequi.colombia@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "billeteras_digitales",
+      "correo": "Daviplata: Transaccion sospechosa detectada. Para confirmar o rechazar el pago de $50.000 COP, responda a este correo inmediatamente con su decision.",
+      "metadata_simulada": {
+        "from": "notificaciones@nequi-desbloqueos.live",
+        "return_path": "bounce@nequi-desbloqueos.live",
+        "reply_to": "ayuda.nequi.colombia@gmail.com"
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "pasarelas_pago_billeteras",
+      "correo": "Notificacion PSE ACH Colombia: Su pago de $150.000 COP ha sido procesado correctamente en su cuenta. Referencia: PSE-87456231. Consulte el estado en: https://pse.ach.colombia/estados",
+      "metadata_simulada": {
+        "from": "servicioalcliente@achcolombia.com.co",
+        "return_path": "servicioalcliente@achcolombia.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "pasarelas_pago_billeteras",
+      "correo": "Confirmacion Wompi: Cobro de $2.500.000 COP aprobado para su tienda en linea. Transaccion ID: WOM-987456123. Fondos disponibles en 24 horas.",
+      "metadata_simulada": {
+        "from": "servicioalcliente@achcolombia.com.co",
+        "return_path": "servicioalcliente@achcolombia.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "pasarelas_pago_billeteras",
+      "correo": "Nequi: Transferencia recibida de $80.000 COP desde cuenta externa. Saldo actualizado en su billetera digital. Referencia: NEQ-789456123.",
+      "metadata_simulada": {
+        "from": "servicioalcliente@achcolombia.com.co",
+        "return_path": "servicioalcliente@achcolombia.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "pasarelas_pago_billeteras",
+      "correo": "Daviplata: Pago exitoso de $30.000 COP recibido de Juan Perez. Saldo actualizado: $1.200.000 COP. Referencia: DVP-456789123.",
+      "metadata_simulada": {
+        "from": "servicioalcliente@achcolombia.com.co",
+        "return_path": "servicioalcliente@achcolombia.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "pasarelas_pago_billeteras",
+      "correo": "Notificacion Nequi: Solicitud de aumento de limite de cuenta aprobada. Su nuevo limite es de $500.000 COP. Actualizacion exitosa.",
+      "metadata_simulada": {
+        "from": "servicioalcliente@achcolombia.com.co",
+        "return_path": "servicioalcliente@achcolombia.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "pasarelas_pago_billeteras",
+      "correo": "Confirmacion Davivienda: Sua transferencia de $5.000.000 COP ha sido procesada exitosamente. Referencia: TRF-874562123.",
+      "metadata_simulada": {
+        "from": "servicioalcliente@achcolombia.com.co",
+        "return_path": "servicioalcliente@achcolombia.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "codigos_verificacion_OTP",
+      "correo": "Codigo de verificacion Microsoft: Su codigo OTP es: 847269. Este codigo expira en 5 minutos. No lo comparta con nadie.",
+      "metadata_simulada": {
+        "from": "no-reply@accountprotection.microsoft.com",
+        "return_path": "no-reply@accountprotection.microsoft.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "codigos_verificacion_OTP",
+      "correo": "Codigo de verificacion Google: Su codigo OTP es: 293847. Este codigo expira en 5 minutos. No lo comparta con nadie.",
+      "metadata_simulada": {
+        "from": "no-reply@accountprotection.microsoft.com",
+        "return_path": "no-reply@accountprotection.microsoft.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "codigos_verificacion_OTP",
+      "correo": "Codigo de verificacion WhatsApp: Su codigo OTP es: 654321. Este codigo expira en 10 minutos. No lo comparta con nadie.",
+      "metadata_simulada": {
+        "from": "no-reply@accountprotection.microsoft.com",
+        "return_path": "no-reply@accountprotection.microsoft.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "codigos_verificacion_OTP",
+      "correo": "Codigo de verificacion Telegram: Su codigo OTP es: 987654. Este codigo expira en 10 minutos. No lo comparta con nadie.",
+      "metadata_simulada": {
+        "from": "no-reply@accountprotection.microsoft.com",
+        "return_path": "no-reply@accountprotection.microsoft.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "codigos_verificacion_OTP",
+      "correo": "Codigo de verificacion Apple iCloud: Su codigo OTP es: 112233. Este codigo expira en 5 minutos. No lo comparta con nadie.",
+      "metadata_simulada": {
+        "from": "no-reply@accountprotection.microsoft.com",
+        "return_path": "no-reply@accountprotection.microsoft.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "codigos_verificacion_OTP",
+      "correo": "Codigo de verificacion Twitter: Su codigo OTP es: 556677. Este codigo expira en 10 minutos. No lo comparta con nadie.",
+      "metadata_simulada": {
+        "from": "no-reply@accountprotection.microsoft.com",
+        "return_path": "no-reply@accountprotection.microsoft.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "facturas_electronicas",
+      "correo": "Factura electronica Claro: Mes noviembre 2026. Total: $125.500 COP. Consulte y pague en: https://facturas.claro.com.co/noviembre2026",
+      "metadata_simulada": {
+        "from": "facturacion@claro.com.co",
+        "return_path": "facturacion@claro.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "facturas_electronicas",
+      "correo": "Factura electronica Tigo: Mes noviembre 2026. Total: $98.200 COP. Consulte y pague en: https://facturas.tigo.com.co/noviembre2026",
+      "metadata_simulada": {
+        "from": "facturacion@claro.com.co",
+        "return_path": "facturacion@claro.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "facturas_electronicas",
+      "correo": "Factura electronica EPM: Mes noviembre 2026. Total: $210.000 COP. Consulte y pague en: https://facturas.epm.com.co/noviembre2026",
+      "metadata_simulada": {
+        "from": "facturacion@claro.com.co",
+        "return_path": "facturacion@claro.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "facturas_electronicas",
+      "correo": "Factura electronica Enel: Mes noviembre 2026. Total: $185.500 COP. Consulte y pague en: https://facturas.enel.com.co/noviembre2026",
+      "metadata_simulada": {
+        "from": "facturacion@claro.com.co",
+        "return_path": "facturacion@claro.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "facturas_electronicas",
+      "correo": "Factura electronica Movistar: Mes noviembre 2026. Total: $110.000 COP. Consulte y pague en: https://facturas.movistar.com.co/noviembre2026",
+      "metadata_simulada": {
+        "from": "facturacion@claro.com.co",
+        "return_path": "facturacion@claro.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "facturas_electronicas",
+      "correo": "Factura electronica Euskaltel: Mes noviembre 2026. Total: $85.000 COP. Consulte y pague en: https://facturas.euskaltel.com.co/noviembre2026",
+      "metadata_simulada": {
+        "from": "facturacion@claro.com.co",
+        "return_path": "facturacion@claro.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "comunicados_internos_rh",
+      "correo": "Comunicado Interno RH: Calendario de vacaciones de fin de ano 2026. El periodo sera del 20 al 31 de diciembre. Solicite sus dias en el sistema interno antes del 15 de diciembre.",
+      "metadata_simulada": {
+        "from": "talento.humano@empresa.com.co",
+        "return_path": "talento.humano@empresa.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "comunicados_internos_rh",
+      "correo": "Circular Informativa Empresa Q4 2026: Nuevas politicas de teletrabajo y beneficios actualizados. Lea los detalles en el portal interno de la empresa.",
+      "metadata_simulada": {
+        "from": "talento.humano@empresa.com.co",
+        "return_path": "talento.humano@empresa.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "comunicados_internos_rh",
+      "correo": "Actualizacion de beneficios sociales 2027: Se han realizado ajustes en el plan de salud y pension. Informacion detallada en el portal de recursos humanos.",
+      "metadata_simulada": {
+        "from": "talento.humano@empresa.com.co",
+        "return_path": "talento.humano@empresa.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "comunicados_internos_rh",
+      "correo": "Felices fiestas y ano nuevo: Mensaje del equipo directivo. Que tengan unas felices fiestas y un prspro año 2027. Cierre de labores el 20 de diciembre.",
+      "metadata_simulada": {
+        "from": "talento.humano@empresa.com.co",
+        "return_path": "talento.humano@empresa.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "comunicados_internos_rh",
+      "correo": "Encuentro de equipo trimestral: Ser el proximo 15 de diciembre a las 10:00am en la sala de conferencias. Asistencia obligatoria para todo el personal.",
+      "metadata_simulada": {
+        "from": "talento.humano@empresa.com.co",
+        "return_path": "talento.humano@empresa.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "comunicados_internos_rh",
+      "correo": "Actualizacion de vacaciones 2027: El periodo de vacaciones serà del 15 al 30 de enero. Solicite sus dias en el portal RH antes del 10 de enero.",
+      "metadata_simulada": {
+        "from": "talento.humano@empresa.com.co",
+        "return_path": "talento.humano@empresa.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "confirmaciones_transacciones",
+      "correo": "Confirmacion de compra en linea: Su pedido en Amazon ha sido aprobado con tarjeta de credito. Pedido #112-2345678-1234432. En proceso de despacho.",
+      "metadata_simulada": {
+        "from": "auto-confirm@amazon.com",
+        "return_path": "auto-confirm@amazon.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "confirmaciones_transacciones",
+      "correo": "Confirmacion de compra en MercadoLibre: Su oferta ganadora ha sido aprobada. Producto: Celular. Pedido #ML1234567. Pago confirmado.",
+      "metadata_simulada": {
+        "from": "auto-confirm@amazon.com",
+        "return_path": "auto-confirm@amazon.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "confirmaciones_transacciones",
+      "correo": "Confirmacion de pago Servientrega: Sua guia No. 789456123 ha sido aceptada y esta en proceso de despacho. Seguimiento en: servientrega.com/rastreo.",
+      "metadata_simulada": {
+        "from": "auto-confirm@amazon.com",
+        "return_path": "auto-confirm@amazon.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "confirmaciones_transacciones",
+      "correo": "Confirmacion de pago Davivienda: Sua transferencia de $5.000.000 COP ha sido procesada exitosamente. Referencia: TRF-874562123.",
+      "metadata_simulada": {
+        "from": "auto-confirm@amazon.com",
+        "return_path": "auto-confirm@amazon.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "confirmaciones_transacciones",
+      "correo": "Confirmacion de pago BBVA: Sua transferencia de $3.500.000 COP ha sido procesada exitosamente. Referencia: TRF-789456123.",
+      "metadata_simulada": {
+        "from": "auto-confirm@amazon.com",
+        "return_path": "auto-confirm@amazon.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "confirmaciones_transacciones",
+      "correo": "Confirmacion de pago Nequi: Sua transferencia de $2.000.000 COP ha sido procesada exitosamente. Referencia: TRF-456789123.",
+      "metadata_simulada": {
+        "from": "auto-confirm@amazon.com",
+        "return_path": "auto-confirm@amazon.com",
+        "reply_to": null
+      }
+    }
+  ]
+}

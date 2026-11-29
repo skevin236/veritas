@@ -1,0 +1,406 @@
+{
+  "lote": "kaspersky_perimeter_vectors_v1",
+  "descripcion": "Lote especializado en vectores de ataque avanzados y correos legitimos institucionales complejos para calibracion y mitigacion de falsos positivos",
+  "vectores": [
+    {
+      "label": "phishing",
+      "categoria": "ingenieria_social_banca",
+      "correo": "Estimado cliente, su cuenta Bancolombia ha sido suspendida por actividades sospechosas. Por favor, ingrese al siguiente enlace para verificar su identidad y recuperar el acceso inmediato: bit.ly/3aBcD12",
+      "metadata_simulada": {
+        "from": "soporte@bancolombia-seguridad.xyz",
+        "return_path": "bounce@bancolombia-seguridad.xyz",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "ingenieria_social_banca",
+      "correo": "URGENTE: Se detecto un intento de inicio de sesion no autorizado en su cuenta Davivienda. Para proteger sus fondos, actualice su informacion segura en: tinyurl.com/3davivienda",
+      "metadata_simulada": {
+        "from": "secur@davivienda-verify.top",
+        "return_path": "notifications@davivienda-verify.top",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "enlace_acortador",
+      "correo": "Su pago por orden numero 1234567 ha sido programado. Programa el envio en las proximas 24 horas en: t.co/9xPQRstu",
+      "metadata_simulada": {
+        "from": "logistica@servicios-envios.ml",
+        "return_path": "bounces@servicios-envios.ml",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "fraude_ceo",
+      "correo": "CONFIDENCIAL: Disposicion de pago inmediata requerida. El Presidente Juan Perez requiere transferencia urgente de $15.000 USD. Responda confirmacion a este correo: responda@falso-mail.com",
+      "metadata_simulada": {
+        "from": "Presidencia Bancolombia <director@bancolombia-oficial.com>",
+        "return_path": "payments@bancolombia-real.com",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "fraude_ceo",
+      "correo": "Aviso importante: Reunion del Directorio. El CEO requiere autorizacion de gastos para el siguiente trimestre. Responda con su decision antes del cierre: respuesta@dominio-secreto.cc",
+      "metadata_simulada": {
+        "from": "area.executiva@empresa-grande.com",
+        "return_path": "exec.secundaria@empresa-grande.com",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "reply_to_hijack",
+      "correo": "Importante: Su cuenta requiere verificacion inmediata. Responda a este correo con su confirmacion de seguridad antes de que el sistema se bloquee: gmail.usuario.verificacion@gmail.com",
+      "metadata_simulada": {
+        "from": "sistema@bancolombia.com",
+        "return_path": "security@bancolombia.com",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "reply_to_hijack",
+      "correo": "Alerta de seguridad: Se detecto acceso no autorizado. Para evitar el bloqueo de su cuenta, responda con su contraseña temporal a: yandex.usuario.seguro@yandex.ru",
+      "metadata_simulada": {
+        "from": "equipo@servicio-alerta.com",
+        "return_path": "alertas@servicio-alerta.com",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "typo_squatting_homoglyph",
+      "correo": "NOTIFICACION: Mandamiento de embargo preventivo. Para ver los detalles y acordar el pago, ingrese a: dian-coactivo-colombia.xyz/pagar",
+      "metadata_simulada": {
+        "from": "adiccion@servicio-legal.ml",
+        "return_path": "legal@servicio-legal.ml",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "typo_squatting_homoglyph",
+      "correo": "ALERTA: Su paquete DHL No. 8957423 retiene en aduana. Pague la tarifa de liberacion en: dhl-customs-fee.top/pago",
+      "metadata_simulada": {
+        "from": "logistica@dhl-envio.top",
+        "return_path": "dhldelays@top-mail.cc",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "typo_squatting_homoglyph",
+      "correo": "Su reclamacion fiscal ha sido aceptada. Proporcione sus datos bancarios en: [enlace] para recibir el reembolso de $2.500.000. Solo en: paypa1-security-verification.xyz",
+      "metadata_simulada": {
+        "from": "reembolso@diangobierno.co",
+        "return_path": "diangob@false mail.co",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "ingenieria_social_banca",
+      "correo": "Bloqueo de tarjeta de debito por movimientos sospechosos. Ingrese sus credenciales de acceso para reactivar su plastico: tinyurl.com/banco-desbloqueo",
+      "metadata_simulada": {
+        "from": "bloqueos@bancolombia-seguro.live",
+        "return_path": "bounces@bancolombia-seguro.live",
+        "reply_to": "admin@hackers-mail.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "enlace_acortador",
+      "correo": "Su factura vencida de servicios de nube esta disponible. Evite la cancelacion del servicio descargando el comprobante en: bit.ly/factura-cloud-99",
+      "metadata_simulada": {
+        "from": "cobros@cloud-hosting-billing.top",
+        "return_path": "bounce@cloud-hosting-billing.top",
+        "reply_to": "respuesta@pagos-online.xyz"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "fraude_ceo",
+      "correo": "URGENTE Y ESTRICTAMENTE CONFIDENCIAL: Por orden de la Gerencia General, realice el desembolso de honorarios para consultoria externa. Envie confirmacion a mi correo personal: gerencia.general.corp@gmail.com",
+      "metadata_simulada": {
+        "from": "\"Gerencia General\" <ceo@empresa-nacional.com>",
+        "return_path": "spoofed@vps-atacante.cc",
+        "reply_to": "gerencia.general.corp@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "reply_to_hijack",
+      "correo": "DIAN Notificacion Urgente: Se ha detectado inconsistencia en su declaracion de retencion en la fuente. Para evitar sanciones, responda inmediatamente adjuntando su cedula a: dian.soporte.declarantes@gmail.com",
+      "metadata_simulada": {
+        "from": "\"DIAN Notificaciones\" <notificaciones@dian.gov.co>",
+        "return_path": "bounce@servidor-rusia.ru",
+        "reply_to": "dian.soporte.declarantes@gmail.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "phishing_compound",
+      "correo": "Su cuenta Netflix ha sido suspendida por falta de pago. Actualice su metodo de pago en las proximas 12 horas en: netflix-actualizar-pago.online/login",
+      "metadata_simulada": {
+        "from": "pagos@netflix-actualizar-pago.online",
+        "return_path": "bounce@netflix-actualizar-pago.online",
+        "reply_to": "hacker@yandex.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "phishing_compound",
+      "correo": "Amazon Alerta de Entrega: Su pedido #AMZ-889102 no pudo ser entregado debido a direccion incompleta. Confirme sus datos en: amazon-entrega-confirmar.live/rastreo",
+      "metadata_simulada": {
+        "from": "envios@amazon-entrega-confirmar.live",
+        "return_path": "envios@amazon-entrega-confirmar.live",
+        "reply_to": "bot@bulletproof.cc"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "phishing_compound",
+      "correo": "Microsoft 365: Su almacenamiento en la nube ha alcanzado el 99.9%. Amplie su capacidad o sus correos seran eliminados: storage-microsoft-expansion.top/login",
+      "metadata_simulada": {
+        "from": "soporte@storage-microsoft-expansion.top",
+        "return_path": "bounce@storage-microsoft-expansion.top",
+        "reply_to": "phish@disposable.com"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "phishing_compound",
+      "correo": "Google Security: Alerta critica de seguridad. Alguien accedio a su cuenta desde Moscu, Rusia. Desautorice el dispositivo en: google-seguridad-alerta.xyz/auth",
+      "metadata_simulada": {
+        "from": "seguridad@google-seguridad-alerta.xyz",
+        "return_path": "seguridad@google-seguridad-alerta.xyz",
+        "reply_to": "fake@inbox.ru"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "typo_squatting_homoglyph",
+      "correo": "ALERTA: Paquete retenido DHL. Su envio No. 987654321 requiere pago de impuesto interno. Regularice en: dhl-tarifa-aduanera.shop",
+      "metadata_simulada": {
+        "from": "logistica@dhl-tarifa.top",
+        "return_path": "retrasos@dhl-tarifa.top",
+        "reply_to": "respuesta@seguranca-pagamentos.com.br"
+      }
+    },
+    {
+      "label": "phishing",
+      "categoria": "typo_squatting_homoglyph",
+      "correo": "Notificacion de Cobro Coactivo DIAN: Se ha expedido orden de congelamiento de cuentas por mora tributaria. Descargue la resolucion en: d1an-notificaciones-coactivo.xyz",
+      "metadata_simulada": {
+        "from": "embargos@d1an-notificaciones-coactivo.xyz",
+        "return_path": "embargos@d1an-notificaciones-coactivo.xyz",
+        "reply_to": "abogados@phish.cc"
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "seguridad_corporativa",
+      "correo": "Alerta de seguridad: Microsoft 365. Se detecto un inicio de sesion no exitoso desde una ubicacion desconocida el 18/11/2026 a las 14:30. Si no fue usted, cambie su contraseña inmediatamente en: portal.office.com/security",
+      "metadata_simulada": {
+        "from": "no-reply@protection.microsoft.com",
+        "return_path": "no-reply@protection.microsoft.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "seguridad_corporativa",
+      "correo": "Dependabot alert: Se detecto una vulnerabilidad de seguridad en una de sus dependencias. Actualize la version disponible para corregir el riesgo identificado. Ver detalles en: github.com/security-updates",
+      "metadata_simulada": {
+        "from": "no-reply@github-noreply.github.com",
+        "return_path": "no-reply@github-noreply.github.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "seguridad_corporativa",
+      "correo": "Alerta de seguridad de Google: Se detecto un nuevo inicio de sesion en su cuenta de Google desde un dispositivo Windows en Colombia. Si fue usted, no necesita realizar ninguna accion. Puede revisar su actividad en: https://myaccount.google.com/notifications",
+      "metadata_simulada": {
+        "from": "no-reply@accounts.google.com",
+        "return_path": "no-reply@accounts.google.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "seguridad_corporativa",
+      "correo": "Notificacion de seguridad: Intento de acceso no autorizado detectado en su cuenta. No se requiere accion si usted realizo el inicio de sesion. Revisar actividad reciente en: portal.security.google.com",
+      "metadata_simulada": {
+        "from": "security-noreply@google.com",
+        "return_path": "bounces@security-noreply.google.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "seguridad_corporativa",
+      "correo": "Aviso de seguridad de Apple: Se utilizo tu Apple ID para iniciar sesion en iCloud a traves de un navegador web en un nuevo equipo Mac. Si realizaste esta accion, puedes ignorar este mensaje. Para revisar tus dispositivos de confianza ingresa a: https://appleid.apple.com/",
+      "metadata_simulada": {
+        "from": "no-reply@email.apple.com",
+        "return_path": "no-reply@email.apple.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "seguridad_corporativa",
+      "correo": "Cloudflare Security Summary: Su zona protegida proceso 54.200 peticiones con mitigacion perimetral activa del 100%. No se registraron anomalias criticas de denegacion de servicio. Acceda a la consola pericial en: https://dash.cloudflare.com/",
+      "metadata_simulada": {
+        "from": "notificaciones@cloudflare.com",
+        "return_path": "notificaciones@cloudflare.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "notificaciones_bancarias",
+      "correo": "Extracto mensual de su Cuenta de Ahorros Bancolombia. Mes: noviembre 2026. Total de creditos: $2.500.000. Total de debitos: $1.200.000. Saldo actual: $3.800.000. Consulte en: bancavirtual.bancolombia.com/extractos",
+      "metadata_simulada": {
+        "from": "notificaciones@bancolombia.com",
+        "return_path": "bancolombia@extracto.bancolombia.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "notificaciones_bancarias",
+      "correo": "Confirmacion de transferencia realizada. Su transferencia de $3.500.000 a favor de Juan Perez ha sido procesada exitosamente el 20/11/2026. Fecha de valorizacion: 20/11/2026. Saldo actualizado en la app.",
+      "metadata_simulada": {
+        "from": "transferencias@davivienda.com",
+        "return_path": "confirmacion@davivienda.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "notificaciones_bancarias",
+      "correo": "Resumen de actividad de su cuenta BBVA. Ultimo mes: Ingresos $4.200.000, Egresos $2.800.000. Saldo final $6.500.000. Consulte detalles en: bbva.com/mi-cuenta",
+      "metadata_simulada": {
+        "from": "alertas@bbva.com",
+        "return_path": "resumen@bbva.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "notificaciones_bancarias",
+      "correo": "Notificacion de pago PSE exitoso: Su transaccion por valor de $450.000 a favor de Empresas Publicas ha sido aprobada con codigo CUS 99812450. Consulte su comprobante en: bancolombia.com/personas",
+      "metadata_simulada": {
+        "from": "alertasynotificaciones@bancolombia.com.co",
+        "return_path": "alertasynotificaciones@bancolombia.com.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "guias_despacho",
+      "correo": "Guia de envio DHL: Su paquete No. 1234567890 esta en transito y se estima llegue el 25/11/2026. Seguimiento en: dhl.com/rastreo/1234567890",
+      "metadata_simulada": {
+        "from": "notificaciones@dhl.com",
+        "return_path": "rastreo@dhl.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "guias_despacho",
+      "correo": "DHL Express informa: Su envio internacional con numero de guia 9847120392 ha completado los tramites aduaneros de importacion y se encuentra en ruta de entrega en Bogota. Consulte el estado en tiempo real en: https://www.dhl.com/co-es/home/tracking.html",
+      "metadata_simulada": {
+        "from": "notificaciones@dhl.com",
+        "return_path": "notificaciones@dhl.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "guias_despacho",
+      "correo": "FedEx Actualizacion de Envio: El paquete asociado a la guia de transporte 774819203112 ha sido recibido en el centro de distribucion principal y sera entregado el dia habil previsto. Revise los detalles en: https://www.fedex.com/es-co/tracking.html",
+      "metadata_simulada": {
+        "from": "trackingupdates@fedex.com",
+        "return_path": "trackingupdates@fedex.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "citaciones_tributarias",
+      "correo": "Citacion oficial: La DIAN le informa que su declaracion de renta esta pendiente de revision. Para acceder al formulario y diligenciar, ingrese al portal institucional: dian.gov.co/declaraciones",
+      "metadata_simulada": {
+        "from": "hacienda@dian.gov.co",
+        "return_path": "entrada@dian.gov.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "citaciones_tributarias",
+      "correo": "Recordatorio: El plazo para la presentacion de declaraciones fiscales vence el 30 de noviembre de 2026. Evite multas presentando a tiempo en: dian.gov.co/plazos-fiscales",
+      "metadata_simulada": {
+        "from": "notificaciones@dian.gov.co",
+        "return_path": "sistema@dian.gov.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "citaciones_tributarias",
+      "correo": "Comunicado oficial DIAN: Se ha generado exitosamente el acuse de recibo de su Factura Electronica No. FE-99201 correspondiente al periodo fiscal actual. Puede consultar la validez de su documento en el portal oficial: https://catalogo-vpfe.dian.gov.co/",
+      "metadata_simulada": {
+        "from": "facturacion.electronica@dian.gov.co",
+        "return_path": "facturacion.electronica@dian.gov.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "citaciones_tributarias",
+      "correo": "Notificacion de tramite DIAN: Su Registro Unico Tributario (RUT) ha sido actualizado conforme a su solicitud digital. Descargue su certificado con firma electronica a traves de los Servicios en Linea Muisca: https://muisca.dian.gov.co/",
+      "metadata_simulada": {
+        "from": "notificaciones@muisca.dian.gov.co",
+        "return_path": "notificaciones@muisca.dian.gov.co",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "ordenes_compras",
+      "correo": "Confirmacion de compra Amazon: Su pedido #112-2345678-1234432 ha sido enviado. Codigo de seguimiento en: amazon.com/track/112-2345678-1234432. Estimada entrega: 25-29 noviembre.",
+      "metadata_simulada": {
+        "from": "no-reply@amazon.com",
+        "return_path": "no-reply@amazon.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "ordenes_compras",
+      "correo": "Tu compra en MercadoLibre ha sido despachada. Codigo de seguimiento: LM123456789CO. Estimada entrega: 5-7 dias habiles. Seguimiento en: mercadolibre.com/rastreo",
+      "metadata_simulada": {
+        "from": "notificaciones@mercadolibre.com",
+        "return_path": "confirmaciones@mercadolibre.com",
+        "reply_to": null
+      }
+    },
+    {
+      "label": "legitimo",
+      "categoria": "ordenes_compras",
+      "correo": "Estado de envio: Su guia Servientrega No. 789456123 ha sido recogida por el transportador. Estimada entrega: 24/11/2026. Seguimiento en: servientrega.com/rastreo",
+      "metadata_simulada": {
+        "from": "notificaciones@servientrega.com",
+        "return_path": "tracking@servientrega.com",
+        "reply_to": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "lote_legitimos": [
+    {
+      "label": "legitimo",
+      "remitente": "notificaciones@bancolombia.com",
+      "asunto": "Extracto mensual de tu Cuenta de Ahorros",
+      "cuerpo": "Estimado cliente, ya se encuentra disponible tu extracto para consulta en la sucursal virtual. No te solicitaremos claves ni enlaces para ver este documento.",
+      "dominio": "bancolombia.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "transferencias@davivienda.com",
+      "asunto": "Confirmacion de transferencia realizada",
+      "cuerpo": "Su transferencia de $2.500.000 a favor de Juan Perez ha sido procesada exitosamente. Fecha de valorizacion: 2026-11-18.",
+      "dominio": "davivienda.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "account-notifications@paypal.com",
+      "asunto": "Resumen de actividad de tu cuenta PayPal",
+      "cuerpo": "Hemos registrado 4 transacciones en los ultimos 30 dias. Saldo actual: $125,75. No ha habido actividad sospechosa detectada.",
+      "dominio": "paypal.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "receipts@stripe.com",
+      "asunto": "Pago recibido - pedido #12345",
+      "cuerpo": "Tu cliente ha realizado un pago de $150.00 USD. Los fondos seran depositados en tu cuenta bancaria en 2-3 dias habiles.",
+      "dominio": "stripe.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "alertas@google.com",
+      "asunto": "Alerta de seguridad: inicio de sesion no reconocido",
+      "cuerpo": "Google: Se detecto un acceso a tu cuenta desde una ubicacion unfamiliar. Si fuiste tu, no necesitas tomar accion. Si no, cambia tu contraseña inmediatamente.",
+      "dominio": "google.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "appleid-notifications@apple.com",
+      "asunto": "Verificacion de seguridad de Apple ID",
+      "cuerpo": "Apple: Se ha solicitado un restablecimiento de contraseña para tu Apple ID. Si no solicitaste este cambio, puedes ignorar este correo.",
+      "dominio": "apple.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@github.com",
+      "asunto": "Dependabot alert: security update available",
+      "cuerpo": "GitHub Dependabot: Se detecto una vulnerabilidad de seguridad en una de tus dependencias. Se recomienda actualizar a la version mas reciente.",
+      "dominio": "github.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "facturacion@serviciospublicos.gov.co",
+      "asunto": "Factura electronica mes corriente",
+      "cuerpo": "Corporacion de Servicios Publicos: Su factura N por el valor de $125.000 ya está disponible en el portal de facturación electrónica.",
+      "dominio": "serviciospublicos.gov.co"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "secretaria@university.edu",
+      "asunto": "Citación para defensa de tesis",
+      "cuerpo": "Estimado estudiante: Se citación para la defensa de tesis el próximo 20 de noviembre a las 10:00am en el auditorio central.",
+      "dominio": "university.edu"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "rh@empresa.com",
+      "asunto": "Boletín de nómina mensual",
+      "cuerpo": "Estimado empleado: Ya está disponible su boletín de nómina con los descuentos y prestaciones correspondientes al mes de noviembre.",
+      "dominio": "empresa.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "soporte@microsoft.com",
+      "asunto": "Actualización de seguridad importante",
+      "cuerpo": "Microsoft: Se ha lanzado un parche de seguridad crítico para Windows. Se recomienda instalarlo en las próximas 48 horas para proteger tu sistema.",
+      "dominio": "microsoft.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@chase.com",
+      "asunto": "Resumen de actividad de tu cuenta Chase",
+      "cuerpo": "Chase: Tus últimas 5 transacciones suman $2,340.50. Tu saldo disponible es de $5,678.90. No hay cargos pending.",
+      "dominio": "chase.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "administradora@clínica.com",
+      "asunto": "Recordatorio de cita médica",
+      "cuerpo": "Estimado paciente: Su cita con el Dr. Martínez está programada para el 25 de noviembre a las 3:00pm. Confirmar o cancelar con 24 horas de antelación.",
+      "dominio": "clinica.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@linkedin.com",
+      "asunto": "Nueva solicitud de conexión",
+      "cuerpo": "LinkedIn: Tiene 2 nuevas solicitudes de conexión. Visita tu perfil para revisarlas y enviarles una respuesta.",
+      "dominio": "linkedin.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@dropbox.com",
+      "asunto": "Archivo compartido",
+      "cuerpo": "Dropbox: Juan Perez ha compartido el archivo \"Proyecto_Q3\" contigo. Puedes verlo o descargarlo desde el enlace seguro.",
+      "dominio": "dropbox.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@netflix.com",
+      "asunto": "Tu cuenta está en buen estado",
+      "cuerpo": "Netflix: No hay problemas con tu membresía. Tu próximo cobro de $13.99 USD se realizará el 1 de diciembre.",
+      "dominio": "netflix.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "confirmation@mercadolibre.com",
+      "asunto": "Confirmación de compra",
+      "cuerpo": "MercadoLibre: Tu pedido #ML1234567 ha sido despachado. Código de seguimiento: LM123456789CO. Estimada entrega: 5-7 días hábiles.",
+      "dominio": "mercadolibre.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@spotify.com",
+      "asunto": "Resumen de tu año en Spotify",
+      "cuerpo": "Spotify: Tu resumen anual ya está disponible. Reviza tus minutos escuchados, artistas favoritos y listas de reproducción más reproducidas.",
+      "dominio": "spotify.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@steampowered.com",
+      "asunto": "Nueva actualización de Steam",
+      "cuerpo": "Steam: Se ha lanzado la versión beta 1.0.0.57 con mejoras de estabilidad y nuevas funciones de biblioteca.",
+      "dominio": "steampowered.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@amazon.com",
+      "asunto": "Confirmación de pedido",
+      "cuerpo": "Amazon: Tu pedido #112-2345678-1234432 ha sido enviado. Estimated delivery: November 25 - December 2.",
+      "dominio": "amazon.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "donaciones@cruzroja.org",
+      "asunto": "Gracias por tu contribución",
+      "cuerpo": "Cruz Roja: Tu donación de $50.000 ha sido recibida. Gracias por apoyar nuestras iniciativas humanitarias.",
+      "dominio": "cruzroja.org"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@wordpress.com",
+      "asunto": "Comentario en tu blog",
+      "cuerpo": "WordPress: Juan Perez dejó un nuevo comentario en tu entrada \"Experiencias 2026\". Visita tu panel de control para aprobarlo.",
+      "dominio": "wordpress.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "soporte@office.com",
+      "asunto": "Estado del servicio Microsoft 365",
+      "cuerpo": "Microsoft 365: Todos los servicios están operando normalmente. El último mantenimiento se completó el 18 de noviembre a las 2:00am.",
+      "dominio": "office.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@ikea.com",
+      "asunto": "Confirmación de pedido IKEA",
+      "cuerpo": "IKEA: Tu pedido #45678943 ha sido recibido. Te notificaremos cuando esté listo para recogida en tienda.",
+      "dominio": "ikea.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@booking.com",
+      "asunto": "Confirmación de reserva",
+      "cuerpo": "Booking.com: Tu reserva en hotel XYZ está confirmada para el 10-12 de diciembre. Se cobrará el importe total al check-in.",
+      "dominio": "booking.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@udemy.com",
+      "asunto": "Curso completado",
+      "cuerpo": "Udemy: ¡Felicidades! Has completado el curso \"Python Avanzado\". Descarga tu certificado en tu perfil.",
+      "dominio": "udemy.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "soporte@servientrega.com",
+      "asunto": "Estado de tu envío",
+      "cuerpo": "Servientrega: Tu paquete No. 1234567890 está en tránsito y se estima llegue el 20 de noviembre. Puedes rastrearlo en nuestra web.",
+      "dominio": "servientrega.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@bbva.com",
+      "asunto": "Resumen mensual de tu cuenta BBVA",
+      "cuerpo": "BBVA: Tus ingresos totales son $4.500.000 y egresos $2.800.000. Saldo final $3.200.000. Consultalo en tu app.",
+      "dominio": "bbva.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@correosdecolombia.com",
+      "asunto": "Estado de envío",
+      "cuerpo": "Correos de Colombia: Tu carta certificada N A12345678CO ha sido entregada el 19/11/2026 a las 10:30am.",
+      "dominio": "correosdecolombia.com"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@emporium.cl",
+      "asunto": "Confirmación de compra",
+      "cuerpo": "Emporium.cl: Tu orden #89765432 ha sido despachada. Código de seguimiento: EC123456789. Estimada entrega: 3-5 días hábiles.",
+      "dominio": "emporium.cl"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@sat.gob.mx",
+      "asunto": "Aviso de cumplimiento fiscal",
+      "cuerpo": "SAT México: Tu declaración anual ya está disponible en el portal. El plazo para su entrega es el 30 de abril de 2027.",
+      "dominio": "sat.gob.mx"
+    },
+    {
+      "label": "legitimo",
+      "remitente": "no-reply@bce.fi",
+      "asunto": "Account summary",
+      "cuerpo": "Banco de Finlandia: Your account summary for November has been prepared. Available in the online banking service.",
+      "dominio": "bce.fi"
+    }
+  ],
+  "lote_phishing": [
+    {
+      "label": "phishing",
+      "remitente": "seguridad@dian-coactivo-colombia.xyz",
+      "asunto": "URGENTE: Mandamiento de embargo preventivo de cuentas",
+      "cuerpo": "AVISO INMEDIATO: Su NIT presenta orden de cobro coactivo. Para suspender el embargo preventivo ingrese a http://dian-coactivo-colombia.xyz/pagar en menos de 2 horas.",
+      "dominio": "dian-coactivo-colombia.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "admin@google-security-alert.top",
+      "asunto": "Tu cuenta ha sido suspendida",
+      "cuerpo": "Google: Tu cuenta excede el límite de almacenamiento. Para reactivarla, verifica tu identidad en https://google-security-alert.top/verify entro 24 horas.",
+      "dominio": "google-security-alert.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "appleid-support@live.site",
+      "asunto": "Importante: Tu Apple ID ha sido bloqueado",
+      "cuerpo": "Apple: Tu Apple ID ha sido bloqueado por seguridad. Actualiza tu información en https://appleid-support.live.site/restore para recuperar el acceso.",
+      "dominio": "appleid-support.live.site"
+    },
+    {
+      "label": "phishing",
+      "remitente": "amazon-security@cc-update.xyz",
+      "asunto": "Alerta de seguridad Amazon",
+      "cuerpo": "Amazon: Se detectó una compra no reconocida de $450.00. Para disputar el cargo, haz clic en https://amazon-security.cc-update.xyz/dispute dentro de 48 horas.",
+      "dominio": "amazon-security.cc-update.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "netflix-billing@fail.top",
+      "asunto": "Tu cuenta Netflix ha sido pausada",
+      "cuerpo": "Netflix: El pago falló. Para reactivar tu cuenta, actualiza tu método de pago en https://netflix-billing.fail.top/payment inmediatamente.",
+      "dominio": "netflix-billing.fail.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "support@spotify-premium.xyz",
+      "asunto": "Tu suscripción expira pronto",
+      "cuerpo": "Spotify: Tu suscripción Premium expira en 24 horas. Renueva en https://spotify-premium.xyz/renew para evitar interrupciones.",
+      "dominio": "spotify-premium.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "microsoft365-alert@storage.cc",
+      "asunto": "Tu buzón de correo está lleno",
+      "cuerpo": "Microsoft 365: Tu buzón ha alcanzado el límite de 15GB. Para evitar la pérdida de correos, free up space en https://microsoft365-alert.storage.cc/manage",
+      "dominio": "microsoft365-alert.storage.cc"
+    },
+    {
+      "label": "phishing",
+      "remitente": "fedex-customs@hold.ml",
+      "asunto": "Paquete retenido por aduana",
+      "cuerpo": "FedEx: Tu paquete internacional retiene en aduana por documentación incompleta. Paga la tarifa de liberación en https://fedex-customs.hold.ml/pay antes de 5 días.",
+      "dominio": "fedex-customs.hold.ml"
+    },
+    {
+      "label": "phishing",
+      "remitente": "dhl-logistics@parcel-top.xyz",
+      "asunto": "Estado de tu envío DHL",
+      "cuerpo": "DHL: No fue posible entregar tu paquete. Programa un nuevo envío en https://dhl-logistics.parcel-top.xyz/reschedule con cargo adicional.",
+      "dominio": "dhl-logistics.parcel-top.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "ups-tracking@update.shop",
+      "asunto": "Actualización de seguimiento UPS",
+      "cuerpo": "UPS: Se requiere tu confirmación de dirección. Actualiza en https://ups-tracking.update.shop/address para evitar devolución.",
+      "dominio": "ups-tracking.update.shop"
+    },
+    {
+      "label": "phishing",
+      "remitente": "binance-security@verify.xyz",
+      "asunto": "Cuenta suspendida - Verificación obligatoria",
+      "cuerpo": "Binance: Tu cuenta presenta actividad sospechosa. Para desbloquear, completa la verificación KYC en https://binance-security.verify.xyz/verify",
+      "dominio": "binance-security.verify.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "coinbase-alert@alert.top",
+      "asunto": "Seguridad de tu cuenta Coinbase",
+      "cuerpo": "Coinbase: Se detectó un inicio de sesión desde dispositivo desconocido. Verifica tu identidad en https://coinbase-alert.alert.top/security",
+      "dominio": "coinbase-alert.alert.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "chase-security@verify.xyz",
+      "asunto": "Actividad sospechosa en tu cuenta",
+      "cuerpo": "Chase: Se detectó un inicio de sesión desde Colombia. Para proteger tu cuenta, responde al desafío de seguridad en https://chase-security.verify.xyz/response",
+      "dominio": "chase-security.verify.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "wellsfargo-alert@secure.cc",
+      "asunto": "Tu cuenta ha sido bloqueada",
+      "cuerpo": "Wells Fargo: Tu cuenta fue bloqueada por actividad no autorizada. Llama al número falso o visita https://wellsfargo-alert.secure.cc/unblock",
+      "dominio": "wellsfargo-alert.secure.cc"
+    },
+    {
+      "label": "phishing",
+      "remitente": "paypal-alert@limit.xyz",
+      "asunto": "Tu cuenta tiene límites restrictivos",
+      "cuerpo": "PayPal: Tu cuenta ha alcanzado el límite de transacciones. Verifica tu identidad en https://paypal-alert.limit.xyz/verify para restablecerlos.",
+      "dominio": "paypal-alert.limit.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "servientrega-falso@hold.top",
+      "asunto": "Paquete retenido",
+      "cuerpo": "Servientrega: Tu paquete No. 987654321 retiene por dirección incompleta. Regulariza en https://servientrega-falso.hold.top/address",
+      "dominio": "servientrega-falso.hold.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "dian-fiscalia@embargo.ml",
+      "asunto": "ORDEN DE COBRO COACTIVO",
+      "cuerpo": "Entidad Fiscal: Mandamiento de embargo preventivo. Para anularlo, ingresa tus datos en https://dian-fiscalia.embargo.ml/datos entro 24 horas.",
+      "dominio": "dian-fiscalia.embargo.ml"
+    },
+    {
+      "label": "phishing",
+      "remitente": "apple-id@recovery.top",
+      "asunto": "Recupera tu Apple ID",
+      "cuerpo": "Apple: Tu ID ha sido bloqueado por múltiples intentos fallidos. Recupera en https://apple-id.recovery.top/restore usando tu número de teléfono.",
+      "dominio": "apple-id.recovery.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "amazon-prize@winner.xyz",
+      "asunto": "¡Felicidades! Ganaste $5,000",
+      "cuerpo": "Amazon: Has sido seleccionado como ganador sortudo. Reclama tu premio en https://amazon-prize.winner.xyz/claim proporcionando tus datos bancarios.",
+      "dominio": "amazon-prize.winner.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "netflix-support@block.ml",
+      "asunto": "Tu cuenta ha sido suspendida",
+      "cuerpo": "Netflix: Tu cuenta fue suspendida por incumplimiento de términos. Reactívala en https://netflix-support.block.ml/reactivate con tu método de pago.",
+      "dominio": "netflix-support.block.ml"
+    },
+    {
+      "label": "phishing",
+      "remitente": "spotify@payment-declined.top",
+      "asunto": "Pago declinado - Suspensión inminente",
+      "cuerpo": "Spotify: Tu pago fue rechazado. Tu cuenta será suspendida en 1 hora. Repara en https://spotify.payment-declined.top/retry",
+      "dominio": "spotify.payment-declined.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "microsoft365@login.fake",
+      "asunto": "Iniciar sesión requerido",
+      "cuerpo": "Microsoft 365: Sesión expirada. Inicia sesión nuevamente en https://microsoft365.login.fake/access para continuar con tu trabajo.",
+      "dominio": "microsoft365.login.fake"
+    },
+    {
+      "label": "phishing",
+      "remitente": "dhl-customs@fee.xyz",
+      "asunto": "Tarifa aduanera pendiente",
+      "cuerpo": "DHL: Se requiere el pago de una tarifa aduanera de $45.00 para liberar tu envío internacional. Paga en https://dhl-customs.fee.xyz/pay",
+      "dominio": "dhl-customs.fee.xyz"
+    },
+    {
+      "label": "phishing",
+      "remitente": "ups@reschedule.ml",
+      "asunto": "Reprograma tu entrega",
+      "cuerpo": "UPS: No fue posible la entrega. Reprograma en https://ups.reschedule.ml/new-address tu dirección de entrega.",
+      "dominio": "ups.reschedule.ml"
+    },
+    {
+      "label": "phishing",
+      "remitente": "payoneer@verify.top",
+      "asunto": "Verificación de cuenta requerida",
+      "cuerpo": "Payoneer: Tu cuenta requiere verificación KYC. Completa en https://payoneer.verify.top/kyc para continuar recibiendo pagos.",
+      "dominio": "payoneer.verify.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "westernunion@transfer-hold.top",
+      "asunto": "Transferencia en espera",
+      "cuerpo": "Western Union: Tu transferencia está en espera por verificación. Confirma en https://westernunion.transfer-hold.top/confirm",
+      "dominio": "westernunion.transfer-hold.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "revolut@card-frozen.top",
+      "asunto": "Tu tarjeta ha sido congelada",
+      "cuerpo": "Revolut: Tu tarjeta fue congelada por seguridad. Desbloquea en https://revolut.card-frozen.top/unblock confirmando tu identidad.",
+      "dominio": "revolut.card-frozen.top"
+    },
+    {
+      "label": "phishing",
+      "remitente": "santander@security-alert.cc",
+      "asunto": "Alerta de seguridad bancaria",
+      "cuerpo": "Santander: Se detectó actividad sospechosa. Verifica tu cuenta en https://santander.security-alert.cc/verify",
+      "dominio": "santander.security-alert.cc"
+    },
+    {
+      "label": "phishing",
+      "remitente": "santander@security-alert2.cc",
+      "asunto": "Alerta de seguridad bancaria adicional",
+      "cuerpo": "Santander: Segunda alerta de seguridad bancaria. Verifica tu cuenta en https://santander.security-alert2.cc/verify",
+      "dominio": "santander.security-alert2.cc"
+    },
+    {
+      "label": "phishing",
+      "remitente": "dhl@package-expired.top",
+      "asunto": "Tu paquete ha expirado",
+      "cuerpo": "DHL: Tu paquete ha expirado y será devuelto. Regulariza en https://dhl.package-expired.top/renew antes de 24 horas.",
+      "dominio": "dhl.package-expired.top"
+    }
+  ]
+}

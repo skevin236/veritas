@@ -1,0 +1,29 @@
+{
+  "cuenta_auditada": "auditoria.seguridad@empresa.com",
+  "ciclos_ejecutados": 1,
+  "fecha": "2026-11-26T12:00:00.000Z",
+  "amenazas_detectadas": [
+    {
+      "radicado": "VW-2026-8000",
+      "email_objetivo": "auditoria.seguridad@empresa.com",
+      "remitente": "notificaciones@banc0lombia-alerta.xyz",
+      "asunto": "Aviso de verificación de seguridad en cuenta",
+      "score": 96,
+      "estado": "critico",
+      "ip": "No resuelta en DNS",
+      "pais": "No disponible",
+      "fecha_auditoria": "2026-11-26T12:00:00.000Z"
+    },
+    {
+      "radicado": "VW-2026-8951",
+      "email_objetivo": "auditoria.seguridad@empresa.com",
+      "remitente": "no-reply@accounts.google.com",
+      "asunto": "Alerta de Seguridad Google: Inicio de sesion en Windows",
+      "score": 4,
+      "estado": "seguro",
+      "ip": "142.250.190.46",
+      "pais": "Estados Unidos (US)",
+      "fecha_auditoria": "2026-11-26T12:00:00.000Z"
+    }
+  ]
+}

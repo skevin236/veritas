@@ -1,0 +1,303 @@
+{
+    "s9ozg-qy1-iyhu-dop7q-08-10-2026-hh.pages.dev": {
+        "domain": "s9ozg-qy1-iyhu-dop7q-08-10-2026-hh.pages.dev",
+        "ip": "",
+        "hosting_ptr": "",
+        "hosting_provider": "Hosting No Identificado",
+        "dns": {
+            "ip": "",
+            "ptr": "",
+            "hosting_provider": "Hosting No Identificado",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": false,
+            "issuer": "",
+            "valid_from": "",
+            "valid_to": "",
+            "days_remaining": null,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "pages.dev",
+            "created_at": null,
+            "age_days": null,
+            "registrar": "",
+            "is_newly_registered": false
+        },
+        "risk_delta": 42,
+        "risk_signals": [
+            "Sin resolución DNS IPv4 activa para s9ozg-qy1-iyhu-dop7q-08-10-2026-hh.pages.dev.",
+            "Sin certificado SSL\/TLS válido en puerto 443."
+        ],
+        "trust_signals": [],
+        "checked_at": "2026-11-29 02:15:29"
+    },
+    "wompi-pagos.com": {
+        "domain": "wompi-pagos.com",
+        "ip": "",
+        "hosting_ptr": "",
+        "hosting_provider": "Hosting No Identificado",
+        "dns": {
+            "ip": "",
+            "ptr": "",
+            "hosting_provider": "Hosting No Identificado",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": false,
+            "issuer": "",
+            "valid_from": "",
+            "valid_to": "",
+            "days_remaining": null,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "wompi-pagos.com",
+            "created_at": null,
+            "age_days": null,
+            "registrar": "",
+            "is_newly_registered": false
+        },
+        "risk_delta": 42,
+        "risk_signals": [
+            "Sin resolución DNS IPv4 activa para wompi-pagos.com.",
+            "Sin certificado SSL\/TLS válido en puerto 443."
+        ],
+        "trust_signals": [],
+        "checked_at": "2026-11-28 20:15:13"
+    },
+    "site2.q10.com": {
+        "domain": "site2.q10.com",
+        "ip": "100.49.169.186",
+        "hosting_ptr": "ec2-100-49-169-186.compute-1.amazonaws.com",
+        "hosting_provider": "Amazon AWS",
+        "dns": {
+            "ip": "100.49.169.186",
+            "ptr": "ec2-100-49-169-186.compute-1.amazonaws.com",
+            "hosting_provider": "Amazon AWS",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": true,
+            "issuer": "GoDaddy.com",
+            "valid_from": "2026-09-16",
+            "valid_to": "2027-04-02",
+            "days_remaining": 124,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "q10.com",
+            "created_at": "1996-10-11",
+            "age_days": 11004,
+            "registrar": "GoDaddy.com, LLC",
+            "is_newly_registered": false
+        },
+        "risk_delta": -15,
+        "risk_signals": [],
+        "trust_signals": [
+            "Resolución DNS activa (100.49.169.186 · Amazon AWS).",
+            "Certificado SSL\/TLS vigente emitido por GoDaddy.com.",
+            "Historial de dominio consolidado (11004 días de antigüedad · GoDaddy.com, LLC)."
+        ],
+        "checked_at": "2026-11-28 20:15:17"
+    },
+    "raqzelo-mpt-funvani-k9x4pe71.pages.dev": {
+        "domain": "raqzelo-mpt-funvani-k9x4pe71.pages.dev",
+        "ip": "172.66.47.84",
+        "hosting_ptr": "",
+        "hosting_provider": "IP 172.66.47.84",
+        "dns": {
+            "ip": "172.66.47.84",
+            "ptr": "",
+            "hosting_provider": "IP 172.66.47.84",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": true,
+            "issuer": "Let's Encrypt",
+            "valid_from": "2026-11-27",
+            "valid_to": "2027-02-25",
+            "days_remaining": 88,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "pages.dev",
+            "created_at": "2020-09-01",
+            "age_days": 2278,
+            "registrar": "CloudFlare, Inc.",
+            "is_newly_registered": false
+        },
+        "risk_delta": -15,
+        "risk_signals": [],
+        "trust_signals": [
+            "Resolución DNS activa (172.66.47.84 · IP 172.66.47.84).",
+            "Certificado SSL\/TLS vigente emitido por Let's Encrypt.",
+            "Historial de dominio consolidado (2278 días de antigüedad · CloudFlare, Inc.)."
+        ],
+        "checked_at": "2026-11-28 20:17:38"
+    },
+    "va5mx-3ld-a5cf-sli01-09-10-2026-hh.pages.dev": {
+        "domain": "va5mx-3ld-a5cf-sli01-09-10-2026-hh.pages.dev",
+        "ip": "172.66.47.175",
+        "hosting_ptr": "",
+        "hosting_provider": "IP 172.66.47.175",
+        "dns": {
+            "ip": "172.66.47.175",
+            "ptr": "",
+            "hosting_provider": "IP 172.66.47.175",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": true,
+            "issuer": "Let's Encrypt",
+            "valid_from": "2026-11-28",
+            "valid_to": "2027-02-26",
+            "days_remaining": 89,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "pages.dev",
+            "created_at": "2020-09-01",
+            "age_days": 2278,
+            "registrar": "CloudFlare, Inc.",
+            "is_newly_registered": false
+        },
+        "risk_delta": -15,
+        "risk_signals": [],
+        "trust_signals": [
+            "Resolución DNS activa (172.66.47.175 · IP 172.66.47.175).",
+            "Certificado SSL\/TLS vigente emitido por Let's Encrypt.",
+            "Historial de dominio consolidado (2278 días de antigüedad · CloudFlare, Inc.)."
+        ],
+        "checked_at": "2026-11-28 20:18:08"
+    },
+    "reqlm-ri0-17sv-j6ctv-16-11-2026-aa.pages.dev": {
+        "domain": "reqlm-ri0-17sv-j6ctv-16-11-2026-aa.pages.dev",
+        "ip": "172.66.45.6",
+        "hosting_ptr": "",
+        "hosting_provider": "IP 172.66.45.6",
+        "dns": {
+            "ip": "172.66.45.6",
+            "ptr": "",
+            "hosting_provider": "IP 172.66.45.6",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": true,
+            "issuer": "Let's Encrypt",
+            "valid_from": "2026-11-27",
+            "valid_to": "2027-02-25",
+            "days_remaining": 88,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "pages.dev",
+            "created_at": "2020-09-01",
+            "age_days": 2278,
+            "registrar": "CloudFlare, Inc.",
+            "is_newly_registered": false
+        },
+        "risk_delta": -15,
+        "risk_signals": [],
+        "trust_signals": [
+            "Resolución DNS activa (172.66.45.6 · IP 172.66.45.6).",
+            "Certificado SSL\/TLS vigente emitido por Let's Encrypt.",
+            "Historial de dominio consolidado (2278 días de antigüedad · CloudFlare, Inc.)."
+        ],
+        "checked_at": "2026-11-28 20:18:25"
+    },
+    "rdt.li": {
+        "domain": "rdt.li",
+        "ip": "64.29.17.2",
+        "hosting_ptr": "",
+        "hosting_provider": "IP 64.29.17.2",
+        "dns": {
+            "ip": "64.29.17.2",
+            "ptr": "",
+            "hosting_provider": "IP 64.29.17.2",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": true,
+            "issuer": "Let's Encrypt",
+            "valid_from": "2026-10-01",
+            "valid_to": "2026-12-30",
+            "days_remaining": 31,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "rdt.li",
+            "created_at": null,
+            "age_days": null,
+            "registrar": "",
+            "is_newly_registered": false
+        },
+        "risk_delta": -5,
+        "risk_signals": [],
+        "trust_signals": [
+            "Resolución DNS activa (64.29.17.2 · IP 64.29.17.2).",
+            "Certificado SSL\/TLS vigente emitido por Let's Encrypt."
+        ],
+        "checked_at": "2026-11-28 20:18:39"
+    },
+    "robloxcomfe.netlify.app": {
+        "domain": "robloxcomfe.netlify.app",
+        "ip": "18.208.88.157",
+        "hosting_ptr": "ec2-18-208-88-157.compute-1.amazonaws.com",
+        "hosting_provider": "Amazon AWS",
+        "dns": {
+            "ip": "18.208.88.157",
+            "ptr": "ec2-18-208-88-157.compute-1.amazonaws.com",
+            "hosting_provider": "Amazon AWS",
+            "mx_count": 0,
+            "has_spf": false,
+            "has_dmarc": false
+        },
+        "ssl": {
+            "present": true,
+            "issuer": "DigiCert Inc",
+            "valid_from": "2026-02-15",
+            "valid_to": "2027-03-19",
+            "days_remaining": 110,
+            "is_expired": false,
+            "is_self_signed": false
+        },
+        "rdap": {
+            "registrable_domain": "netlify.app",
+            "created_at": "2018-05-08",
+            "age_days": 3126,
+            "registrar": "Name.com, Inc.",
+            "is_newly_registered": false
+        },
+        "risk_delta": -15,
+        "risk_signals": [],
+        "trust_signals": [
+            "Resolución DNS activa (18.208.88.157 · Amazon AWS).",
+            "Certificado SSL\/TLS vigente emitido por DigiCert Inc.",
+            "Historial de dominio consolidado (3126 días de antigüedad · Name.com, Inc.)."
+        ],
+        "checked_at": "2026-11-28 20:19:05"
+    }
+}

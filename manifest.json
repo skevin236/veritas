@@ -1,0 +1,27 @@
+{
+  "name": "Veritas Web SOC - Defensa Perimetral & Anti-Phishing",
+  "short_name": "Veritas SOC",
+  "description": "Escudo perimetral de correo IMAP, interceptor de pasarelas de pago Wompi/Nequi y Radar Dark Web para PC y celular.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#ff5722",
+  "orientation": "any",
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b14'/%3E%3Cpath d='M32 10L12 18v14c0 13 8.5 24 20 28 11.5-4 20-15 20-28V18L32 10z' fill='%23ff5722'/%3E%3Cpath d='M24 32l5 5 11-11' stroke='%23ffffff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

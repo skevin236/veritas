@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Cookies - Veritas Web</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22><text y=%2226%22 font-size=%2226%22>[SOC]</text></svg>">
+    <style>
+        /* ==============================================================================
+           CIBERSEGURIDAD MODERNA - POLÍTICA DE COOKIES
+           Paleta: Slate Profundo #0B1120, Cian Eléctrico #00FFAA, Emeralda #10B981, Coral #EF4444
+           ============================================================================== */
+        :root {
+            --color-primary: #00FFAA;
+            --color-primary-hover: #00CCAA;
+            --color-primary-light: #E6FFFA;
+            --color-cyan: #00FFAA;
+            --color-cyan-glow: rgba(0, 255, 170, 0.25);
+            --color-secondary: #0B1120;
+            --color-secondary-surface: #111827;
+            --color-bg: #0B1120;
+            --color-card-bg: #181E36;
+            --color-text-main: #F8FAFC;
+            --color-text-muted: #A0AEC0;
+            --color-border: #334155;
+            --color-border-hover: #00FFAA;
+            --color-safe: #10B981;
+            --color-safe-bg: #064E3B;
+            --color-safe-border: #34D399;
+            --color-warning: #F59E0B;
+            --color-warning-bg: #FDE68A;
+            --color-warning-border: #FBBF24;
+            --color-danger: #EF4444;
+            --color-danger-bg: #DC2626;
+            --color-danger-border: #F87171;
+            --color-whatsapp: #25D366;
+            --color-wompi: #002554;
+            --color-nequi: #200020;
+            --font-heading: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'SF Pro Display', Helvetica, Arial, sans-serif;
+            --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'SF Pro Text', Helvetica, Arial, sans-serif;
+            --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.4);
+            --shadow-hover: 0 10px 30px rgba(0, 255, 170, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--color-bg);
+            color: var(--color-text-main);
+            font-family: var(--font-body);
+            font-size: 15px;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            color: var(--color-text-main);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        code, .code-val {
+            font-family: var(--font-mono);
+            background: #1e293b;
+            padding: 3px 8px;
+            border-radius: var(--radius-sm);
+            color: var(--color-primary);
+            font-size: 0.88em;
+            font-weight: 600;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: var(--color-secondary);
+            border-bottom: 1px solid var(--color-border);
+            padding: 0.9rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            cursor: pointer;
+        }
+
+        .brand-icon {
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-hover));
+            color: white;
+            width: 38px;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-sm);
+            font-weight: 800;
+            font-size: 1.2rem;
+            box-shadow: 0 0 15px var(--color-cyan-glow);
+        }
+
+        .brand-title {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--color-text-main);
+            letter-spacing: -0.5px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            list-style: none;
+            gap: 0.4rem;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 4px;
+            border-radius: var(--radius-md);
+        }
+
+        .nav-tab-btn {
+            background: transparent;
+            border: none;
+            padding: 7px 16px;
+            border-radius: var(--radius-sm);
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--color-text-muted);
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .nav-tab-btn:hover {
+            color: var(--color-text-main);
+        }
+
+        .nav-tab-btn.active {
+            background: var(--color-primary);
+            color: var(--color-bg);
+            box-shadow: 0 2px 10px rgba(0, 113, 206, 0.4);
+        }
+
+        /* Container */
+        .main-wrapper {
+            flex: 1;
+            max-width: 1140px;
+            width: 100%;
+            margin: 2.2rem auto 3rem;
+            padding: 0 1.5rem;
+        }
+
+        .page-title {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--color-border);
+            color: var(--color-text-main);
+        }
+
+        /* Content */
+        .content {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        .section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .section h2::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--color-primary);
+            border-radius: 50%;
+        }
+
+        .section p {
+            margin-bottom: 1rem;
+            color: var(--color-text-muted);
+            line-height: 1.7;
+        }
+
+        .section ul {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .section li {
+            margin-bottom: 0.5rem;
+            color: var(--color-text-muted);
+            line-height: 1.7;
+        }
+
+        .section strong {
+            color: var(--color-text-main);
+        }
+
+        /* Cookie types grid */
+        .cookies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .cookie-type {
+            background: var(--color-card-bg);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+        }
+
+        .cookie-type h3 {
+            color: var(--color-primary);
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .cookie-type h3::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--color-primary);
+            border-radius: 50%;
+        }
+
+        .cookie-type p {
+            margin-bottom: 0.5rem;
+            color: var(--color-text-muted);
+        }
+
+        .cookie-type .badge {
+            display: inline-block;
+            background: var(--color-card-bg);
+            border: 1px solid var(--color-border);
+            padding: 2px 8px;
+            border-radius: var(--radius-sm);
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-top: 0.5rem;
+        }
+
+        .badge-tecnica { background: var(--color-safe-bg); border-color: var(--color-safe-border); color: var(--color-safe); }
+        .badge-preferencias { background: var(--color-warning-bg); border-color: var(--color-warning-border); color: var(--color-warning); }
+        .badge-analiticas { background: var(--color-warning-bg); border-color: var(--color-warning-border); color: var(--color-warning); }
+
+        /* Table */
+        .table-responsive { overflow-x: auto; }
+        .data-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 1rem; }
+        .data-table th, .data-table td { padding: 0.85rem 1.1rem; text-align: left; border-bottom: 1px solid var(--color-border); }
+        .data-table th { background: #1e293b; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.5px; }
+        .data-table td { color: var(--color-text-main); }
+
+        /* Back link */
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--color-cyan);
+            text-decoration: underline;
+            font-size: 0.9rem;
+            transition: var(--transition-fast);
+        }
+
+        .back-link:hover {
+            opacity: 0.8;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--color-secondary);
+            border-top: 1px solid var(--color-border);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            margin-top: auto;
+        }
+
+        .footer p strong { color: #ffffff; }
+
+        .footer .footer-links {
+            margin-top: 1rem;
+        }
+
+        .footer a {
+            color: var(--color-cyan);
+            text-decoration: underline;
+            margin: 0 0.5rem;
+        }
+
+        .footer a:hover {
+            opacity: 0.8;
+        }
+
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+                animation: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <div class="brand-icon">V</div>
+            <div>
+                <span class="brand-title">Veritas Web</span>
+                <span class="brand-badge">PHISHGUARD AI</span>
+            </div>
+        </div>
+
+        <ul class="nav-tabs">
+            <li><button class="nav-tab-btn active" onclick="window.location.hash='';">Inicio</button></li>
+            <li><button class="nav-tab-btn" onclick="window.location='/privacy'">Privacidad</button></li>
+            <li><button class="nav-tab-btn" onclick="window.location='/cookies'">Cookies</button></li>
+        </ul>
+    </header>
+
+    <main class="main-wrapper">
+        <h1 class="page-title">Política de Cookies</h1>
+
+        <div class="content">
+            
+            <section class="section">
+                <h2>1. ¿Qué son las cookies?</h2>
+                <p>Las cookies son pequeños archivos de texto que los sitios web guardan en tu navegador cuando los visitas. Estos archivos permiten que la plataforma recuerde información sobre tu visita, como tus preferencias de idioma, monedero seleccionado o el estado de tu sesión de autenticación. Además de las cookies tradicionales, también utilizamos <strong>localStorage</strong> y <strong>tokens</strong> para gestionar tu identidad segura y mantener la sesión iniciada mientras navegas por la plataforma.</p>
+                <p>Tecnologías similares como <strong>ETags</strong>, <strong>fingerprinting</strong> y <strong>web beacons</strong> también pueden utilizarse para reconocimiento y fines de seguridad, aunque no almacenan datos personales identificables por sí mismos.</p>
+            </section>
+
+            <section class="section">
+                <h2>2. Tipos de cookies que utilizamos</h2>
+
+                <div class="cookies-grid">
+                    <div class="cookie-type">
+                        <h3>Cookies técnicas y estrictamente necesarias</h3>
+                        <p>Indispensables para mantener la sesión iniciada del usuario, gestionar los tokens de seguridad de autenticación (OAuth) y proteger la cuenta contra ataques (como CSRF). Estas cookies no pueden desactivarse en nuestros sistemas, ya que son requieres para el funcionamiento básico de la plataforma.</p>
+                        <span class="badge badge-tecnica">Técnicas</span>
+                    </div>
+
+                    <div class="cookie-type">
+                        <h3>Cookies de preferencias</h3>
+                        <p>Para recordar configuraciones de la interfaz (como tema claro/oscuro o idioma). Estas cookies permiten que la plataforma se adapte a tus preferencias personales y mejoren tu experiencia de usuario.</p>
+                        <span class="badge badge-preferencias">Preferencias</span>
+                    </div>
+
+                    <div class="cookie-type">
+                        <h3>Cookies de análisis (opcional)</h3>
+                        <p>Para medir de forma anónima el rendimiento y uso de la plataforma y mejorar el servicio. Estas cookies nos ayudan a entender cómo los visitantes interactúan con la plataforma, qué páginas son más populares y si hay errores que debamos corregir. Toda la información recopilada es agregada y anónima.</p>
+                        <span class="badge badge-analiticas">Analíticas</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3>Aclaración importante</h3>
+                <p>No utilizamos cookies publicitarias ni rastreamos el contenido de los correos mediante cookies. Veritas Web se compromete a proteger tu privacidad y no perfilamos tu comportamiento para mostrar publicidad dirigida. El contenido de tus comunicaciones permanece privado y nunca es analizado por cookies con fines de marketing.</p>
+            </section>
+
+            <section class="section">
+                <h2>3. Cómo gestionar o desactivar las cookies</h2>
+                <p>Puedes bloquear o eliminar cookies de Veritas Web mediante la configuración de tu navegador. Ten en cuenta que bloquear las cookies técnicas impedirá iniciar sesión o sincronizar el correo, ya que son esenciales para el funcionamiento de la plataforma.</p>
+
+                <h3>Configuración de navegadores principales:</h3>
+                <ul>
+                    <li><strong>Chrome:</strong> Configuración > Privacidad y seguridad > Cookies y otros datos del sitio</li>
+                    <li><strong>Firefox:</strong> Preferencias > Privacidad y seguridad > Cookies y datos de sitio</li>
+                    <li><strong>Safari:</strong> Preferencias > Privacidad > Gestionar datos de sitios web</li>
+                    <li><strong>Edge:</strong> Configuración > Privacidad, búsqueda y servicios > Cookies</li>
+                </ul>
+
+                <p>También puedes utilizar herramientas de terceros como <a href="https://www.aboutcookies.org/" target="_blank">About Cookies</a> para obtener más información sobre cómo gestionar cookies en diferentes navegadores.</p>
+            </section>
+
+            <section class="section">
+                <h2>4. Actualizaciones y contacto</h2>
+                <p><strong>Fecha de actualización:</strong> Noviembre de 2026</p>
+                <p>Esta política de cookies puede actualizarse periódicamente para reflejar cambios en nuestras tecnologías, prácticas o requisitos legales. Te recomendamos revisar esta página con regularidad.</p>
+
+                <p><strong>Contacto:</strong> Si tienes dudas sobre nuestra política de cookies, puedes ponerte en contacto con nosotros en <a href="mailto:privacy@veritasweb.co">privacy@veritasweb.co</a></p>
+                <p>Sede legal: Colombia</p>
+            </section>
+
+        </div>
+
+        <a href="/privacy" class="back-link">← Volver a Política de Privacidad</a>
+    </main>
+
+    <footer class="footer">
+        <p>
+            <strong>Veritas Web</strong> | Política de Privacidad | <a href="/cookies">Política de Cookies</a>
+        </p>
+        <p style="margin-top:1rem; font-size:0.75rem; color:#5a6e85;">
+            © 2026 Veritas Web. Todos los derechos reservados. Sede: Colombia.
+        </p>
+    </footer>
+
+    <script>
+        // Cookies banner management
+        document.addEventListener('DOMContentLoaded', () => {
+            const banner = document.querySelector('.cookie-banner');
+            const acceptBtn = banner?.querySelector('.btn-accept');
+            
+            // Check if user already accepted cookies
+            const accepted = localStorage.getItem('cookies_accepted');
+            
+            if (!accepted) {
+                banner.classList.remove('hidden');
+            }
+
+            if (acceptBtn) {
+                acceptBtn.addEventListener('click', () => {
+                    localStorage.setItem('cookies_accepted', 'true');
+                    banner.classList.add('hidden');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

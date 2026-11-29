@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 14px;
+      font-family: Inter, system-ui, sans-serif;
+      background: #070b14;
+      color: #f8fafc;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .title { font-weight: 800; font-size: 14px; color: #ff5722; }
+    .status-pill {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.2);
+      color: #6ee7b7;
+      font-weight: 700;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .stat {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 8px;
+      padding: 8px;
+      text-align: center;
+    }
+    .stat strong { display: block; font-size: 16px; color: #ffffff; }
+    .stat span { font-size: 10px; color: #94a3b8; }
+    .logs {
+      max-height: 140px;
+      overflow-y: auto;
+      font-size: 11px;
+      background: #0f172a;
+      border-radius: 8px;
+      padding: 8px;
+      margin-bottom: 10px;
+    }
+    .log-item { border-bottom: 1px solid #1e293b; padding: 5px 0; }
+    .btn {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: none;
+      background: #ff5722;
+      color: #ffffff;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 12px;
+      margin-top: 6px;
+    }
+    .btn-toggle { background: #1e293b; color: #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">Veritas Shield SOC</div>
+    <div class="status-pill" id="shieldStatePill">ACTIVO EN VIVO</div>
+  </div>
+  <div class="grid">
+    <div class="stat"><strong id="statScanned">0</strong><span>Analizados</span></div>
+    <div class="stat"><strong id="statBlocked" style="color:#f87171;">0</strong><span>Bloqueados</span></div>
+    <div class="stat"><strong id="statEmails" style="color:#38bdf8;">0</strong><span>Correos</span></div>
+  </div>
+  <div class="logs" id="recentLogsBox">Sin bloqueos recientes. Navegación y correo protegidos.</div>
+  <button class="btn" id="btnOpenConsole">Abrir Consola Veritas SOC</button>
+  <button class="btn btn-toggle" id="btnToggleShield">Pausar Escudo</button>
+  <script src="popup.js"></script>
+</body>
+</html>

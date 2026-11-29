@@ -1,0 +1,17 @@
+# Freebuff IDE internal metadata
+.freebuff/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# PDFs generados en pruebas periciales (mantener carpeta con .gitkeep)
+reports_pdf/*.pdf
+!reports_pdf/.gitkeep
